@@ -58,7 +58,7 @@ const pageKeys={faq:'pageFaqTitle',privacy:'pagePrivacyTitle',support:'pageSuppo
 function information(copy,page){
  const p=key=>`<p data-i18n="${key}">${escape(copy[key])}</p>`;
  const pair=key=>`<h2 data-i18n="${key}Q">${escape(copy[key+'Q'])}</h2>`+p(key+'A');
- const contact='<p><a href="mailto:vostlinx@outlook.com">vostlinx@outlook.com</a></p>';
+ const contact='<p><a href="mailto:vostlinx@icloud.com">vostlinx@icloud.com</a></p>';
  const privacy=()=>`<p class="policy-updated"><time datetime="2026-11-30" data-i18n="policyUpdated">${escape(copy.policyUpdated)}</time></p>`
   +p('policyIntro')+['policyCollection','policyLocal','policyPermissions','policyNetwork'].map(pair).join('')
   +p('policyExternalAI')+['policySharing','policyBackup','policyRetention'].map(pair).join('')
