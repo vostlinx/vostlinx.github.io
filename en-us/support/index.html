@@ -36,6 +36,7 @@
 .faq-preview{padding:56px 0 0}.faq-preview>h2{font-size:28px;line-height:1.5;font-weight:400;margin:0 0 28px}.faq-preview details{border-top:1px solid #e8eaed}.faq-preview details:last-child{border-bottom:1px solid #e8eaed}.faq-preview summary{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 0;list-style:none;cursor:pointer;font-size:17px;line-height:1.7}.faq-preview summary::-webkit-details-marker{display:none}.faq-preview summary::after{content:"+";font-size:24px;font-weight:300;color:#7b8794}.faq-preview details[open]>summary::after{content:"−"}.faq-preview summary:hover{color:var(--accent)}.faq-answer{max-width:850px;padding:0 0 24px}.faq-answer p{font-size:16px;line-height:1.9;color:#626a72;margin:0}.faq-answer .roadmap-note{font-size:14px;color:#7b8794;margin-top:12px}
 .site-footer{display:block;width:100%;margin-top:60px;background:#f8f9fb;border-top:1px solid #edf0f3}.footer-grid{display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr;gap:44px;padding:64px 0 52px}.footer-brand img{display:block;width:180px;height:auto;margin-bottom:22px}.footer-brand>a{display:inline-block}.footer-brand p{max-width:300px;font-size:15px;line-height:1.9;color:#626a72;margin:0 0 16px}.footer-brand>span{font-size:13px;color:#74808e}.footer-column{display:flex;flex-direction:column;align-items:flex-start;gap:16px}.footer-column h2{font-size:15px;font-weight:500;margin:7px 0}.footer-column a,.footer-column button{font:inherit;font-size:14px;line-height:1.6;color:#626a72;text-decoration:none;background:none;border:0;padding:0;cursor:pointer}.footer-column a:hover,.footer-column button:hover{color:var(--accent);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px}.footer-bottom{display:flex;justify-content:space-between;gap:24px;padding:24px 0;border-top:1px solid #e5e9ee;color:#87919d;font-size:12px;line-height:1.7}
 .information-page{padding:48px 0 72px;min-height:50vh}.back-home{font-size:14px;text-decoration:none}.back-home:hover{color:var(--accent);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px}.information-page h1{font-size:38px;font-weight:400;line-height:1.4;text-align:left;letter-spacing:-.025em;margin:28px 0 36px}.information-page article{max-width:800px}.information-page article h2{font-size:20px;line-height:1.6;font-weight:500;margin:32px 0 12px}.information-page article p{font-size:16px;line-height:1.95;color:#626a72;margin:0 0 18px}
+.information-page article .policy-updated{font-size:14px;margin-bottom:12px}.policy-actions{margin:0 0 18px;padding-inline-start:24px;color:#626a72;font-size:16px;line-height:1.95}.policy-actions li+li{margin-top:8px}
 .no-script-languages{display:flex;justify-content:center;gap:24px;padding:12px 24px;font-size:14px}.no-script-languages a{text-decoration:none}
 #download-dialog{max-width:440px;width:calc(100% - 36px);padding:27px;border:1px solid #dce3e8;border-radius:12px;box-shadow:0 20px 80px #1a374433;color:var(--ink);font:inherit}#download-dialog::backdrop{background:#20374633;backdrop-filter:blur(3px)}.dialog-heading{display:flex;justify-content:space-between;align-items:center;gap:20px}.dialog-heading h2{font-size:21px;margin:0;font-weight:500}.dialog-heading button{border:0;background:none;color:#6d7f8a;font-size:25px;cursor:pointer}#download-dialog p{font-size:14px;line-height:1.9;color:#5d6c78}#download-dialog small{font-size:12px;line-height:1.7;color:#8b969e;display:block;border-top:1px solid #e7ecef;padding-top:15px}
 @media(min-width:1500px){.hero-shot{width:min(1320px,calc(100% - 240px))}}
@@ -105,7 +106,7 @@ img[data-screenshot]{cursor:zoom-in}img[data-screenshot]:focus-visible{outline:2
 </div></header>
   </div>
   <noscript><nav class="no-script-languages" aria-label="Languages"><a href="/zh-hans-cn/" lang="zh-Hans-CN">简体中文</a><a href="/zh-hant-tw/" lang="zh-Hant-TW">繁體中文</a><a href="/en-us/" lang="en-US">English</a></nav></noscript>
-  <main class="information-page shell"><a class="back-home" href="/en-us/" data-page-link="" data-i18n="backHome">Back to home</a><h1 data-i18n="pageSupportTitle">Support &amp; contact</h1><article><h2 data-i18n="supportDownloadQ">About the app</h2><p data-i18n="supportDownloadA">Vostlinx is a macOS app distributed through the Mac App Store.</p><p data-i18n="supportRecommended">Recommended: a Mac with Apple M1 or a newer chip, running macOS 26 or later. These are recommendations, not mandatory minimum requirements for every feature.</p><section id="contact"><h2 data-i18n="supportContactQ">Contact us</h2><p data-i18n="supportContactA">Contact and feedback email: vostlinx@outlook.com</p></section><h2 data-i18n="footerLicense">User license</h2><p data-i18n="licenseBody">For apps obtained through the Mac App Store, refer to the license terms listed in the store. Apple’s Standard EULA applies unless a custom agreement is provided.</p><p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-i18n="licenseLink">Apple Standard EULA</a></p></article></main>
+  <main class="information-page shell"><a class="back-home" href="/en-us/" data-page-link="" data-i18n="backHome">Back to home</a><h1 data-i18n="pageSupportTitle">Support &amp; contact</h1><article><section id="contact"><h2 data-i18n="supportContactQ">Contact us</h2><p data-i18n="supportContactA">Email us for help or to report a problem. Include your Vostlinx and macOS versions, the steps to reproduce the issue, and what you expected and observed. Remove private information from screenshots or logs before sending them.</p><p><a href="mailto:vostlinx@outlook.com">vostlinx@outlook.com</a></p></section><h2 data-i18n="supportDownloadQ">About the app</h2><p data-i18n="supportDownloadA">Vostlinx is a macOS app distributed through the Mac App Store.</p><p data-i18n="supportRecommended">Recommended: a Mac with Apple M1 or a newer chip, running macOS 26 or later. These are recommendations, not mandatory minimum requirements for every feature.</p><h2 data-i18n="footerLicense">User license</h2><p data-i18n="licenseBody">For apps obtained through the Mac App Store, refer to the license terms listed in the store. Apple’s Standard EULA applies unless a custom agreement is provided.</p><p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-i18n="licenseLink">Apple Standard EULA</a></p></article></main>
 <footer class="site-footer"><div class="footer-grid shell">
 <div class="footer-brand"><a href="/en-us/" data-page-link="" aria-label="Vostlinx"><img src="/assets/shared/vostlinx-brand-512.png" width="512" height="114" alt="Vostlinx"></a><p data-i18n="footerBlurb">Keep everyday files in view and give your ideas room to grow.</p><span data-i18n="localLabel">Local AI · No subscription · No cloud fees</span></div>
 <nav class="footer-column"><h2 data-i18n="footerProduct">Product</h2><button type="button" data-download data-i18n="download">Download</button><a href="/en-us/about/" data-page-link="about" data-i18n="footerAbout">About Vostlinx</a></nav>
@@ -326,7 +327,7 @@ const messages = {
     "supportDownloadQ": "关于应用",
     "supportDownloadA": "Vostlinx 是一款 macOS 应用，发布渠道为 Mac App Store。",
     "supportContactQ": "联系我们",
-    "supportContactA": "联系与反馈邮箱：vostlinx@outlook.com",
+    "supportContactA": "请通过电子邮件联系我们。报告问题时，请附上 Vostlinx 版本、macOS 版本、复现步骤，以及你预期和实际看到的结果。发送截图或日志前，请先移除私人信息。",
     "footerBlurb": "把常用资料留在眼前，让文件与思路都有自己的位置。",
     "footerProduct": "产品",
     "footerHelp": "帮助",
@@ -345,23 +346,28 @@ const messages = {
     "footerLicense": "用户许可",
     "licenseBody": "通过 Mac App Store 获取应用时，请查看商店列明的许可条款。如未另行提供自定义协议，适用 Apple 标准用户许可协议。",
     "licenseLink": "Apple 标准用户许可协议",
-    "policyIntro": "本政策适用于 Vostlinx macOS 应用，说明我们如何处理应用中的个人资料。Vostlinx 以纯本地管理为核心：私人文件与 AI 处理留在你的设备上，我们不运营用于接收、存储或分析这些私人资料的后台服务器。",
+    "policyUpdated": "最后更新于 2026 年 11 月 30 日",
+    "policyIntro": "本政策适用于 Vostlinx macOS 应用。Vostlinx 在你的 Mac 上管理资料并运行内置 AI。我们不运营接收、存储或分析你的资料库内容的服务器。模型下载、局域网分享和可选的外部 AI 连接分别说明如下。",
     "policyCollectionQ": "一、我们不收集的资料",
-    "policyCollectionA": "我们不收集或上传你在应用中管理的文件内容、文件名、阅读记录、笔记、搜索内容、语音录音、参考声音、模型输入或生成结果；也不将应用使用行为发送给我们用于广告、追踪或画像。我们不出售、出租或向广告商提供你的私人资料，不使用这些资料训练远程 AI 模型。",
+    "policyCollectionA": "我们不会自动接收你在应用中管理的文件内容、文件名、阅读记录、笔记、搜索内容、录音、模型输入或生成结果。Vostlinx 不会向我们发送应用使用记录用于广告、追踪或画像。我们不出售或出租你的私人资料，也不使用这些资料训练远程 AI 模型。",
     "policyLocalQ": "二、本地文件、AI 与语音处理",
     "policyLocalA": "文件整理、语义索引、自然语言搜索、图片分析、语音识别与朗读所需的处理在设备上完成。相关索引、参考音频、声音资料、阅读进度及应用数据保存在本地，不因使用这些功能而上传给我们。本地诊断或缓存文件也不会自动发送给我们。",
     "policyPermissionsQ": "三、系统权限由你控制",
-    "policyPermissionsA": "文件访问、麦克风、语音识别和局域网等权限仅用于你选择使用的相应功能。你可以在 macOS 系统设置中管理或撤销权限；撤销后，依赖该权限的功能可能无法继续使用。请仅导入、处理或使用你有权使用的文件与参考声音。",
+    "policyPermissionsA": "你可以在 macOS「系统设置 → 隐私与安全性」中管理 Vostlinx 的文件访问、麦克风、语音识别和本地网络等权限。关闭对应权限后，依赖它的功能可能无法使用。要停止已开启的局域网分享，请在 Vostlinx 中结束分享。",
     "policyNetworkQ": "四、模型准备与主动网络操作",
-    "policyNetworkA": "首次准备模型或语言资源时，下载操作可能连接你选择的模型来源或系统资源服务。下载完成后的私人资料分析与 AI 推理在本地运行，不会向下载来源发送你的文件、录音或模型输入。你主动打开外部链接时，相应网站或服务按其自身政策处理访问请求。 Vostlinx 的内置 AI 在本地运行；连接外部 AI 助手后，交给助手的信息如何处理，取决于该助手的服务与设置。",
+    "policyNetworkA": "首次准备模型或语言资源时，应用可能连接你选择的模型来源或系统资源服务。下载请求不会携带你的文件、录音或模型输入。你主动打开外部链接时，相关网站按自己的政策处理访问请求。",
+    "policyExternalAI": "如果你使用的版本提供第三方 AI 接入，只有你主动开启对应连接后，助手才能通过该连接发起请求。视功能与具体请求而定，助手可能收到接力任务的目标、要求和任务文字，或文档标题、类型和朗读状态。第三方助手如何处理这些信息，取决于该服务及你的设置。你可以在 Vostlinx「设置 → AI 助手」中关闭相应连接。已交给第三方的资料，请按对方提供的方式管理或删除。",
     "policySharingQ": "五、局域网导入与分享",
     "policySharingA": "跨设备导入与分享由你主动开启，文件在设备与访问者之间通过局域网传输，不经过我们运营的中转服务器。你可以为分享设置密码与有效期，并停止分享。请仅向信任的人提供访问链接或二维码；接收方已经下载的副本，不会因你停止分享而自动删除。",
     "policyBackupQ": "六、先加密，再备份",
     "policyBackupA": "Vostlinx 生成的备份先加密，再保存到你指定的目录。如果你选择的目录由 iCloud 或其他同步服务管理，由该服务同步的是加密后的备份数据。我们不接收备份内容，也不替你保存解密所需的密钥或恢复信息。请妥善保管恢复所需的信息，避免因遗失而无法恢复数据。此处的加密说明针对备份，不表示你主动分享的文件或所有本地原文件都会自动加密。",
     "policyRetentionQ": "七、资料保留与删除",
-    "policyRetentionA": "你的资料保留在自己的设备与自行选择的备份位置，保留时间由你控制。可以使用应用提供的管理功能或系统文件管理工具删除不再需要的资料、模型和备份。卸载应用不一定会删除原文件、外部目录或已有备份；使用同步服务时，也请按需要管理其副本与回收站。由于我们不持有这些私人资料，不存在需要向我们申请删除的服务器副本。",
+    "policyRetentionA": "你可以分别管理本机资料、外部备份和已分享的副本。",
+    "policyDeleteLocal": "本机资料：在 Vostlinx 中将不再需要的项目移入回收站，再在回收站中永久删除。若原文件仍保留在导入来源，请通过 Finder 另行管理。",
+    "policyDeleteBackup": "外部备份：停止向该目录备份后，通过 Finder 删除不再需要的备份。如果该目录由同步服务管理，还要按需处理该服务中的副本和回收站。卸载 Vostlinx 不会自动清除这些外部备份。",
+    "policyDeleteShared": "分享副本：停止分享可关闭访问入口。已下载的副本留在接收方的设备上。",
     "policyContactQ": "八、主动联系与政策更新",
-    "policyContactA": "如果你主动通过电子邮件联系我们，你选择提供的邮箱、问题描述和附件仅用于处理你的请求；请勿发送不必要的私人文件。联系邮箱：vostlinx@outlook.com。若未来版本改变资料处理方式，我们会相应更新本政策，并在需要时说明变化与征求授权。未来多云备份功能目前属于开发计划，正式推出时会补充相应说明。",
+    "policyContactA": "你可以通过下方邮箱提出隐私问题，或请求删除你通过邮件提供的信息。我们使用你的邮箱、问题描述和自愿附上的文件来处理请求。请勿附上与问题无关的私人资料。数据处理方式变化时，我们会更新本政策。",
     "privacyNote": [
       "模型需提前准备。",
       "局域网访问由你主动开启。"
@@ -509,7 +515,7 @@ const messages = {
     "supportDownloadQ": "關於應用程式",
     "supportDownloadA": "Vostlinx 是一款 macOS 應用程式，發佈管道為 Mac App Store。",
     "supportContactQ": "聯絡我們",
-    "supportContactA": "聯絡與回饋信箱：vostlinx@outlook.com",
+    "supportContactA": "請透過電子郵件聯絡我們。回報問題時，請附上 Vostlinx 版本、macOS 版本、重現步驟，以及預期和實際看到的結果。傳送截圖或記錄前，請先移除私人資訊。",
     "footerBlurb": "把常用資料留在眼前，讓檔案與思路都有自己的位置。",
     "footerProduct": "產品",
     "footerHelp": "說明",
@@ -528,23 +534,28 @@ const messages = {
     "footerLicense": "使用者授權",
     "licenseBody": "透過 Mac App Store 取得應用程式時，請查看商店列明的授權條款。如未另行提供自訂協議，適用 Apple 標準使用者授權協議。",
     "licenseLink": "Apple 標準使用者授權協議",
-    "policyIntro": "本政策適用於 Vostlinx macOS 應用程式，說明我們如何處理應用程式中的個人資料。Vostlinx 以純本地管理為核心：私人檔案與 AI 處理留在你的裝置上，我們不營運用於接收、儲存或分析這些私人資料的後端伺服器。",
+    "policyUpdated": "最後更新於 2026 年 11 月 30 日",
+    "policyIntro": "本政策適用於 Vostlinx macOS 應用程式。Vostlinx 在你的 Mac 上管理資料並執行內建 AI。我們不營運接收、儲存或分析你的資料庫內容的伺服器。模型下載、區域網路分享和選用的外部 AI 連線分別說明如下。",
     "policyCollectionQ": "一、我們不收集的資料",
-    "policyCollectionA": "我們不收集或上傳你在應用程式中管理的檔案內容、檔名、閱讀紀錄、筆記、搜尋內容、語音錄音、參考聲音、模型輸入或產生結果；也不將應用程式使用行為傳送給我們用於廣告、追蹤或剖析。我們不出售、出租或向廣告商提供你的私人資料，不使用這些資料訓練遠端 AI 模型。",
+    "policyCollectionA": "我們不會自動接收你在應用程式中管理的檔案內容、檔名、閱讀紀錄、筆記、搜尋內容、錄音、模型輸入或產生結果。Vostlinx 不會向我們傳送應用程式使用紀錄用於廣告、追蹤或剖析。我們不出售或出租你的私人資料，也不使用這些資料訓練遠端 AI 模型。",
     "policyLocalQ": "二、本地檔案、AI 與語音處理",
     "policyLocalA": "檔案整理、語意索引、自然語言搜尋、圖片分析、語音辨識與朗讀所需的處理在裝置上完成。相關索引、參考音訊、聲音資料、閱讀進度及應用程式資料儲存在本地，不因使用這些功能而上傳給我們。本地診斷或快取檔案也不會自動傳送給我們。",
     "policyPermissionsQ": "三、系統權限由你控制",
-    "policyPermissionsA": "檔案存取、麥克風、語音辨識和區域網路等權限僅用於你選擇使用的相應功能。你可以在 macOS 系統設定中管理或撤銷權限；撤銷後，依賴該權限的功能可能無法繼續使用。請僅匯入、處理或使用你有權使用的檔案與參考聲音。",
+    "policyPermissionsA": "你可以在 macOS「系統設定 → 隱私權與安全性」中管理 Vostlinx 的檔案存取、麥克風、語音辨識和區域網路等權限。關閉對應權限後，依賴該權限的功能可能無法使用。若要停止已開啟的區域網路分享，請在 Vostlinx 中結束分享。",
     "policyNetworkQ": "四、模型準備與主動網路操作",
-    "policyNetworkA": "首次準備模型或語言資源時，下載操作可能連接你選擇的模型來源或系統資源服務。下載完成後的私人資料分析與 AI 推論在本地執行，不會向下載來源傳送你的檔案、錄音或模型輸入。你主動開啟外部連結時，相應網站或服務依其自身政策處理存取請求。 Vostlinx 的內建 AI 在本地執行；連接外部 AI 助手後，交給助手的資訊如何處理，取決於該助手的服務與設定。",
+    "policyNetworkA": "首次準備模型或語言資源時，應用程式可能連線至你選擇的模型來源或系統資源服務。下載請求不會夾帶你的檔案、錄音或模型輸入。你主動開啟外部連結時，相關網站依自己的政策處理存取請求。",
+    "policyExternalAI": "如果你使用的版本提供第三方 AI 接入，只有你主動開啟對應連線後，助理才能透過該連線發出請求。視功能與個別請求而定，助理可能收到接力任務的目標、要求和任務文字，或文件標題、類型和朗讀狀態。第三方助理如何處理這些資訊，取決於該服務及你的設定。你可以在 Vostlinx「設定 → AI 助理」中關閉對應連線。已提供給第三方的資料，請依對方提供的方式管理或刪除。",
     "policySharingQ": "五、區域網路匯入與分享",
     "policySharingA": "跨裝置匯入與分享由你主動開啟，檔案在裝置與存取者之間透過區域網路傳輸，不經過我們營運的中繼伺服器。你可以為分享設定密碼與有效期限，並停止分享。請僅向信任的人提供存取連結或 QR Code；接收方已下載的副本，不會因你停止分享而自動刪除。",
     "policyBackupQ": "六、先加密，再備份",
     "policyBackupA": "Vostlinx 產生的備份先加密，再儲存到你指定的目錄。如果你選擇的目錄由 iCloud 或其他同步服務管理，由該服務同步的是加密後的備份資料。我們不接收備份內容，也不替你儲存解密所需的金鑰或復原資訊。請妥善保管復原所需的資訊，避免因遺失而無法復原資料。此處的加密說明針對備份，不表示你主動分享的檔案或所有本地原始檔案都會自動加密。",
     "policyRetentionQ": "七、資料保留與刪除",
-    "policyRetentionA": "你的資料保留在自己的裝置與自行選擇的備份位置，保留時間由你控制。可以使用應用程式提供的管理功能或系統檔案管理工具刪除不再需要的資料、模型和備份。解除安裝應用程式不一定會刪除原始檔案、外部目錄或既有備份；使用同步服務時，也請按需要管理其副本與垃圾桶。由於我們不持有這些私人資料，不存在需要向我們申請刪除的伺服器副本。",
+    "policyRetentionA": "你可以分別管理本機資料、外部備份和已分享的副本。",
+    "policyDeleteLocal": "本機資料：在 Vostlinx 中將不再需要的項目移至垃圾桶，再在垃圾桶中永久刪除。若原始檔案仍保留在匯入來源，請透過 Finder 另行管理。",
+    "policyDeleteBackup": "外部備份：停止備份至該資料夾後，透過 Finder 刪除不再需要的備份。如果該資料夾由同步服務管理，請按需處理該服務中的副本和垃圾桶。解除安裝 Vostlinx 不會自動清除這些外部備份。",
+    "policyDeleteShared": "分享副本：停止分享可以關閉存取入口。已下載的副本會留在接收者的裝置上。",
     "policyContactQ": "八、主動聯絡與政策更新",
-    "policyContactA": "如果你主動透過電子郵件聯絡我們，你選擇提供的信箱、問題描述和附件僅用於處理你的請求；請勿傳送不必要的私人檔案。聯絡信箱：vostlinx@outlook.com。若未來版本改變資料處理方式，我們會相應更新本政策，並在需要時說明變更與徵求授權。未來多雲備份功能目前屬於開發計畫，正式推出時會補充相應說明。",
+    "policyContactA": "你可以透過下方信箱提出隱私問題，或請求刪除你透過電子郵件提供的資訊。我們使用你的信箱、問題描述和自願附上的檔案來處理請求。請勿附上與問題無關的私人資料。資料處理方式變更時，我們會更新本政策。",
     "privacyNote": [
       "模型需事先準備。",
       "區域網路存取由你主動開啟。"
@@ -692,7 +703,7 @@ const messages = {
     "supportDownloadQ": "About the app",
     "supportDownloadA": "Vostlinx is a macOS app distributed through the Mac App Store.",
     "supportContactQ": "Contact us",
-    "supportContactA": "Contact and feedback email: vostlinx@outlook.com",
+    "supportContactA": "Email us for help or to report a problem. Include your Vostlinx and macOS versions, the steps to reproduce the issue, and what you expected and observed. Remove private information from screenshots or logs before sending them.",
     "footerBlurb": "Keep everyday files in view and give your ideas room to grow.",
     "footerProduct": "Product",
     "footerHelp": "Help",
@@ -711,23 +722,28 @@ const messages = {
     "footerLicense": "User license",
     "licenseBody": "For apps obtained through the Mac App Store, refer to the license terms listed in the store. Apple’s Standard EULA applies unless a custom agreement is provided.",
     "licenseLink": "Apple Standard EULA",
-    "policyIntro": "This policy covers the Vostlinx macOS application and explains how personal information is handled in the app. Vostlinx is designed around local management: private files and AI processing stay on your device. We do not operate backend servers to receive, store or analyze that private material.",
+    "policyUpdated": "Last updated November 30, 2026",
+    "policyIntro": "This policy covers the Vostlinx macOS app. Vostlinx manages your files and runs its built-in AI on your Mac. We do not operate servers that receive, store, or analyze the contents of your library. The sections below explain model downloads, local network sharing, and optional external AI connections.",
     "policyCollectionQ": "1. Information we do not collect",
-    "policyCollectionA": "We do not collect or upload the contents or names of your files, reading history, notes, searches, voice recordings, reference voices, model inputs or generated results. We do not send your app usage to ourselves for advertising, tracking or profiling. We do not sell or rent your private information, provide it to advertisers or use it to train remote AI models.",
+    "policyCollectionA": "We do not automatically receive file contents or names, reading activity, notes, searches, recordings, model inputs, or generated results. Vostlinx does not send us app usage records for advertising, tracking, or profiling. We do not sell or rent your private information or use it to train remote AI models.",
     "policyLocalQ": "2. Local files, AI and speech processing",
     "policyLocalA": "File organization, semantic indexing, natural language search, image analysis, speech recognition and read aloud are processed on your device. Indexes, reference audio, voice data, reading progress and app data are stored locally and are not uploaded to us when you use these features. Local diagnostic and cache files are not automatically sent to us either.",
     "policyPermissionsQ": "3. Permissions remain under your control",
-    "policyPermissionsA": "File access, microphone, speech recognition and local network permissions are used for the corresponding features you choose to use. You can manage or revoke permissions in macOS System Settings; features that depend on a revoked permission may no longer work. Only use files and reference voices you are entitled to use.",
+    "policyPermissionsA": "Manage Vostlinx permissions for file access, microphone, speech recognition, and local network access in macOS System Settings → Privacy & Security. Turning off a permission can disable the feature that uses it. To end an active local network share, stop sharing in Vostlinx.",
     "policyNetworkQ": "4. Model preparation and network actions",
-    "policyNetworkA": "Preparing models or language resources for the first time may connect to your selected model source or system resource service. Subsequent analysis of private material and AI inference run locally; your files, recordings and model inputs are not sent to those download sources. External websites you choose to open handle requests under their own policies. Vostlinx’s built-in AI runs locally. When you connect an external AI assistant, information shared with it is handled according to that assistant’s service and settings.",
+    "policyNetworkA": "When you first prepare a model or language resource, the app may connect to your chosen model source or a system resource service. Download requests do not include your files, recordings, or model inputs. Websites you choose to open handle visits under their own policies.",
+    "policyExternalAI": "If your version offers third-party AI connections, an assistant can make requests through a connection you turn on. Depending on the feature and the request, the assistant may receive AI Relay goals, requirements, and task text, or document titles, types, and reading status. The provider’s policies and your settings govern how the assistant handles that information. Turn off a connection in Vostlinx under Settings → AI Assistants. Use the provider’s controls to manage or delete information you already shared with it.",
     "policySharingQ": "5. Local network import and sharing",
     "policySharingA": "You enable cross-device import and sharing. Files transfer between devices and recipients over the local network, without relay servers operated by us. You can set a sharing password and expiry and stop sharing. Give links or QR codes only to people you trust; stopping a share does not delete copies that recipients have already downloaded.",
     "policyBackupQ": "6. Encrypt before backing up",
     "policyBackupA": "Backups generated by Vostlinx are encrypted before being saved to your chosen folder. If iCloud or another service syncs that folder, it syncs the encrypted backup data. We do not receive your backups or hold the keys or recovery information on your behalf. Keep the information needed for recovery safe. This encryption description applies to backups; it does not mean shared files or all original local files are automatically encrypted.",
     "policyRetentionQ": "7. Retention and deletion",
-    "policyRetentionA": "Your data remains on your devices and in backup locations you choose, for as long as you decide. Use app controls or system file management tools to remove data, models and backups you no longer need. Uninstalling the app may not remove original files, external folders or existing backups. Manage copies and trash in any sync service you use. We do not hold server copies of this private material that you need to ask us to delete.",
+    "policyRetentionA": "You can manage local files, external backups, and shared copies separately.",
+    "policyDeleteLocal": "Local files. Move items you no longer need to the Trash in Vostlinx, then permanently delete them there. If the original is still in the folder you imported it from, manage that copy separately in Finder.",
+    "policyDeleteBackup": "External backups. Stop backing up to that folder, then delete unwanted backups in Finder. If you use a sync service for the folder, manage its copies and trash as needed. Uninstalling Vostlinx does not automatically remove external backups.",
+    "policyDeleteShared": "Shared copies. Stopping a share closes the access link. Copies that recipients already downloaded remain on their devices.",
     "policyContactQ": "8. Contact and policy updates",
-    "policyContactA": "If you email us, the address, issue description and attachments you choose to provide are used to handle your request. Do not send unnecessary private files. Contact email: vostlinx@outlook.com. If future releases change data handling, we will update this policy and explain changes or seek permission where needed. Direct multi-cloud backup is currently planned; relevant details will be added when it becomes available.",
+    "policyContactA": "Use the email below to ask a privacy question or request deletion of information you sent us by email. We use your email address, issue description, and any attachments you choose to provide to handle your request. Leave out unrelated private material. We will update this policy when our data handling changes.",
     "privacyNote": [
       "Prepare local models before use.",
       "Local network access starts only when you enable it."

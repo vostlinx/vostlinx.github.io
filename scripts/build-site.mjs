@@ -58,9 +58,16 @@ const pageKeys={faq:'pageFaqTitle',privacy:'pagePrivacyTitle',support:'pageSuppo
 function information(copy,page){
  const p=key=>`<p data-i18n="${key}">${escape(copy[key])}</p>`;
  const pair=key=>`<h2 data-i18n="${key}Q">${escape(copy[key+'Q'])}</h2>`+p(key+'A');
+ const contact='<p><a href="mailto:vostlinx@outlook.com">vostlinx@outlook.com</a></p>';
+ const privacy=()=>`<p class="policy-updated"><time datetime="2026-11-30" data-i18n="policyUpdated">${escape(copy.policyUpdated)}</time></p>`
+  +p('policyIntro')+['policyCollection','policyLocal','policyPermissions','policyNetwork'].map(pair).join('')
+  +p('policyExternalAI')+['policySharing','policyBackup','policyRetention'].map(pair).join('')
+  +'<ul class="policy-actions">'+['policyDeleteLocal','policyDeleteBackup','policyDeleteShared']
+   .map(key=>`<li data-i18n="${key}">${escape(copy[key])}</li>`).join('')+'</ul>'
+  +pair('policyContact')+contact;
  const body=page==='404' ? p('error404Body') : page==='faq' ? ['faqRelay','faqDocument','faqLocal','faqModels','faqStart','faqSystem','faqShare','faqBackup'].map(pair).join('')+p('backupRoadmap')
-  :page==='privacy' ? p('policyIntro')+['policyCollection','policyLocal','policyPermissions','policyNetwork','policySharing','policyBackup','policyRetention','policyContact'].map(pair).join('')
-  :page==='support' ? pair('supportDownload')+p('supportRecommended')+'<section id="contact">'+pair('supportContact')+'</section><h2 data-i18n="footerLicense">'+escape(copy.footerLicense)+'</h2>'+p('licenseBody')+'<p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-i18n="licenseLink">'+escape(copy.licenseLink)+'</a></p>'
+  :page==='privacy' ? privacy()
+  :page==='support' ? '<section id="contact">'+pair('supportContact')+contact+'</section>'+pair('supportDownload')+p('supportRecommended')+'<h2 data-i18n="footerLicense">'+escape(copy.footerLicense)+'</h2>'+p('licenseBody')+'<p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-i18n="licenseLink">'+escape(copy.licenseLink)+'</a></p>'
   :'<h2 data-i18n="aboutTitle">'+escape(copy.aboutTitle)+'</h2>'+p('aboutBody')+p('productDefinition')+'<p class="about-company"><span data-i18n="aboutCompanyPrefix">'+escape(copy.aboutCompanyPrefix)+'</span><a href="https://www.dekuan.org/" target="_blank" rel="noopener noreferrer" data-i18n="footerCompany">'+escape(copy.footerCompany)+'</a><span data-i18n="aboutCompanySuffix">'+escape(copy.aboutCompanySuffix)+'</span></p>';
  return `<main class="information-page shell"><a class="back-home" href="/zh-hans-cn/" data-page-link="" data-i18n="backHome">${escape(copy.backHome)}</a><h1 data-i18n="${pageKeys[page]}">${escape(copy[pageKeys[page]])}</h1><article>${body}</article></main>`;
 }
