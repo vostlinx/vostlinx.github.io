@@ -82,15 +82,15 @@ function render(language,page=''){
   .replace(/<a[^>]+data-page-link="([^"]*)"[^>]*>/g,(tag,target)=>tag.replace(/href="[^"]+"/,`href="${languagePath(language,target)}"`))
   .replace(/<img[^>]+data-screenshot="([^"]+)"[^>]*>/g,(tag,name)=>renderImage(tag,name,language,copy))
   .replace(/(src|href)="(assets\/[^" ]+|(?:app|i18n)\.js|(?:base|canvas|layout|style)\.css)"/g,'$1="/$2"');
- const title=page ? copy[pageKeys[page]]+" | Vorlinx" : copy.seoTitle,description=page==='404'?copy.error404Body:page?copy[page+'Description']:copy.seoDescription,image=url(images[language].link.src);
+ const title=page ? copy[pageKeys[page]]+" | Vostlinx" : copy.seoTitle,description=page==='404'?copy.error404Body:page?copy[page+'Description']:copy.seoDescription,image=url(images[language].link.src);
  const schema={'@context':'https://schema.org','@graph':[
-  {'@type':'WebSite','@id':url('/#website'),name:'Vorlinx',url:url(languagePath(language)),inLanguage:language},
-  {'@type':'SoftwareApplication','@id':url('/#software'),name:'Vorlinx',url:canonical,operatingSystem:'macOS',applicationCategory:'UtilitiesApplication',description,inLanguage:language,screenshot:image,featureList:['relayBody','mcpBody','groupsBody','searchBody','pdfBody','readingBody','filesBody','backupBody'].map(key=>Array.isArray(copy[key])?copy[key].join(' '):copy[key])}
+  {'@type':'WebSite','@id':url('/#website'),name:'Vostlinx',url:url(languagePath(language)),inLanguage:language},
+  {'@type':'SoftwareApplication','@id':url('/#software'),name:'Vostlinx',url:canonical,operatingSystem:'macOS',applicationCategory:'UtilitiesApplication',description,inLanguage:language,screenshot:image,featureList:['relayBody','mcpBody','groupsBody','searchBody','pdfBody','readingBody','filesBody','backupBody'].map(key=>Array.isArray(copy[key])?copy[key].join(' '):copy[key])}
  ]};
  if(page) schema['@graph'][1]={'@type':'WebPage','@id':canonical+'#page',name:copy[pageKeys[page]],url:canonical,inLanguage:language,description};
  const meta=[`<title>${escape(title)}</title>`,`<meta name="description" content="${escape(description)}">`,`<meta name="robots" content="${page==='404'?'noindex, follow':'index, follow'}">`,`<link rel="canonical" href="${canonical}">`,
  ...config.languages.map(l=>`<link rel="alternate" hreflang="${l}" href="${url(languagePath(l,page))}">`),`<link rel="alternate" hreflang="x-default" href="${page ? url(languagePath(config.defaultLanguage,page)) : url('/')}">`,
- ...Object.entries({'og:type':'website','og:site_name':'Vorlinx','og:title':title,'og:description':description,'og:url':canonical,'og:image':image,'og:locale':language==='en-US'?'en_US':language==='zh-Hant-TW'?'zh_TW':'zh_CN'}).map(([property,content])=>`<meta property="${property}" content="${escape(content)}">`),
+ ...Object.entries({'og:type':'website','og:site_name':'Vostlinx','og:title':title,'og:description':description,'og:url':canonical,'og:image':image,'og:locale':language==='en-US'?'en_US':language==='zh-Hant-TW'?'zh_TW':'zh_CN'}).map(([property,content])=>`<meta property="${property}" content="${escape(content)}">`),
  ...Object.entries({'twitter:card':'summary_large_image','twitter:title':title,'twitter:description':description,'twitter:image':image}).map(([name,content])=>`<meta name="${name}" content="${escape(content)}">`),
  `<script type="application/ld+json" id="site-schema">${JSON.stringify(schema).replaceAll('<','\\u003c')}</script>`];
  html=html.replace('</head>',`<!-- INLINE-CSS:START -->\n<style id="site-styles">${css}</style>\n<!-- INLINE-CSS:END -->\n</head>`).replace('</body>',`<!-- INLINE-JS:START -->\n<script id="site-runtime">${javascript}</script>\n<!-- INLINE-JS:END -->\n</body>`);
@@ -106,7 +106,7 @@ fs.writeFileSync(path.join(root,'sitemap.xml'),sitemap);
 fs.writeFileSync(path.join(root,'robots.txt'),`User-agent: *\nAllow: /\n\nSitemap: ${url('/sitemap.xml')}\n`);
 console.log('Generated inline HTML for 18 localized pages + root + 404, sitemap.xml and robots.txt.');
 
-const aiGuide=['# Vorlinx','', '> '+messages['en-US'].seoDescription,'',
+const aiGuide=['# Vostlinx','', '> '+messages['en-US'].seoDescription,'',
  'Official website: '+url('/'),'',
  '## Language pages',...config.languages.map(l=>`- [${names[l]}](${url(languagePath(l))}): ${messages[l].seoDescription}`),''];
 for(const language of config.languages){

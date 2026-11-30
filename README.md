@@ -1,4 +1,4 @@
-# Vorlinx 官网
+# Vostlinx 官网
 
 纯静态、多语言官网，发布入口为根目录 `index.html`。生成的 HTML 已内嵌完整 CSS 和 JavaScript，避免新版 HTML 与旧缓存样式、脚本混用；正文、导航和元信息在不运行 JavaScript 时也完整可读。
 
@@ -84,7 +84,7 @@ assets/en-us/
 
 将仓库推送至 GitHub，Settings → Pages 发布源选择 `main`、根目录 `/`。`.nojekyll` 保证静态文件直接提供。网站地址以 `site.config.json` 配置为准。
 
-当前正式域名为 https://vorlinx.dekuan.org/，仓库根目录 `CNAME` 为 `vorlinx.dekuan.org`。Google Search Console 应使用这个域名的网址前缀，提交 https://vorlinx.dekuan.org/sitemap.xml；旧域名若已有收录，还需在平台完成相应迁移检查。
+当前正式域名为 https://vostlinx.dekuan.org/，仓库根目录 `CNAME` 为 `vostlinx.dekuan.org`。Google Search Console 应使用这个域名的网址前缀，提交 https://vostlinx.dekuan.org/sitemap.xml；旧域名若已有收录，还需在平台完成相应迁移检查。
 
 ### SEO 与 AI 检索内容同步
 

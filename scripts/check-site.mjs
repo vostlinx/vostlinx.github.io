@@ -40,10 +40,10 @@ for(const language of config.languages){
 // Exercise URL selection including legacy query links without a browser.
 const routing=source.slice(source.indexOf('const languageAliases'),source.indexOf('const screenshotLabels'));
 for(const [href,expected]of [
- ['https://vorlinx.dekuan.org/en-us/','en-US'],
- ['https://vorlinx.dekuan.org/zh-hant-tw/','zh-Hant-TW'],
- ['https://vorlinx.dekuan.org/','zh-Hans-CN'],
- ['https://vorlinx.dekuan.org/?lang=zh-TW','zh-Hant-TW']]){
+ ['https://vostlinx.dekuan.org/en-us/','en-US'],
+ ['https://vostlinx.dekuan.org/zh-hant-tw/','zh-Hant-TW'],
+ ['https://vostlinx.dekuan.org/','zh-Hans-CN'],
+ ['https://vostlinx.dekuan.org/?lang=zh-TW','zh-Hant-TW']]){
  const context={URL,location:{href},document:{documentElement:{lang:'zh-Hans-CN'},body:{dataset:{}}}};
  vm.createContext(context);vm.runInContext(routing,context);
  assert.equal(context.languageFromURL(),expected);

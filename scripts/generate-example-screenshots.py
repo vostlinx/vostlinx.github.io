@@ -50,7 +50,7 @@ def base(title,hero=False):
     w,h=(1600,1000) if hero else (1200,800)
     p=[rect(0,0,w,h,'#f5f5f5',18),rect(58,48,w-70,h-62,'#fff',12)]
     for x,c in ((24,'#ff6157'),(45,'#febc2e'),(66,'#28c840')):p.append(circle(x,23,5,c))
-    p += [text(w/2,29,'Vorlinx',15,'#747c84','middle'),text(84,91,title,25,width=w-180),line(58,114,w-12,114,'#edf0f3',1)]
+    p += [text(w/2,29,'Vostlinx',15,'#747c84','middle'),text(84,91,title,25,width=w-180),line(58,114,w-12,114,'#edf0f3',1)]
     for i in range(5):
         p += [rect(12,145+i*60,34,34,'#e9eef5' if i==0 else '#f5f5f5',9),rect(22,155+i*60,14,13,'none',3,'#8796a5')]
     return p
@@ -148,7 +148,7 @@ def reading():
 def import_scene():
     p=base(L('从手机导入','從手機匯入','Import from your phone'))
     p += [rect(120,165,330,570,'#fafbfc',35,'#dce3eb'),rect(140,220,290,450,'#fff',8),text(285,202,L('手机浏览器','手機瀏覽器','Phone browser'),19,'#7f8b98','middle')]
-    p += icon(285,310,'IMG',90)+[text(285,400,file(17),24,anchor='middle',width=270),rect(165,459,240,54,'#edf4ff',27),text(285,495,L('发送到 Vorlinx','傳送到 Vorlinx','Send to Vorlinx'),23,BLUE,'middle',width=220)]
+    p += icon(285,310,'IMG',90)+[text(285,400,file(17),24,anchor='middle',width=270),rect(165,459,240,54,'#edf4ff',27),text(285,495,L('发送到 Vostlinx','傳送到 Vostlinx','Send to Vostlinx'),23,BLUE,'middle',width=220)]
     p += [line(490,420,655,420),rect(690,175,440,545,'#f8faff',20),text(910,235,L('扫码，加入这组资料','掃碼，加入這組資料','Scan to add your files'),28,anchor='middle',width=390)]
     p += [rect(824,278,172,172,'#fff',12,'#dce5f1'),text(910,350,'QR',40,'#98a9bd','middle'),text(910,395,L('演示占位','示意位置','Placeholder'),17,'#9aa7b7','middle')]
     p += [text(910,509,L('同一局域网 · 二维码或链接','同一區域網路 · QR Code 或連結','Same local network · QR code or link'),21,'#7f8d9d','middle',width=400)]+icon(766,590,'IMG',52)
@@ -181,7 +181,7 @@ def recipient():
 def backup():
     p=base(L('加密备份','加密備份','Encrypted backup'))
     p += [rect(140,165,970,570,'#fafbfc',20),circle(210,235,30,'#eaf2ff'),text(210,245,'✓',28,BLUE,'middle'),text(270,230,L('加密后，再保存。','加密後，再儲存。','Encrypt first. Then save.'),32,width=750),text(270,270,L('备份你自己的资料库','備份你自己的資料庫','Back up your personal library'),24,'#7d8b99',width=750)]
-    rows=[(L('备份位置','備份位置','Backup location'),'… / Vorlinx Backups'),(L('备份方式','備份方式','Backup method'),L('自动备份 · 加密保存','自動備份 · 加密儲存','Automatic · Encrypted')),(L('保存范围','儲存範圍','Contents'),L('个人文件与应用数据','個人檔案與應用資料','Personal files and app data'))]
+    rows=[(L('备份位置','備份位置','Backup location'),'… / Vostlinx Backups'),(L('备份方式','備份方式','Backup method'),L('自动备份 · 加密保存','自動備份 · 加密儲存','Automatic · Encrypted')),(L('保存范围','儲存範圍','Contents'),L('个人文件与应用数据','個人檔案與應用資料','Personal files and app data'))]
     for i,(a,b) in enumerate(rows):
         y=365+i*110
         p += [text(185,y,a,22,'#85919f',width=860),text(185,y+40,b,28,width=860)]
@@ -190,7 +190,7 @@ def backup():
 def search():
     p=[rect(0,0,1200,600,'#f5f5f5',18),rect(20,50,1160,530,'#fff',14)]
     for x,c in ((24,'#ff6157'),(45,'#febc2e'),(66,'#28c840')):p.append(circle(x,23,5,c))
-    p += [text(600,29,'Vorlinx',15,'#747c84','middle'),text(68,108,L('自然语言搜索','自然語言搜尋','Natural language search'),26)]
+    p += [text(600,29,'Vostlinx',15,'#747c84','middle'),text(68,108,L('自然语言搜索','自然語言搜尋','Natural language search'),26)]
     p += [rect(65,140,1070,72,'#f7faff',18,'#c9dcf7'),text(94,185,L('那张讲注意力分散的图片','那張講注意力分散的圖片','The image about getting distracted'),28,width=930)]
     p += [text(68,260,L('从资料内容中查找','從資料內容中尋找','Find by what is inside'),20,'#85909d')]
     for i,(n,kind,desc) in enumerate(((6,'IMG',L('图片里的文字与视觉内容','圖片裡的文字與視覺內容','Text and visual content in an image')),(0,'PDF',L('相关的阅读资料','相關的閱讀資料','Related reading material')))):
