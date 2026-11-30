@@ -61,7 +61,7 @@ function information(copy,page){
  const body=page==='404' ? p('error404Body') : page==='faq' ? ['faqRelay','faqDocument','faqLocal','faqModels','faqStart','faqSystem','faqShare','faqBackup'].map(pair).join('')+p('backupRoadmap')
   :page==='privacy' ? p('policyIntro')+['policyCollection','policyLocal','policyPermissions','policyNetwork','policySharing','policyBackup','policyRetention','policyContact'].map(pair).join('')
   :page==='support' ? pair('supportDownload')+p('supportRecommended')+'<section id="contact">'+pair('supportContact')+'</section><h2 data-i18n="footerLicense">'+escape(copy.footerLicense)+'</h2>'+p('licenseBody')+'<p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-i18n="licenseLink">'+escape(copy.licenseLink)+'</a></p>'
-  :'<h2 data-i18n="aboutTitle">'+escape(copy.aboutTitle)+'</h2>'+p('aboutBody')+p('productDefinition');
+  :'<h2 data-i18n="aboutTitle">'+escape(copy.aboutTitle)+'</h2>'+p('aboutBody')+p('productDefinition')+'<p class="about-company"><span data-i18n="aboutCompanyPrefix">'+escape(copy.aboutCompanyPrefix)+'</span><a href="https://www.dekuan.org/" target="_blank" rel="noopener noreferrer" data-i18n="footerCompany">'+escape(copy.footerCompany)+'</a><span data-i18n="aboutCompanySuffix">'+escape(copy.aboutCompanySuffix)+'</span></p>';
  return `<main class="information-page shell"><a class="back-home" href="/zh-hans-cn/" data-page-link="" data-i18n="backHome">${escape(copy.backHome)}</a><h1 data-i18n="${pageKeys[page]}">${escape(copy[pageKeys[page]])}</h1><article>${body}</article></main>`;
 }
 function render(language,page=''){

@@ -65,6 +65,8 @@ img[data-screenshot]{cursor:zoom-in}img[data-screenshot]:focus-visible{outline:2
 .hero-link-highlight{display:inline-block;padding:.12em .3em .16em;margin-inline:.06em;border-radius:32px;background:var(--accent);color:#fff;line-height:1.12;letter-spacing:inherit}
 .relay-story{padding:56px 0 48px}.relay-story>.story-copy{text-align:center;max-width:850px;margin:0 auto 30px}.relay-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:0 0 38px}.relay-steps li{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;min-height:64px;padding:14px;background:#f5f5f5;border-radius:12px;font-size:16px;line-height:1.6}.relay-steps li:not(:last-child)::after{content:"→";position:absolute;right:-20px;color:#929ba3}.relay-story>.visual{max-width:900px;margin:auto}.relay-note{max-width:820px;margin:20px auto 0;text-align:center;font-size:13px;line-height:1.9;color:#7b8794}
 @media(max-width:700px){.relay-story{padding:32px 0}.relay-steps{gap:12px;margin-bottom:26px;grid-template-columns:1fr 1fr}.relay-steps li{font-size:14px;min-height:60px}.relay-steps li::after{display:none}.relay-story>.story-copy{margin-bottom:24px}.relay-note{font-size:13px;text-align:left}}
+
+.about-company a{color:#626a72;text-decoration:none}.about-company a:hover{color:var(--accent);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px}
 </style>
 <!-- INLINE-CSS:END -->
 <!-- SEO:START -->
@@ -103,7 +105,7 @@ img[data-screenshot]{cursor:zoom-in}img[data-screenshot]:focus-visible{outline:2
 </div></header>
   </div>
   <noscript><nav class="no-script-languages" aria-label="Languages"><a href="/zh-hans-cn/" lang="zh-Hans-CN">简体中文</a><a href="/zh-hant-tw/" lang="zh-Hant-TW">繁體中文</a><a href="/en-us/" lang="en-US">English</a></nav></noscript>
-  <main class="information-page shell"><a class="back-home" href="/zh-hant-tw/" data-page-link="" data-i18n="backHome">返回首頁</a><h1 data-i18n="pageAboutTitle">關於 Vostlinx</h1><article><h2 data-i18n="aboutTitle">連結檔案，也讓多個 AI 協同工作。</h2><p data-i18n="aboutBody">Vostlinx 是面向 macOS 的個人應用程式，讓檔案整理與 AI 協作匯於一處。在畫布上整理、連結與分組資料，透過 AI 接力對齊工作目標、分派任務、共享目前的工作上下文，協同推進工作；透過 AI 文件助手開啟文件、跳轉頁面與開始朗讀。</p><p data-i18n="productDefinition">Vostlinx 讓檔案整理與 AI 協作匯於一處。整理、連結與分組檔案資料，連接多個 AI 工具，協同完成任務。自然語言搜尋、文件閱讀、摹音朗讀、極簡 Markdown 編輯。檔案本地管理，內建 AI 本機執行，無訂閱，無雲端費用。</p></article></main>
+  <main class="information-page shell"><a class="back-home" href="/zh-hant-tw/" data-page-link="" data-i18n="backHome">返回首頁</a><h1 data-i18n="pageAboutTitle">關於 Vostlinx</h1><article><h2 data-i18n="aboutTitle">連結檔案，也讓多個 AI 協同工作。</h2><p data-i18n="aboutBody">Vostlinx 是面向 macOS 的個人應用程式，讓檔案整理與 AI 協作匯於一處。在畫布上整理、連結與分組資料，透過 AI 接力對齊工作目標、分派任務、共享目前的工作上下文，協同推進工作；透過 AI 文件助手開啟文件、跳轉頁面與開始朗讀。</p><p data-i18n="productDefinition">Vostlinx 讓檔案整理與 AI 協作匯於一處。整理、連結與分組檔案資料，連接多個 AI 工具，協同完成任務。自然語言搜尋、文件閱讀、摹音朗讀、極簡 Markdown 編輯。檔案本地管理，內建 AI 本機執行，無訂閱，無雲端費用。</p><p class="about-company"><span data-i18n="aboutCompanyPrefix">Vostlinx 是</span><a href="https://www.dekuan.org/" target="_blank" rel="noopener noreferrer" data-i18n="footerCompany">德寬科技</a><span data-i18n="aboutCompanySuffix">推出的本地 AI 應用程式。</span></p></article></main>
 <footer class="site-footer"><div class="footer-grid shell">
 <div class="footer-brand"><a href="/zh-hant-tw/" data-page-link="" aria-label="Vostlinx"><img src="/assets/shared/vostlinx-brand-512.png" width="512" height="114" alt="Vostlinx"></a><p data-i18n="footerBlurb">把常用資料留在眼前，讓檔案與思路都有自己的位置。</p><span data-i18n="localLabel">本地 AI · 無訂閱 · 無雲端費用</span></div>
 <nav class="footer-column"><h2 data-i18n="footerProduct">產品</h2><button type="button" data-download data-i18n="download">下載</button><a href="/zh-hant-tw/about/" data-page-link="about" data-i18n="footerAbout">關於 Vostlinx</a></nav>
@@ -301,6 +303,8 @@ const messages = {
     "seoTitle": "Vostlinx｜本地文件整理与多 AI 接力协作",
     "footerFaq": "常见问题",
     "footerCompany": "德宽科技",
+    "aboutCompanyPrefix": "Vostlinx 是",
+    "aboutCompanySuffix": "推出的本地 AI 应用。",
     "footerPrivacy": "隐私政策",
     "footerSupport": "支持与联系",
     "faqLocalQ": "AI 功能需要上传文件吗？",
@@ -482,6 +486,8 @@ const messages = {
     "seoTitle": "Vostlinx｜本地檔案整理與多 AI 接力協作",
     "footerFaq": "常見問題",
     "footerCompany": "德寬科技",
+    "aboutCompanyPrefix": "Vostlinx 是",
+    "aboutCompanySuffix": "推出的本地 AI 應用程式。",
     "footerPrivacy": "隱私權政策",
     "footerSupport": "支援與聯絡",
     "faqLocalQ": "AI 功能需要上傳檔案嗎？",
@@ -663,6 +669,8 @@ const messages = {
     "seoTitle": "Vostlinx | Local Files, AI Relay & Multi-AI Collaboration",
     "footerFaq": "Common questions",
     "footerCompany": "Dekuan Technology",
+    "aboutCompanyPrefix": "Vostlinx is a local AI app by ",
+    "aboutCompanySuffix": ".",
     "footerPrivacy": "Privacy policy",
     "footerSupport": "Support & contact",
     "faqLocalQ": "Do AI features upload my files?",
