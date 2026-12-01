@@ -87,6 +87,7 @@ function render(language,page=''){
   .replace(/(<span id="language-current">)[\s\S]*?(<\/span>)/,`$1${names[language]}$2`)
   .replace(/<a[^>]+data-language="([^"]+)"[^>]*>/g,(tag,l)=>tag.replace(/aria-checked="[^"]+"/,`aria-checked="${l===language}"`).replace(/href="[^"]+"/,`href="${languagePath(l,page)}"`))
   .replace(/<a[^>]+data-page-link="([^"]*)"[^>]*>/g,(tag,target)=>tag.replace(/href="[^"]+"/,`href="${languagePath(language,target)}"`))
+  .replace(/<a[^>]+data-download-link="[^"]*"[^>]*>/g,tag=>tag.replace(/href="[^"]+"/,`href="${escape(config.downloadUrl)}"`))
   .replace(/<img[^>]+data-screenshot="([^"]+)"[^>]*>/g,(tag,name)=>renderImage(tag,name,language,copy))
   .replace(/(src|href)="(assets\/[^" ]+|(?:app|i18n)\.js|(?:base|canvas|layout|style)\.css)"/g,'$1="/$2"');
  const title=page ? copy[pageKeys[page]]+" | Vostlinx" : copy.seoTitle,description=page==='404'?copy.error404Body:page?copy[page+'Description']:copy.seoDescription,image=url(images[language].link.src);

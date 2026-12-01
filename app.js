@@ -15,6 +15,26 @@ document.querySelectorAll('[data-icon]').forEach(el => {
   el.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${icons[el.dataset.icon] || ''}</svg>`;
 });
 
+const downloadDialog = document.querySelector('#download-dialog');
+if (typeof downloadDialog?.showModal === 'function') {
+  document.querySelectorAll('[data-open-download]').forEach(link => {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      downloadDialog.showModal();
+      event.preventDefault();
+    });
+  });
+
+  downloadDialog.addEventListener('click', event => {
+    if (event.target !== downloadDialog) return;
+    const {left, top, right, bottom} = downloadDialog.getBoundingClientRect();
+    if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) {
+      downloadDialog.close();
+    }
+  });
+}
+
 // Use the full-resolution PNG rather than the thumbnail selected by <picture>.
 const screenshotImages = document.querySelectorAll('img[data-screenshot]');
 if (screenshotImages.length) {

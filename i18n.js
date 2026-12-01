@@ -1,6 +1,10 @@
 const messages = {
   "zh-Hans-CN": {
     "download": "下载",
+    "downloadTitle": "下载 Vostlinx",
+    "downloadClose": "关闭",
+    "downloadCompatibility": ["仅适用于搭载 Apple 芯片（ARM64）的 Mac 电脑。", "需要 macOS 14 或更新版本。"],
+    "downloadMac": "下载 macOS 版（Apple 芯片）",
     "languageLabel": "选择语言",
     "localLabel": "本地 AI · 无订阅 · 无云端费用",
     "heroTitle": ["文件一眼看全，", "连接随你所愿。"],
@@ -185,6 +189,10 @@ const messages = {
   },
   "zh-Hant-TW": {
     "download": "下載",
+    "downloadTitle": "下載 Vostlinx",
+    "downloadClose": "關閉",
+    "downloadCompatibility": ["僅適用於搭載 Apple 晶片（ARM64）的 Mac 電腦。", "需要 macOS 14 或更新版本。"],
+    "downloadMac": "下載 macOS 版（Apple 晶片）",
     "languageLabel": "選擇語言",
     "localLabel": "本地 AI · 無訂閱 · 無雲端費用",
     "heroTitle": ["檔案一眼看全，", "連結隨你所願。"],
@@ -369,6 +377,10 @@ const messages = {
   },
   "en-US": {
     "download": "Download",
+    "downloadTitle": "Download Vostlinx",
+    "downloadClose": "Close",
+    "downloadCompatibility": ["For Mac computers with Apple silicon (ARM64) only.", "Requires macOS 14 or later."],
+    "downloadMac": "Get Vostlinx for macOS (Apple silicon)",
     "languageLabel": "Choose language",
     "localLabel": "Local AI · No subscription · No cloud fees",
     "heroTitle": ["All your files at a glance.", "Link your way."],
