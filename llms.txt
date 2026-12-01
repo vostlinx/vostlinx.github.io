@@ -1,13 +1,13 @@
 # Vostlinx
 
-> Organize and link files on your Mac. Use AI Relay for multi-AI collaboration and AI Document Assistant for reading. Local AI search, voice cloning, Markdown editing and encrypted backups.
+> Bring scattered files onto one canvas. Link, group, read and edit them. Listen to PDF and Markdown documents in a voice you love, and let multiple AI assistants collaborate through AI Relay. Files stay local, with built-in AI running on your Mac. No subscription or cloud fees.
 
 Official website: https://vostlinx.dekuan.org/
 
 ## Language pages
-- [简体中文](https://vostlinx.dekuan.org/zh-hans-cn/): Vostlinx 将文件整理与 AI 协作汇于一处：画布连接、分组资料，多 AI 接力协同完成工作。自然语言搜索、PDF 阅读、摹音朗读、Markdown 编辑与加密备份，文件本地管理，内置 AI 本机运行。
-- [繁體中文](https://vostlinx.dekuan.org/zh-hant-tw/): Vostlinx 將檔案整理與 AI 協作匯於一處：畫布連結、分組資料，多 AI 接力協同完成工作。自然語言搜尋、PDF 閱讀、摹音朗讀、Markdown 編輯與加密備份，檔案本地管理，內建 AI 本機執行。
-- [English](https://vostlinx.dekuan.org/en-us/): Organize and link files on your Mac. Use AI Relay for multi-AI collaboration and AI Document Assistant for reading. Local AI search, voice cloning, Markdown editing and encrypted backups.
+- [简体中文](https://vostlinx.dekuan.org/zh-hans-cn/): 将散落的文件放在一张画布上，自由连接、分组，随时阅读与编辑。用你喜欢的声音朗读 PDF 与 Markdown 文档，让多个 AI 接力协同完成工作。文件本地管理，内置 AI 本机运行，无订阅、无云端费用。
+- [繁體中文](https://vostlinx.dekuan.org/zh-hant-tw/): 將散落的檔案放在一張畫布上，自由連結、分組，隨時閱讀與編輯。用你喜歡的聲音朗讀 PDF 與 Markdown 文件，讓多個 AI 接力協同完成工作。檔案本地管理，內建 AI 本機執行，無訂閱、無雲端費用。
+- [English](https://vostlinx.dekuan.org/en-us/): Bring scattered files onto one canvas. Link, group, read and edit them. Listen to PDF and Markdown documents in a voice you love, and let multiple AI assistants collaborate through AI Relay. Files stay local, with built-in AI running on your Mac. No subscription or cloud fees.
 
 ## 简体中文
 

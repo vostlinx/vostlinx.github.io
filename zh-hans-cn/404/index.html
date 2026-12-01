@@ -20,8 +20,8 @@
 .language-menu>a{display:block;width:100%;padding:10px 16px;text-align:left;color:#58636d;font-size:13px;line-height:20px;white-space:nowrap;text-decoration:none}.language-menu>a:hover,.language-menu>a:focus-visible{color:var(--accent);background:transparent}.language-menu>a:focus-visible{text-decoration:underline;text-underline-offset:4px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .intro{display:grid;grid-template-columns:minmax(0,1fr);padding:40px 0 47px;text-align:center}
-.intro>h1{grid-area:1/1;font-size:clamp(44px,4.65vw,62px);font-weight:400;line-height:1.36;letter-spacing:-.045em;margin:0}
-.intro>h1:lang(en){font-size:58px;letter-spacing:-.05em}
+.intro>:is(h1,.intro-title){grid-area:1/1;font-size:clamp(44px,4.65vw,62px);font-weight:400;line-height:1.36;letter-spacing:-.045em;margin:0}
+.intro>:is(h1,.intro-title):lang(en){font-size:58px;letter-spacing:-.05em}
 .intro>.intro-copy{grid-area:2/1;font-size:16px;line-height:1.9;margin:22px 0 0;color:#626a72}
 .intro>.product-definition{grid-area:3/1;max-width:760px;margin:20px auto 0;font-size:14px;line-height:1.9;color:#626a72}
 .intro>.intro-measure{visibility:hidden;pointer-events:none;user-select:none}
@@ -42,7 +42,7 @@
 @media(max-width:1000px){.shell{width:calc(100% - 112px)}.masthead{width:calc(100% - 56px)}.hero-shot{width:calc(100% - 96px)}.story-row{gap:32px}.story-copy h2{font-size:27px}.story-copy p br{display:none}.footer-grid{gap:28px;grid-template-columns:1.8fr 1fr 1fr 1fr}.footer-brand img{width:165px}}
 @media(max-width:700px){
  :root{scroll-padding-top:190px}.shell{width:calc(100% - 72px)}.masthead{height:auto;min-height:104px;width:calc(100% - 36px);padding:20px 0 13px;flex-wrap:wrap;gap:12px}.masthead .brand-image{width:120px}.header-actions{grid-template-columns:84px 84px;grid-template-areas:"note note" "download language";gap:8px 10px}.local-label{grid-area:note;justify-content:flex-end;font-size:9px;gap:4px}.local-label svg{width:10px;height:10px}.download-button{grid-area:download;width:84px;height:26px;border-radius:13px;font-size:12px;padding:0 14px}.language-control{grid-area:language;width:84px}.language-trigger{height:26px;font-size:11px;padding:3px 0}.language-menu{min-width:136px}
- .intro{padding:29px 0 34px}.intro>h1{font-size:42px;line-height:1.4}.intro>h1:lang(en){font-size:35px;line-height:1.4;letter-spacing:-.045em}.intro>.intro-copy{font-size:13px;margin-top:19px}.hero-shot{width:calc(100% - 56px);margin-bottom:32px}.hero-shot img,.hero-shot video{box-shadow:0 12px 30px -14px rgb(24 32 44 / 14%),0 2px 8px rgb(24 32 44 / 3%)}
+ .intro{padding:29px 0 34px}.intro>:is(h1,.intro-title){font-size:42px;line-height:1.4}.intro>:is(h1,.intro-title):lang(en){font-size:35px;line-height:1.4;letter-spacing:-.045em}.intro>.intro-copy{font-size:13px;margin-top:19px}.hero-shot{width:calc(100% - 56px);margin-bottom:32px}.hero-shot img,.hero-shot video{box-shadow:0 12px 30px -14px rgb(24 32 44 / 14%),0 2px 8px rgb(24 32 44 / 3%)}
  .story-row,.story-row.image-right{display:flex;flex-direction:column;gap:22px;padding:28px 0}.story-row>.story-copy{order:0;width:100%;text-align:center;padding:0}.story-row>.visual{order:1;width:100%}.story-copy h2{font-size:27px}.story-copy p:not(.eyebrow){max-width:360px;margin-inline:auto}.story-copy .eyebrow{margin-bottom:9px}.story-copy p.roadmap-note:not(.eyebrow){font-size:14px}.visual img,.visual video{box-shadow:0 8px 24px -12px rgb(24 32 44 / 12%),0 2px 6px rgb(24 32 44 / 3%)}.sharing-story,.search-story{padding:28px 0}.sharing-pair{grid-template-columns:1fr;gap:24px}.sharing-story h2 br{display:block}.search-story>.story-copy{margin-bottom:22px}
  .local-end{margin-top:28px;padding:25px 0;gap:13px;flex-wrap:wrap}.end-lock{padding:10px}.end-lock svg{width:18px;height:18px}.local-end>div{flex:1;min-width:0}.local-end h2{font-size:16px;margin-bottom:9px}.local-end .end-note{font-size:12px;flex:auto;margin-left:51px}.local-end .end-note br{display:none}
  .faq-preview{padding-top:36px}.faq-preview>h2{font-size:25px;margin-bottom:20px}.faq-preview summary{font-size:16px;padding:18px 0}.site-footer{margin-top:36px}.footer-grid{grid-template-columns:1fr 1fr;gap:32px;padding:40px 0}.footer-brand{grid-column:1/-1}.footer-brand img{width:170px}.footer-brand p{max-width:100%}.footer-bottom{flex-direction:column;gap:8px}.information-page{padding:30px 0 48px}.information-page h1{font-size:30px}
@@ -78,7 +78,23 @@ img[data-screenshot]{cursor:zoom-in}img[data-screenshot]:focus-visible{outline:2
 .download-close:hover{background:#e9edf1}
 .download-dialog .download-button{width:100%;height:auto;min-height:42px;padding:8px 14px;border-radius:21px;font-size:14px;line-height:1.4;text-align:center}
 @media(max-width:440px){.download-dialog{padding-inline:22px}}
+
+/* Calm sweep beneath a sharp, independently masked brand icon. */
+.responsive-shot{position:relative;isolation:isolate;border-radius:12px;overflow:hidden;background:#f5f5f5}
+.responsive-shot img{position:relative;z-index:3;transition:opacity .55s ease;opacity:1}
+.responsive-shot[data-loading] img{opacity:0;pointer-events:none}
+.responsive-shot::before{content:"";position:absolute;inset:0;z-index:0;border-radius:inherit;background:#f3f4f5 linear-gradient(105deg,transparent 28%,rgb(255 255 255 / 75%) 48%,transparent 68%) no-repeat;background-size:250% 100%;opacity:0;pointer-events:none;transition:opacity .55s ease}
+.responsive-shot[data-loading]::before{opacity:1;animation:screenshot-shimmer 2.8s ease-in-out infinite}
+.responsive-shot::after{content:"";position:absolute;left:50%;top:50%;z-index:2;width:clamp(32px,4vw,52px);aspect-ratio:1;transform:translate(-50%,-50%);background:#8d8d8d;opacity:0;pointer-events:none;transition:opacity .3s ease;-webkit-mask:var(--loading-logo) center/contain no-repeat;mask:var(--loading-logo) center/contain no-repeat}
+.responsive-shot[data-loading]::after{opacity:.8}
+.responsive-shot[data-load-error]::before{animation:none}.responsive-shot[data-load-error]::after{opacity:0}
+@keyframes screenshot-shimmer{0%{background-position:180% 0}80%,100%{background-position:-80% 0}}
+:root{--loading-logo:url("data:image/png;base64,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")}
+.screenshot-retry{position:absolute;z-index:4;left:50%;top:50%;transform:translate(-50%,-50%);max-width:90%;padding:10px 16px;border:0;border-radius:20px;background:#fff;color:#626a72;font:inherit;font-size:14px;cursor:pointer;box-shadow:0 2px 12px #17212b0a}
+.screenshot-retry[hidden]{display:none}.screenshot-retry:hover{color:var(--accent)}
+@media(prefers-reduced-motion:reduce){.responsive-shot::before{animation:none!important}.responsive-shot img{transition:none}}
 </style>
+<noscript><style>.responsive-shot[data-loading]::before,.responsive-shot[data-loading]::after{display:none}.responsive-shot[data-loading] img{opacity:1}</style></noscript>
 <!-- INLINE-CSS:END -->
 <!-- SEO:START -->
   <title>没有找到这个页面 | Vostlinx</title>
@@ -167,6 +183,62 @@ if (typeof downloadDialog?.showModal === 'function') {
     }
   });
 }
+
+// Keep the reserved image area covered until the selected resource is decoded.
+const screenshotLoadStates = new WeakMap();
+function beginScreenshotLoading(image) {
+  const state = screenshotLoadStates.get(image);
+  if (!state) return;
+  state.version++;
+  state.picture.dataset.loading = 'true';
+  state.picture.removeAttribute('data-load-error');
+  state.picture.setAttribute('aria-busy', 'true');
+  state.retry.hidden = true;
+}
+document.querySelectorAll('img[data-screenshot]').forEach(image => {
+  const picture = image.closest('picture');
+  const retry = document.createElement('button');
+  retry.type = 'button';
+  retry.className = 'screenshot-retry';
+  retry.hidden = true;
+  const state = {picture, retry, version: 0};
+  screenshotLoadStates.set(image, state);
+  picture.append(retry);
+  const failed = () => {
+    const lang = document.documentElement.lang;
+    retry.textContent = lang.startsWith('en') ? 'Image unavailable · Retry' : lang === 'zh-Hant-TW' ? '圖片載入失敗 · 重試' : '图片加载失败 · 重试';
+    picture.dataset.loadError = 'true';
+    picture.setAttribute('aria-busy', 'false');
+    retry.hidden = false;
+  };
+  const ready = async () => {
+    const version = state.version;
+    try { await image.decode(); } catch {
+      if (version === state.version && image.complete && !image.naturalWidth) failed();
+      return;
+    }
+    if (version !== state.version) return;
+    picture.removeAttribute('data-loading');
+    picture.removeAttribute('data-load-error');
+    picture.setAttribute('aria-busy', 'false');
+    retry.hidden = true;
+  };
+  image.addEventListener('load', ready);
+  image.addEventListener('error', failed);
+  retry.addEventListener('click', () => {
+    beginScreenshotLoading(image);
+    const attempt = Date.now();
+    const bust = value => { const url = new URL(value, location.href); url.searchParams.set('retry', attempt); return url.href; };
+    const source = picture.querySelector('source');
+    source.srcset = source.srcset.split(',').map(candidate => {
+      const [url, width] = candidate.trim().split(/\s+/);
+      return bust(url) + ' ' + width;
+    }).join(', ');
+    image.src = bust(image.src);
+  });
+  beginScreenshotLoading(image);
+  if (image.complete) image.naturalWidth ? ready() : failed();
+});
 
 // Use the full-resolution PNG rather than the thumbnail selected by <picture>.
 const screenshotImages = document.querySelectorAll('img[data-screenshot]');
@@ -320,7 +392,7 @@ const messages = {
     "searchBody": "用自然语言描述你记得的内容，从本地资料库中找回文字、文档和图片。",
     "searchCaption": "记得内容，就有找回资料的线索。",
     "productDefinition": "Vostlinx 让文件整理与 AI 协作汇于一处。整理、连接与分组文件资料，连接多个 AI 工具，协同完成任务。自然语言搜索、文档阅读、摹音朗读、极简 Markdown 编辑。文件本地管理，内置 AI 本机运行，无订阅，无云端费用。",
-    "seoTitle": "Vostlinx｜本地文件整理与多 AI 接力协作",
+    "seoTitle": "Vostlinx｜一张画布，整理所有文件；摹音朗读、极简 Markdown 编辑与多 AI 接力协作",
     "footerFaq": "常见问题",
     "footerCompany": "德宽科技",
     "aboutCompanyPrefix": "Vostlinx 是",
@@ -391,7 +463,7 @@ const messages = {
       "模型需提前准备。",
       "局域网访问由你主动开启。"
     ],
-    "seoDescription": "Vostlinx 将文件整理与 AI 协作汇于一处：画布连接、分组资料，多 AI 接力协同完成工作。自然语言搜索、PDF 阅读、摹音朗读、Markdown 编辑与加密备份，文件本地管理，内置 AI 本机运行。",
+    "seoDescription": "将散落的文件放在一张画布上，自由连接、分组，随时阅读与编辑。用你喜欢的声音朗读 PDF 与 Markdown 文档，让多个 AI 接力协同完成工作。文件本地管理，内置 AI 本机运行，无订阅、无云端费用。",
     "faqDescription": "了解 Vostlinx 的 AI 接力、多 AI 协作、AI 文档助手、本地 AI、模型准备、文件整理、跨设备传输与加密备份。",
     "privacyDescription": "了解 Vostlinx 如何在本地处理文件、语音和 AI 数据，以及权限、模型下载、局域网分享、加密备份与资料删除。",
     "supportDescription": "Vostlinx 的下载渠道、Apple M1 与 macOS 26 推荐配置、联系与反馈信息，以及用户许可。",
@@ -508,7 +580,7 @@ const messages = {
     "searchBody": "用自然語言描述你記得的內容，從本地資料庫中找回文字、文件和圖片。",
     "searchCaption": "記得內容，就有找回資料的線索。",
     "productDefinition": "Vostlinx 讓檔案整理與 AI 協作匯於一處。整理、連結與分組檔案資料，連接多個 AI 工具，協同完成任務。自然語言搜尋、文件閱讀、摹音朗讀、極簡 Markdown 編輯。檔案本地管理，內建 AI 本機執行，無訂閱，無雲端費用。",
-    "seoTitle": "Vostlinx｜本地檔案整理與多 AI 接力協作",
+    "seoTitle": "Vostlinx｜一張畫布，整理所有檔案；摹音朗讀、極簡 Markdown 編輯與多 AI 接力協作",
     "footerFaq": "常見問題",
     "footerCompany": "德寬科技",
     "aboutCompanyPrefix": "Vostlinx 是",
@@ -579,7 +651,7 @@ const messages = {
       "模型需事先準備。",
       "區域網路存取由你主動開啟。"
     ],
-    "seoDescription": "Vostlinx 將檔案整理與 AI 協作匯於一處：畫布連結、分組資料，多 AI 接力協同完成工作。自然語言搜尋、PDF 閱讀、摹音朗讀、Markdown 編輯與加密備份，檔案本地管理，內建 AI 本機執行。",
+    "seoDescription": "將散落的檔案放在一張畫布上，自由連結、分組，隨時閱讀與編輯。用你喜歡的聲音朗讀 PDF 與 Markdown 文件，讓多個 AI 接力協同完成工作。檔案本地管理，內建 AI 本機執行，無訂閱、無雲端費用。",
     "faqDescription": "瞭解 Vostlinx 的 AI 接力、多 AI 協作、AI 文件助手、本地 AI、模型準備、檔案整理、跨裝置傳輸與加密備份。",
     "privacyDescription": "瞭解 Vostlinx 如何在本地處理檔案、語音和 AI 資料，以及權限、模型下載、區域網路分享、加密備份與資料刪除。",
     "supportDescription": "Vostlinx 的下載管道、Apple M1 與 macOS 26 建議配置、聯絡與回饋資訊，以及使用者授權。",
@@ -696,7 +768,7 @@ const messages = {
     "searchBody": "Describe what you remember in natural language to find text, documents and images in your local library.",
     "searchCaption": "What you remember is a clue to finding your files.",
     "productDefinition": "Vostlinx brings file organization and AI collaboration together. Organize, link and group your files. Bring multiple AI tools together to complete tasks. Search in natural language, read documents, listen with voice cloning, and write in a minimal Markdown editor. Files stay local. Built-in AI runs on your Mac. No subscription. No cloud fees.",
-    "seoTitle": "Vostlinx | Local Files, AI Relay & Multi-AI Collaboration",
+    "seoTitle": "Vostlinx | All Your Files on One Canvas; Voice Cloning, Minimal Markdown Editing & Multi-AI Collaboration",
     "footerFaq": "Common questions",
     "footerCompany": "Dekuan Technology",
     "aboutCompanyPrefix": "Vostlinx is a local AI app by ",
@@ -767,7 +839,7 @@ const messages = {
       "Prepare local models before use.",
       "Local network access starts only when you enable it."
     ],
-    "seoDescription": "Organize and link files on your Mac. Use AI Relay for multi-AI collaboration and AI Document Assistant for reading. Local AI search, voice cloning, Markdown editing and encrypted backups.",
+    "seoDescription": "Bring scattered files onto one canvas. Link, group, read and edit them. Listen to PDF and Markdown documents in a voice you love, and let multiple AI assistants collaborate through AI Relay. Files stay local, with built-in AI running on your Mac. No subscription or cloud fees.",
     "faqDescription": "Answers about AI Relay, multi-AI collaboration, AI Document Assistant, local AI, model setup, file organization, cross-device transfers and encrypted backups.",
     "privacyDescription": "How Vostlinx handles local files, speech and AI data, permissions, model downloads, local sharing, encrypted backups and deletion.",
     "supportDescription": "Vostlinx distribution, recommended Apple M1 and macOS 26 setup, contact and feedback information, and app license.",
@@ -873,26 +945,6 @@ function renderLocalizedText(element, value) {
   });
 }
 
-// Invisible grid peers reserve each text row's largest translated height.
-// Normal layout handles viewport and font changes without fixed pixel heights.
-function reserveIntroSpace() {
-  if (!intro) return;
-  const fields = [...intro.querySelectorAll('[data-i18n]')];
-  for (const [language, copy] of Object.entries(messages)) {
-    for (const field of fields) {
-      const measurement = field.cloneNode(false);
-      measurement.removeAttribute('data-i18n');
-      measurement.removeAttribute('id');
-      measurement.classList.add('intro-measure');
-      measurement.lang = language;
-      measurement.setAttribute('aria-hidden', 'true');
-      measurement.inert = true;
-      renderLocalizedText(measurement, copy[field.dataset.i18n]);
-      intro.append(measurement);
-    }
-  }
-}
-
 function applyLanguage(language) {
   language = normalizeLanguage(language);
   const copy = messages[language];
@@ -913,6 +965,7 @@ function applyLanguage(language) {
     const resources = JSON.parse(image.dataset.resources)[language];
     const path = resources.src;
     const picture = image.closest('picture');
+    if (image.getAttribute('src') !== path && typeof beginScreenshotLoading === 'function') beginScreenshotLoading(image);
     picture.querySelector('source').srcset = resources.srcset;
     if (image.getAttribute('src') !== path) image.setAttribute('src', path);
     image.alt = copy[screenshotLabels[name]];
@@ -1099,7 +1152,6 @@ languageControl.addEventListener('focusout', event => {
 document.addEventListener('pointerdown', event => {
   if (!languageControl.contains(event.target)) setLanguageMenuOpen(false);
 });
-reserveIntroSpace();
 applyLanguage(languageFromURL());
 </script>
 <!-- INLINE-JS:END -->

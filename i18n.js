@@ -104,7 +104,7 @@ const messages = {
     "searchBody": "用自然语言描述你记得的内容，从本地资料库中找回文字、文档和图片。",
     "searchCaption": "记得内容，就有找回资料的线索。",
     "productDefinition": "Vostlinx 让文件整理与 AI 协作汇于一处。整理、连接与分组文件资料，连接多个 AI 工具，协同完成任务。自然语言搜索、文档阅读、摹音朗读、极简 Markdown 编辑。文件本地管理，内置 AI 本机运行，无订阅，无云端费用。",
-    "seoTitle": "Vostlinx｜本地文件整理与多 AI 接力协作",
+    "seoTitle": "Vostlinx｜一张画布，整理所有文件；摹音朗读、极简 Markdown 编辑与多 AI 接力协作",
     "footerFaq": "常见问题",
     "footerCompany": "德宽科技",
     "aboutCompanyPrefix": "Vostlinx 是",
@@ -175,7 +175,7 @@ const messages = {
       "模型需提前准备。",
       "局域网访问由你主动开启。"
     ],
-    "seoDescription": "Vostlinx 将文件整理与 AI 协作汇于一处：画布连接、分组资料，多 AI 接力协同完成工作。自然语言搜索、PDF 阅读、摹音朗读、Markdown 编辑与加密备份，文件本地管理，内置 AI 本机运行。",
+    "seoDescription": "将散落的文件放在一张画布上，自由连接、分组，随时阅读与编辑。用你喜欢的声音朗读 PDF 与 Markdown 文档，让多个 AI 接力协同完成工作。文件本地管理，内置 AI 本机运行，无订阅、无云端费用。",
     "faqDescription": "了解 Vostlinx 的 AI 接力、多 AI 协作、AI 文档助手、本地 AI、模型准备、文件整理、跨设备传输与加密备份。",
     "privacyDescription": "了解 Vostlinx 如何在本地处理文件、语音和 AI 数据，以及权限、模型下载、局域网分享、加密备份与资料删除。",
     "supportDescription": "Vostlinx 的下载渠道、Apple M1 与 macOS 26 推荐配置、联系与反馈信息，以及用户许可。",
@@ -292,7 +292,7 @@ const messages = {
     "searchBody": "用自然語言描述你記得的內容，從本地資料庫中找回文字、文件和圖片。",
     "searchCaption": "記得內容，就有找回資料的線索。",
     "productDefinition": "Vostlinx 讓檔案整理與 AI 協作匯於一處。整理、連結與分組檔案資料，連接多個 AI 工具，協同完成任務。自然語言搜尋、文件閱讀、摹音朗讀、極簡 Markdown 編輯。檔案本地管理，內建 AI 本機執行，無訂閱，無雲端費用。",
-    "seoTitle": "Vostlinx｜本地檔案整理與多 AI 接力協作",
+    "seoTitle": "Vostlinx｜一張畫布，整理所有檔案；摹音朗讀、極簡 Markdown 編輯與多 AI 接力協作",
     "footerFaq": "常見問題",
     "footerCompany": "德寬科技",
     "aboutCompanyPrefix": "Vostlinx 是",
@@ -363,7 +363,7 @@ const messages = {
       "模型需事先準備。",
       "區域網路存取由你主動開啟。"
     ],
-    "seoDescription": "Vostlinx 將檔案整理與 AI 協作匯於一處：畫布連結、分組資料，多 AI 接力協同完成工作。自然語言搜尋、PDF 閱讀、摹音朗讀、Markdown 編輯與加密備份，檔案本地管理，內建 AI 本機執行。",
+    "seoDescription": "將散落的檔案放在一張畫布上，自由連結、分組，隨時閱讀與編輯。用你喜歡的聲音朗讀 PDF 與 Markdown 文件，讓多個 AI 接力協同完成工作。檔案本地管理，內建 AI 本機執行，無訂閱、無雲端費用。",
     "faqDescription": "瞭解 Vostlinx 的 AI 接力、多 AI 協作、AI 文件助手、本地 AI、模型準備、檔案整理、跨裝置傳輸與加密備份。",
     "privacyDescription": "瞭解 Vostlinx 如何在本地處理檔案、語音和 AI 資料，以及權限、模型下載、區域網路分享、加密備份與資料刪除。",
     "supportDescription": "Vostlinx 的下載管道、Apple M1 與 macOS 26 建議配置、聯絡與回饋資訊，以及使用者授權。",
@@ -480,7 +480,7 @@ const messages = {
     "searchBody": "Describe what you remember in natural language to find text, documents and images in your local library.",
     "searchCaption": "What you remember is a clue to finding your files.",
     "productDefinition": "Vostlinx brings file organization and AI collaboration together. Organize, link and group your files. Bring multiple AI tools together to complete tasks. Search in natural language, read documents, listen with voice cloning, and write in a minimal Markdown editor. Files stay local. Built-in AI runs on your Mac. No subscription. No cloud fees.",
-    "seoTitle": "Vostlinx | Local Files, AI Relay & Multi-AI Collaboration",
+    "seoTitle": "Vostlinx | All Your Files on One Canvas; Voice Cloning, Minimal Markdown Editing & Multi-AI Collaboration",
     "footerFaq": "Common questions",
     "footerCompany": "Dekuan Technology",
     "aboutCompanyPrefix": "Vostlinx is a local AI app by ",
@@ -551,7 +551,7 @@ const messages = {
       "Prepare local models before use.",
       "Local network access starts only when you enable it."
     ],
-    "seoDescription": "Organize and link files on your Mac. Use AI Relay for multi-AI collaboration and AI Document Assistant for reading. Local AI search, voice cloning, Markdown editing and encrypted backups.",
+    "seoDescription": "Bring scattered files onto one canvas. Link, group, read and edit them. Listen to PDF and Markdown documents in a voice you love, and let multiple AI assistants collaborate through AI Relay. Files stay local, with built-in AI running on your Mac. No subscription or cloud fees.",
     "faqDescription": "Answers about AI Relay, multi-AI collaboration, AI Document Assistant, local AI, model setup, file organization, cross-device transfers and encrypted backups.",
     "privacyDescription": "How Vostlinx handles local files, speech and AI data, permissions, model downloads, local sharing, encrypted backups and deletion.",
     "supportDescription": "Vostlinx distribution, recommended Apple M1 and macOS 26 setup, contact and feedback information, and app license.",
@@ -657,26 +657,6 @@ function renderLocalizedText(element, value) {
   });
 }
 
-// Invisible grid peers reserve each text row's largest translated height.
-// Normal layout handles viewport and font changes without fixed pixel heights.
-function reserveIntroSpace() {
-  if (!intro) return;
-  const fields = [...intro.querySelectorAll('[data-i18n]')];
-  for (const [language, copy] of Object.entries(messages)) {
-    for (const field of fields) {
-      const measurement = field.cloneNode(false);
-      measurement.removeAttribute('data-i18n');
-      measurement.removeAttribute('id');
-      measurement.classList.add('intro-measure');
-      measurement.lang = language;
-      measurement.setAttribute('aria-hidden', 'true');
-      measurement.inert = true;
-      renderLocalizedText(measurement, copy[field.dataset.i18n]);
-      intro.append(measurement);
-    }
-  }
-}
-
 function applyLanguage(language) {
   language = normalizeLanguage(language);
   const copy = messages[language];
@@ -697,6 +677,7 @@ function applyLanguage(language) {
     const resources = JSON.parse(image.dataset.resources)[language];
     const path = resources.src;
     const picture = image.closest('picture');
+    if (image.getAttribute('src') !== path && typeof beginScreenshotLoading === 'function') beginScreenshotLoading(image);
     picture.querySelector('source').srcset = resources.srcset;
     if (image.getAttribute('src') !== path) image.setAttribute('src', path);
     image.alt = copy[screenshotLabels[name]];
@@ -883,5 +864,4 @@ languageControl.addEventListener('focusout', event => {
 document.addEventListener('pointerdown', event => {
   if (!languageControl.contains(event.target)) setLanguageMenuOpen(false);
 });
-reserveIntroSpace();
 applyLanguage(languageFromURL());

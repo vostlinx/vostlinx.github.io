@@ -17,11 +17,12 @@ function writeFile(file,content){
  if(!fs.existsSync(file)||fs.readFileSync(file,'utf8')!==content)fs.writeFileSync(file,content);
 }
 const source=fs.readFileSync(path.join(root,'index.html'),'utf8')
+ .replace(/<!-- INTRO-MEASURE:START -->[\s\S]*?<!-- INTRO-MEASURE:END -->/g,'')
  .replace(/<!-- INLINE-CSS:START -->[\s\S]*?<!-- INLINE-CSS:END -->\s*/g,'')
  .replace(/<!-- INLINE-JS:START -->[\s\S]*?<!-- INLINE-JS:END -->\s*/g,'')
  .replace(/<link[^>]+rel="stylesheet"[^>]*>\s*/g,'')
  .replace(/<script[^>]+src="\/?(?:app|i18n)\.js"[^>]*><\/script>\s*/g,'')
- .replace(/<picture class="responsive-shot">[\s\S]*?(<img[^>]+data-screenshot[^>]*>)<\/picture>/g,'$1');
+ .replace(/<picture class="responsive-shot"[^>]*>|<source type="image\/webp"[^>]*>|<\/picture>/g,'');
 execFileSync(process.execPath,[path.join(root,'scripts/prepare-images.mjs')],{stdio:'inherit'});
 const images=JSON.parse(fs.readFileSync(path.join(root,'assets/image-manifest.json'),'utf8'));
 const css=fs.readFileSync(path.join(root,'style.css'),'utf8');
@@ -51,7 +52,7 @@ function renderImage(tag,name,language,copy){
   .replace(/width="[^"]*"/,`width="${item.width}"`).replace(/height="[^"]*"/,`height="${item.height}"`)
   .replace(/ data-(?:dimensions|resources)="[^"]*"/g,'')
   .replace(/>$/,` data-dimensions="${escape(JSON.stringify(dimensions))}" data-resources="${escape(JSON.stringify(resources))}">`);
- return `<picture class="responsive-shot"><source type="image/webp" srcset="${item.srcset}" sizes="${sizes}">${img}</picture>`;
+ return `<picture class="responsive-shot" data-loading="true"><source type="image/webp" srcset="${item.srcset}" sizes="${sizes}">${img}</picture>`;
 }
 const pages=['','faq','privacy','support','about','404'];
 const pageKeys={faq:'pageFaqTitle',privacy:'pagePrivacyTitle',support:'pageSupportTitle',about:'pageAboutTitle','404':'page404Title'};
@@ -90,6 +91,17 @@ function render(language,page=''){
   .replace(/<a[^>]+data-download-link="[^"]*"[^>]*>/g,tag=>tag.replace(/href="[^"]+"/,`href="${escape(config.downloadUrl)}"`))
   .replace(/<img[^>]+data-screenshot="([^"]+)"[^>]*>/g,(tag,name)=>renderImage(tag,name,language,copy))
   .replace(/(src|href)="(assets\/[^" ]+|(?:app|i18n)\.js|(?:base|canvas|layout|style)\.css)"/g,'$1="/$2"');
+ // Reserve the largest translated text rows before the first paint, not at runtime.
+ if(!page){
+  const peers=config.languages.flatMap(l=>[
+   ['heroTitle','intro-title'],['heroCopy','intro-copy'],['productDefinition','product-definition']
+  ].map(([key,cls])=>{
+   const value=messages[l][key],lines=Array.isArray(value)?value:[value];
+   const text=lines.map((line,index)=>key==='heroTitle' && index===1 ? escape(line).replace(/连接|連結|Link/,word=>'<span class="hero-link-highlight">'+word+'</span>') : escape(line)).join('<br>');
+   return `<div class="${cls} intro-measure" lang="${l}" aria-hidden="true" inert>${text}</div>`;
+  })).join('');
+  html=html.replace(/(<section\b[^>]*class="intro[^" ]*[^"]*"[^>]*>)([\s\S]*?)(<\/section>)/,(_,open,content,close)=>open+content+'<!-- INTRO-MEASURE:START -->'+peers+'<!-- INTRO-MEASURE:END -->'+close);
+ }
  const title=page ? copy[pageKeys[page]]+" | Vostlinx" : copy.seoTitle,description=page==='404'?copy.error404Body:page?copy[page+'Description']:copy.seoDescription,image=url(images[language].link.src);
  const schema={'@context':'https://schema.org','@graph':[
   {'@type':'WebSite','@id':url('/#website'),name:'Vostlinx',url:url(languagePath(language)),inLanguage:language},
@@ -101,7 +113,7 @@ function render(language,page=''){
  ...Object.entries({'og:type':'website','og:site_name':'Vostlinx','og:title':title,'og:description':description,'og:url':canonical,'og:image':image,'og:locale':language==='en-US'?'en_US':language==='zh-Hant-TW'?'zh_TW':'zh_CN'}).map(([property,content])=>`<meta property="${property}" content="${escape(content)}">`),
  ...Object.entries({'twitter:card':'summary_large_image','twitter:title':title,'twitter:description':description,'twitter:image':image}).map(([name,content])=>`<meta name="${name}" content="${escape(content)}">`),
  `<script type="application/ld+json" id="site-schema">${JSON.stringify(schema).replaceAll('<','\\u003c')}</script>`];
- html=html.replace('</head>',`<!-- INLINE-CSS:START -->\n<style id="site-styles">${css}</style>\n<!-- INLINE-CSS:END -->\n</head>`).replace('</body>',`<!-- INLINE-JS:START -->\n<script id="site-runtime">${javascript}</script>\n<!-- INLINE-JS:END -->\n</body>`);
+ html=html.replace('</head>',`<!-- INLINE-CSS:START -->\n<style id="site-styles">${css}</style>\n<noscript><style>.responsive-shot[data-loading]::before,.responsive-shot[data-loading]::after{display:none}.responsive-shot[data-loading] img{opacity:1}</style></noscript>\n<!-- INLINE-CSS:END -->\n</head>`).replace('</body>',`<!-- INLINE-JS:START -->\n<script id="site-runtime">${javascript}</script>\n<!-- INLINE-JS:END -->\n</body>`);
  return html.replace('</head>',`<!-- SEO:START -->\n  ${meta.join('\n  ')}\n  <!-- SEO:END -->\n</head>`);
 }
 for(const page of pages)for(const language of config.languages){

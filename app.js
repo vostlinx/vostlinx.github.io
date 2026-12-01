@@ -35,6 +35,62 @@ if (typeof downloadDialog?.showModal === 'function') {
   });
 }
 
+// Keep the reserved image area covered until the selected resource is decoded.
+const screenshotLoadStates = new WeakMap();
+function beginScreenshotLoading(image) {
+  const state = screenshotLoadStates.get(image);
+  if (!state) return;
+  state.version++;
+  state.picture.dataset.loading = 'true';
+  state.picture.removeAttribute('data-load-error');
+  state.picture.setAttribute('aria-busy', 'true');
+  state.retry.hidden = true;
+}
+document.querySelectorAll('img[data-screenshot]').forEach(image => {
+  const picture = image.closest('picture');
+  const retry = document.createElement('button');
+  retry.type = 'button';
+  retry.className = 'screenshot-retry';
+  retry.hidden = true;
+  const state = {picture, retry, version: 0};
+  screenshotLoadStates.set(image, state);
+  picture.append(retry);
+  const failed = () => {
+    const lang = document.documentElement.lang;
+    retry.textContent = lang.startsWith('en') ? 'Image unavailable · Retry' : lang === 'zh-Hant-TW' ? '圖片載入失敗 · 重試' : '图片加载失败 · 重试';
+    picture.dataset.loadError = 'true';
+    picture.setAttribute('aria-busy', 'false');
+    retry.hidden = false;
+  };
+  const ready = async () => {
+    const version = state.version;
+    try { await image.decode(); } catch {
+      if (version === state.version && image.complete && !image.naturalWidth) failed();
+      return;
+    }
+    if (version !== state.version) return;
+    picture.removeAttribute('data-loading');
+    picture.removeAttribute('data-load-error');
+    picture.setAttribute('aria-busy', 'false');
+    retry.hidden = true;
+  };
+  image.addEventListener('load', ready);
+  image.addEventListener('error', failed);
+  retry.addEventListener('click', () => {
+    beginScreenshotLoading(image);
+    const attempt = Date.now();
+    const bust = value => { const url = new URL(value, location.href); url.searchParams.set('retry', attempt); return url.href; };
+    const source = picture.querySelector('source');
+    source.srcset = source.srcset.split(',').map(candidate => {
+      const [url, width] = candidate.trim().split(/\s+/);
+      return bust(url) + ' ' + width;
+    }).join(', ');
+    image.src = bust(image.src);
+  });
+  beginScreenshotLoading(image);
+  if (image.complete) image.naturalWidth ? ready() : failed();
+});
+
 // Use the full-resolution PNG rather than the thumbnail selected by <picture>.
 const screenshotImages = document.querySelectorAll('img[data-screenshot]');
 if (screenshotImages.length) {

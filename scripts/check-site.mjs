@@ -101,3 +101,13 @@ const robots=fs.readFileSync(path.join(root,'robots.txt'),'utf8');
 assert.ok(robots.includes('User-agent: *\nAllow: /'));
 assert.ok(robots.includes(`Sitemap: ${config.baseUrl}sitemap.xml`));
 console.log('PASS: current positioning in multilingual search/social metadata, structured features, FAQ and generated llms.txt; crawling allowed.');
+
+// Initial HTML must reserve translated intro heights before delayed JS executes.
+for(const language of config.languages){
+ const html=documentHTML(path.join(root,language.toLowerCase(),'index.html'));
+ assert.equal((html.match(/class="intro-title intro-measure"/g)||[]).length,3);
+ assert.equal((html.match(/ intro-measure"/g)||[]).length,9);
+ assert.ok(html.indexOf('<!-- INTRO-MEASURE:START -->') < html.indexOf('class="hero-shot"'));
+}
+assert.ok(!source.includes('reserveIntroSpace();'));
+console.log('PASS: translated intro heights reserved in initial HTML without runtime layout insertion.');
