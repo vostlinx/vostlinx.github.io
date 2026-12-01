@@ -15,17 +15,6 @@ document.querySelectorAll('[data-icon]').forEach(el => {
   el.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${icons[el.dataset.icon] || ''}</svg>`;
 });
 
-const downloadDialog = document.querySelector('#download-dialog');
-document.querySelectorAll('[data-download]').forEach(button => {
-  button.addEventListener('click', () => downloadDialog.showModal());
-});
-document.querySelector('#close-download').addEventListener('click', () => downloadDialog.close());
-downloadDialog.addEventListener('click', event => {
-  if (event.target !== downloadDialog) return;
-  const bounds = downloadDialog.getBoundingClientRect();
-  if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) downloadDialog.close();
-});
-
 // Use the full-resolution PNG rather than the thumbnail selected by <picture>.
 const screenshotImages = document.querySelectorAll('img[data-screenshot]');
 if (screenshotImages.length) {

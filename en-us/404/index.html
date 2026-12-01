@@ -13,7 +13,7 @@
 .brand{display:flex;align-items:center}.brand-image{display:block;width:140px;height:auto}
 .header-actions{display:grid;grid-template-columns:max-content 96px 96px;gap:16px;align-items:center;justify-content:end;margin-left:auto}
 .local-label{display:flex;align-items:center;gap:6px;margin:0;font-size:12px;line-height:16px;color:#66717a;white-space:nowrap}.local-label svg{width:14px;height:14px}
-.download-button{display:inline-flex;align-items:center;justify-content:center;width:96px;height:28px;border:0;border-radius:14px;padding:0 18px;background:var(--accent);color:#fff;font-size:13px;font-weight:500;cursor:pointer}.download-button:hover{background:#186ad5}.download-button:active{background:#1661c3}
+.download-button{display:inline-flex;align-items:center;justify-content:center;width:96px;height:28px;border:0;border-radius:14px;padding:0 18px;background:var(--accent);color:#fff;font-size:13px;font-weight:500;text-decoration:none;cursor:pointer}.download-button:hover{background:#186ad5}.download-button:active{background:#1661c3}
 .language-control{position:relative;width:96px;z-index:10}
 .language-trigger{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;height:28px;padding:4px 0;border:0;background:transparent;color:#5b646c;font-size:12px;line-height:20px;cursor:pointer}.language-trigger svg{width:14px;height:14px;color:#929ba3}.language-trigger:hover{color:var(--accent)}
 .language-menu{position:absolute;right:0;top:100%;margin-top:8px;min-width:140px;padding:8px 0;display:flex;flex-direction:column;gap:4px;border:0;border-radius:12px;background:#fff;box-shadow:0 7px 26px #223b511b,0 2px 7px #223b5108;transform-origin:top right}.language-menu[hidden]{display:none}.language-menu::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px}
@@ -38,7 +38,6 @@
 .information-page{padding:48px 0 72px;min-height:50vh}.back-home{font-size:14px;text-decoration:none}.back-home:hover{color:var(--accent);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px}.information-page h1{font-size:38px;font-weight:400;line-height:1.4;text-align:left;letter-spacing:-.025em;margin:28px 0 36px}.information-page article{max-width:800px}.information-page article h2{font-size:20px;line-height:1.6;font-weight:500;margin:32px 0 12px}.information-page article p{font-size:16px;line-height:1.95;color:#626a72;margin:0 0 18px}
 .information-page article .policy-updated{font-size:14px;margin-bottom:12px}.policy-actions{margin:0 0 18px;padding-inline-start:24px;color:#626a72;font-size:16px;line-height:1.95}.policy-actions li+li{margin-top:8px}
 .no-script-languages{display:flex;justify-content:center;gap:24px;padding:12px 24px;font-size:14px}.no-script-languages a{text-decoration:none}
-#download-dialog{max-width:440px;width:calc(100% - 36px);padding:27px;border:1px solid #dce3e8;border-radius:12px;box-shadow:0 20px 80px #1a374433;color:var(--ink);font:inherit}#download-dialog::backdrop{background:#20374633;backdrop-filter:blur(3px)}.dialog-heading{display:flex;justify-content:space-between;align-items:center;gap:20px}.dialog-heading h2{font-size:21px;margin:0;font-weight:500}.dialog-heading button{border:0;background:none;color:#6d7f8a;font-size:25px;cursor:pointer}#download-dialog p{font-size:14px;line-height:1.9;color:#5d6c78}#download-dialog small{font-size:12px;line-height:1.7;color:#8b969e;display:block;border-top:1px solid #e7ecef;padding-top:15px}
 @media(min-width:1500px){.hero-shot{width:min(1320px,calc(100% - 240px))}}
 @media(max-width:1000px){.shell{width:calc(100% - 112px)}.masthead{width:calc(100% - 56px)}.hero-shot{width:calc(100% - 96px)}.story-row{gap:32px}.story-copy h2{font-size:27px}.story-copy p br{display:none}.footer-grid{gap:28px;grid-template-columns:1.8fr 1fr 1fr 1fr}.footer-brand img{width:165px}}
 @media(max-width:700px){
@@ -98,7 +97,7 @@ img[data-screenshot]{cursor:zoom-in}img[data-screenshot]:focus-visible{outline:2
   <header class="masthead shell"><div class="brand"><img class="brand-image" src="/assets/shared/vostlinx-brand-512.png" width="512" height="114" alt="Vostlinx"></div>
 <div class="header-actions">
 <p class="local-label"><span data-icon="lock"></span><span data-i18n="localLabel">Local AI · No subscription · No cloud fees</span></p>
-<button class="download-button" data-download aria-haspopup="dialog" aria-label="Download" data-i18n-aria="download"><span data-i18n="download">Download</span></button><div class="language-control">
+<a class="download-button" href="https://github.com/vostlinx/vostlinx.github.io/releases/" aria-label="Download" data-i18n-aria="download"><span data-i18n="download">Download</span></a><div class="language-control">
 <span class="sr-only" id="language-label" data-i18n="languageLabel">Choose language</span><button id="language" class="language-trigger" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="language-menu" aria-labelledby="language-label language-current"><span id="language-current">English</span><svg viewbox="0 0 16 16" aria-hidden="true"><path d="m5 6 3 3 3-3"></path></svg></button><div id="language-menu" class="language-menu" role="menu" aria-labelledby="language-label" hidden>
 <a href="/zh-hans-cn/404/" role="menuitemradio" aria-checked="false" data-language="zh-Hans-CN" tabindex="-1">简体中文</a><a href="/zh-hant-tw/404/" role="menuitemradio" aria-checked="false" data-language="zh-Hant-TW" tabindex="-1">繁體中文</a><a href="/en-us/404/" role="menuitemradio" aria-checked="true" data-language="en-US" tabindex="-1">English</a>
 </div>
@@ -109,17 +108,10 @@ img[data-screenshot]{cursor:zoom-in}img[data-screenshot]:focus-visible{outline:2
   <main class="information-page shell"><a class="back-home" href="/en-us/" data-page-link="" data-i18n="backHome">Back to home</a><h1 data-i18n="page404Title">Page not found</h1><article><p data-i18n="error404Body">The address may be incorrect or the page may have moved. Return to the homepage to explore Vostlinx.</p></article></main>
 <footer class="site-footer"><div class="footer-grid shell">
 <div class="footer-brand"><a href="/en-us/" data-page-link="" aria-label="Vostlinx"><img src="/assets/shared/vostlinx-brand-512.png" width="512" height="114" alt="Vostlinx"></a><p data-i18n="footerBlurb">Keep everyday files in view and give your ideas room to grow.</p><span data-i18n="localLabel">Local AI · No subscription · No cloud fees</span></div>
-<nav class="footer-column"><h2 data-i18n="footerProduct">Product</h2><button type="button" data-download data-i18n="download">Download</button><a href="/en-us/about/" data-page-link="about" data-i18n="footerAbout">About Vostlinx</a></nav>
+<nav class="footer-column"><h2 data-i18n="footerProduct">Product</h2><a href="https://github.com/vostlinx/vostlinx.github.io/releases/" data-i18n="download">Download</a><a href="/en-us/about/" data-page-link="about" data-i18n="footerAbout">About Vostlinx</a></nav>
 <nav class="footer-column"><h2 data-i18n="footerHelp">Help</h2><a href="/en-us/faq/" data-page-link="faq" data-i18n="footerFaq">Common questions</a><a href="/en-us/support/" data-page-link="support" data-i18n="footerSupport">Support &amp; contact</a></nav>
 <nav class="footer-column"><h2 data-i18n="footerMore">Learn more</h2><a href="/en-us/privacy/" data-page-link="privacy" data-i18n="footerPrivacy">Privacy policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-i18n="footerLicense">User license</a><a href="https://www.dekuan.org" target="_blank" rel="noopener noreferrer" data-i18n="footerCompany">Dekuan Technology</a></nav>
 </div><div class="footer-bottom shell"><span>© Vostlinx</span><span data-i18n="tagline">All your files at a glance. Link your way.</span></div></footer>
-  <dialog id="download-dialog" aria-labelledby="download-title"><div class="dialog-heading">
-<h2 id="download-title">Vostlinx · macOS</h2>
-<button type="button" id="close-download" aria-label="Close download information" data-i18n-aria="closeDownload">×</button>
-</div>
-<p data-i18n="downloadPending">Coming to the Mac App Store.</p>
-<p data-i18n="downloadDescription">Once available, this button will open Vostlinx on the App Store.</p>
-<small data-i18n="downloadNote">Website prototype. The App Store link will be added when available.</small></dialog>
 <!-- INLINE-JS:START -->
 <script id="site-runtime">const icons = {
   folder:'<path d="M3 6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v10H3Z"/>',
@@ -136,17 +128,6 @@ img[data-screenshot]{cursor:zoom-in}img[data-screenshot]:focus-visible{outline:2
 };
 document.querySelectorAll('[data-icon]').forEach(el => {
   el.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${icons[el.dataset.icon] || ''}</svg>`;
-});
-
-const downloadDialog = document.querySelector('#download-dialog');
-document.querySelectorAll('[data-download]').forEach(button => {
-  button.addEventListener('click', () => downloadDialog.showModal());
-});
-document.querySelector('#close-download').addEventListener('click', () => downloadDialog.close());
-downloadDialog.addEventListener('click', event => {
-  if (event.target !== downloadDialog) return;
-  const bounds = downloadDialog.getBoundingClientRect();
-  if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) downloadDialog.close();
 });
 
 // Use the full-resolution PNG rather than the thumbnail selected by <picture>.
@@ -247,10 +228,6 @@ const messages = {
     "privacyTitle": "私人的文件，自在的本地空间。",
     "privacyBody": "文件、语义索引与 AI 模型都留在设备上。整理、搜索与朗读，无需上传。",
     "tagline": "文件一眼看全，连接随你所愿。",
-    "closeDownload": "关闭下载说明",
-    "downloadPending": "即将登陆 Mac App Store。",
-    "downloadDescription": "正式上架后，这里将前往 App Store 下载 Vostlinx。",
-    "downloadNote": "当前为官网原型，App Store 链接待补充。",
     "pdfKicker": "PDF 阅读",
     "pdfTitle": [
       "读到哪里，",
@@ -325,7 +302,7 @@ const messages = {
     "privacyShareQ": "局域网访问由你开启",
     "privacyShareA": "跨设备导入与分享需要局域网连接。分享时请按需要设置访问密码与有效期，不再需要时停止分享。",
     "supportDownloadQ": "关于应用",
-    "supportDownloadA": "Vostlinx 是一款 macOS 应用，发布渠道为 Mac App Store。",
+    "supportDownloadA": "Vostlinx 是一款 macOS 应用，可从 GitHub Releases 下载。",
     "supportContactQ": "联系我们",
     "supportContactA": "请通过电子邮件联系我们。报告问题时，请附上 Vostlinx 版本、macOS 版本、复现步骤，以及你预期和实际看到的结果。发送截图或日志前，请先移除私人信息。",
     "footerBlurb": "把常用资料留在眼前，让文件与思路都有自己的位置。",
@@ -375,7 +352,7 @@ const messages = {
     "seoDescription": "Vostlinx 将文件整理与 AI 协作汇于一处：画布连接、分组资料，多 AI 接力协同完成工作。自然语言搜索、PDF 阅读、摹音朗读、Markdown 编辑与加密备份，文件本地管理，内置 AI 本机运行。",
     "faqDescription": "了解 Vostlinx 的 AI 接力、多 AI 协作、AI 文档助手、本地 AI、模型准备、文件整理、跨设备传输与加密备份。",
     "privacyDescription": "了解 Vostlinx 如何在本地处理文件、语音和 AI 数据，以及权限、模型下载、局域网分享、加密备份与资料删除。",
-    "supportDescription": "Vostlinx 的 Mac App Store 发布渠道、Apple M1 与 macOS 26 推荐配置、联系与反馈信息，以及用户许可。",
+    "supportDescription": "Vostlinx 的下载渠道、Apple M1 与 macOS 26 推荐配置、联系与反馈信息，以及用户许可。",
     "aboutDescription": "认识 Vostlinx：文件一眼看全，连接随你所愿。画布整理资料、多 AI 接力协作与 AI 文档助手，结合本地 AI、阅读、摹音朗读与 Markdown 编辑。",
     "page404Title": "没有找到这个页面",
     "error404Body": "这个地址可能有误，或页面已经移动。你可以返回首页，继续了解 Vostlinx。",
@@ -435,10 +412,6 @@ const messages = {
     "privacyTitle": "私人的檔案，自在的本地空間。",
     "privacyBody": "檔案、語意索引與 AI 模型都留在裝置上。整理、搜尋與朗讀，無需上傳。",
     "tagline": "檔案一眼看全，連結隨你所願。",
-    "closeDownload": "關閉下載說明",
-    "downloadPending": "即將登陸 Mac App Store。",
-    "downloadDescription": "正式上架後，這裡將前往 App Store 下載 Vostlinx。",
-    "downloadNote": "目前為官網原型，App Store 連結待補充。",
     "pdfKicker": "PDF 閱讀",
     "pdfTitle": [
       "讀到哪裡，",
@@ -513,7 +486,7 @@ const messages = {
     "privacyShareQ": "區域網路存取由你開啟",
     "privacyShareA": "跨裝置匯入與分享需要區域網路連線。分享時請按需要設定存取密碼與有效期限，不再需要時停止分享。",
     "supportDownloadQ": "關於應用程式",
-    "supportDownloadA": "Vostlinx 是一款 macOS 應用程式，發佈管道為 Mac App Store。",
+    "supportDownloadA": "Vostlinx 是一款 macOS 應用程式，可從 GitHub Releases 下載。",
     "supportContactQ": "聯絡我們",
     "supportContactA": "請透過電子郵件聯絡我們。回報問題時，請附上 Vostlinx 版本、macOS 版本、重現步驟，以及預期和實際看到的結果。傳送截圖或記錄前，請先移除私人資訊。",
     "footerBlurb": "把常用資料留在眼前，讓檔案與思路都有自己的位置。",
@@ -563,7 +536,7 @@ const messages = {
     "seoDescription": "Vostlinx 將檔案整理與 AI 協作匯於一處：畫布連結、分組資料，多 AI 接力協同完成工作。自然語言搜尋、PDF 閱讀、摹音朗讀、Markdown 編輯與加密備份，檔案本地管理，內建 AI 本機執行。",
     "faqDescription": "瞭解 Vostlinx 的 AI 接力、多 AI 協作、AI 文件助手、本地 AI、模型準備、檔案整理、跨裝置傳輸與加密備份。",
     "privacyDescription": "瞭解 Vostlinx 如何在本地處理檔案、語音和 AI 資料，以及權限、模型下載、區域網路分享、加密備份與資料刪除。",
-    "supportDescription": "Vostlinx 的 Mac App Store 發佈管道、Apple M1 與 macOS 26 建議配置、聯絡與回饋資訊，以及使用者授權。",
+    "supportDescription": "Vostlinx 的下載管道、Apple M1 與 macOS 26 建議配置、聯絡與回饋資訊，以及使用者授權。",
     "aboutDescription": "認識 Vostlinx：檔案一眼看全，連結隨你所願。畫布整理資料、多 AI 接力協作與 AI 文件助手，結合本地 AI、閱讀、摹音朗讀與 Markdown 編輯。",
     "page404Title": "找不到這個頁面",
     "error404Body": "這個網址可能有誤，或頁面已移動。你可以返回首頁，繼續瞭解 Vostlinx。",
@@ -623,10 +596,6 @@ const messages = {
     "privacyTitle": "Personal files. Your own local space.",
     "privacyBody": "Files, semantic indexes and AI models stay on your device. Organize, search and listen without uploading.",
     "tagline": "All your files at a glance. Link your way.",
-    "closeDownload": "Close download information",
-    "downloadPending": "Coming to the Mac App Store.",
-    "downloadDescription": "Once available, this button will open Vostlinx on the App Store.",
-    "downloadNote": "Website prototype. The App Store link will be added when available.",
     "pdfKicker": "PDF reading",
     "pdfTitle": [
       "Keep your thoughts",
@@ -701,7 +670,7 @@ const messages = {
     "privacyShareQ": "You control local network access",
     "privacyShareA": "Cross-device import and sharing use your local network. Set a password and expiry as needed and stop sharing when you are finished.",
     "supportDownloadQ": "About the app",
-    "supportDownloadA": "Vostlinx is a macOS app distributed through the Mac App Store.",
+    "supportDownloadA": "Vostlinx is a macOS app available from GitHub Releases.",
     "supportContactQ": "Contact us",
     "supportContactA": "Email us for help or to report a problem. Include your Vostlinx and macOS versions, the steps to reproduce the issue, and what you expected and observed. Remove private information from screenshots or logs before sending them.",
     "footerBlurb": "Keep everyday files in view and give your ideas room to grow.",
