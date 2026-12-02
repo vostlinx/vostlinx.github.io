@@ -7,6 +7,12 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const config=JSON.parse(fs.readFileSync(path.join(root,'site.config.json'),'utf8'));
 const source=fs.readFileSync(path.join(root,'i18n.js'),'utf8'),ctx={};
 const documentHTML=p=>fs.readFileSync(p,'utf8').replace(/<!-- INLINE-JS:START -->[\s\S]*?<!-- INLINE-JS:END -->/g,'');
+const googleTag='<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P2BVRCM9"></script>';
+function checkGoogleTag(html){
+ assert.ok(html.includes(`<head>\n  ${googleTag}`));
+ assert.deepEqual(html.match(/<script[^>]+src=[^>]*><\/script>/g),[googleTag]);
+ assert.equal(html.split("gtag('js', new Date());").length,2);
+}
 vm.runInNewContext(source.split('const languageAliases')[0].replace('const messages =','messages ='),ctx);
 for(const language of config.languages){
  const html=documentHTML(path.join(root,language.toLowerCase(),'index.html'));
@@ -66,7 +72,7 @@ console.log('PASS: 12 information pages, localized footer links, canonical URLs 
 
 for(const language of config.languages)for(const page of ['', 'faq','privacy','support','about','404']){
  const file=path.join(root,language.toLowerCase(),page,'index.html'),raw=fs.readFileSync(file,'utf8'),html=documentHTML(file);
- assert.ok(!/<script[^>]+src=/.test(html));
+ checkGoogleTag(html);
  assert.ok(!/<link[^>]+rel="stylesheet"/.test(html));
  assert.equal((html.match(/<style id="site-styles">/g)||[]).length,1);
  const code=raw.match(/<script id="site-runtime">([\s\S]*?)<\/script>/)[1];new vm.Script(code);
@@ -75,9 +81,9 @@ for(const language of config.languages)for(const page of ['', 'faq','privacy','s
  if(page==='404')assert.ok(html.includes('noindex, follow'));
  for(const match of html.matchAll(/<source[^>]+srcset="([^"]+)"/g))for(const candidate of match[1].split(', '))assert.ok(fs.existsSync(path.join(root,candidate.split(' ')[0])));
 }
-assert.ok(fs.existsSync(path.join(root,'404.html')));
+for(const page of ['index.html','404.html'])checkGoogleTag(documentHTML(path.join(root,page)));
 assert.ok(!fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').includes('/404/'));
-console.log('PASS: 18 self-contained pages, inline JS syntax, unique descriptions, responsive images and noindex 404.');
+console.log('PASS: Google Tag Manager on all 20 pages; inline JS syntax, unique descriptions, responsive images and noindex 404.');
 
 // Product positioning must reach metadata, structured data and the optional AI guide.
 const escapeHTML=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');

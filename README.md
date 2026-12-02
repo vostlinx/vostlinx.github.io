@@ -41,7 +41,7 @@ node scripts/check-language-runtime.mjs
 
 修改 `site.config.json` 的 `baseUrl` 后重新生成，可更新发布网址。换域名仍需另行配置 GitHub Pages、DNS 和旧地址迁移。
 
-Search Console 所有权验证、站点地图提交和在线性能验收尚未执行。爬虫规则允许公开官网被抓取，包括搜索及 AI 爬虫；不保证收录、排名或进入模型训练。没有添加统计追踪或虚构评分、价格。应用的本地文件与官网爬虫无关。
+Search Console 所有权验证、站点地图提交和在线性能验收尚未执行。爬虫规则允许公开官网被抓取，包括搜索及 AI 爬虫；不保证收录、排名或进入模型训练。官网共用模板加载 Google Tag Manager 容器 `GTM-P2BVRCM9`。应用的本地文件与官网爬虫无关。
 
 ## 截图
 
