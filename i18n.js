@@ -1,5 +1,8 @@
 const messages = {
   "zh-Hans-CN": {
+    "imageRetry": "图片加载失败 · 重试",
+    "imagePreview": "截图预览",
+    "imageClose": "关闭截图",
     "download": "下载",
     "downloadTitle": "下载 Vostlinx",
     "downloadClose": "关闭",
@@ -189,6 +192,9 @@ const messages = {
     "faqSystemA": "部分长音频处理与语音转写功能使用 macOS 26 提供的系统 API。推荐 Apple M1 或更新芯片及 macOS 26 或更新版本，以获得更完整的体验；这不是所有功能的统一最低要求。"
   },
   "zh-Hant-TW": {
+    "imageRetry": "圖片載入失敗 · 重試",
+    "imagePreview": "截圖預覽",
+    "imageClose": "關閉截圖",
     "download": "下載",
     "downloadTitle": "下載 Vostlinx",
     "downloadClose": "關閉",
@@ -378,6 +384,9 @@ const messages = {
     "faqSystemA": "部分長音訊處理與語音轉寫功能使用 macOS 26 提供的系統 API。建議 Apple M1 或更新晶片及 macOS 26 或更新版本，以獲得更完整的體驗；這不是所有功能的統一最低需求。"
   },
   "en-US": {
+    "imageRetry": "Image unavailable · Retry",
+    "imagePreview": "Enlarged screenshot",
+    "imageClose": "Close screenshot",
     "download": "Download",
     "downloadTitle": "Download Vostlinx",
     "downloadClose": "Close",
@@ -565,13 +574,160 @@ const messages = {
     "faqModelsA": "Prepare the required models or language resources before using the corresponding AI features. Downloads may need an internet connection; file analysis, search and read aloud then run locally.",
     "faqSystemQ": "Why is macOS 26 recommended?",
     "faqSystemA": "Some long-audio processing and transcription features use APIs introduced in macOS 26. Apple M1 or newer and macOS 26 or later are recommended for a fuller experience, rather than being universal minimum requirements."
+  },
+  "ja-JP": {
+    "imageRetry": "画像を再読み込み",
+    "imagePreview": "スクリーンショットの拡大表示",
+    "imageClose": "拡大表示を閉じる",
+    "download": "ダウンロード",
+    "downloadTitle": "Vostlinxをダウンロード",
+    "downloadClose": "閉じる",
+    "downloadCompatibility": ["Appleシリコン（ARM64）搭載Mac専用。", "macOS 14以降が必要です。"],
+    "downloadMac": "Mac版を入手（Appleシリコン）",
+    "languageLabel": "言語を選択",
+    "localLabel": "ローカルAI・月額料金なし",
+    "heroTitle": ["ファイルを一望。", "自由につなぐ。"],
+    "heroCopy": ["ファイルをひとつのキャンバスで整理。", "複数のAIが仕事を引き継ぎ、協力して進めます。"],
+    "heroImageLabel": "仕事や日常のファイル、読書中の資料を並べたキャンバス",
+    "groupsKicker": "グループ",
+    "groupsTitle": ["関連ファイルを、", "ひとまとめに。"],
+    "groupsBody": ["別々のフォルダにあるファイルをテーマごとにまとめます。", "前後の資料を見たいときは、グループを開くだけ。"],
+    "groupsCaption": "フォルダをまたいで関連ファイルをまとめます。",
+    "readingKicker": "ローカルAIで声を再現",
+    "readingTitle": ["好きな声で、", "読み上げを。"],
+    "readingBody": ["手持ちの音声や録音から、好きな声を再現。", "PDFやMarkdownの文書・書籍を読み上げます。", "読み上げ箇所は声に合わせて明滅し、次回は続きから聴けます。"],
+    "readingCaption": "聞き慣れた声と、読み上げ箇所のハイライトで読書を続けられます。",
+    "filesKicker": "Markdown編集",
+    "filesTitle": ["思いついたらメモ。", "そのまま計画に。"],
+    "filesBody": ["アイデアを書き留め、今週のタスクをチェック。", "共有や保存にはPDFへ書き出せます。"],
+    "filesCaption": "週の予定を立て、終わったタスクにチェックを入れます。",
+    "sharingKicker": "ローカルネットワークで共有",
+    "sharingTitle": ["別々のフォルダから、", "まとめて共有。"],
+    "sharingBody": ["単体でも一括でも、パスワードと有効期限を設定できます。", "相手はブラウザで開けます。共有はいつでも停止できます。"],
+    "sharingCaption": "渡したいファイルをまとめ、パスワードと有効期限を設定します。",
+    "privacyTitle": "大切なファイルは、自分のMacに。",
+    "privacyBody": "ファイル、検索インデックス、AIモデルは端末内に保存。アップロードせずに整理、検索、読み上げができます。",
+    "tagline": "ファイルを一望。自由につなぐ。",
+    "pdfKicker": "PDF閲覧",
+    "pdfTitle": ["読んだところに、", "考えたことを。"],
+    "pdfBody": ["ハイライト、下線、取り消し線、メモに対応。", "大切な一節と自分の考えを残せます。"],
+    "pdfCaption": "重要な箇所に印を付け、考えたことをメモに残します。",
+    "relayKicker": "AIリレー",
+    "relayTitle": ["得意分野の違うAIが、", "ひとつの仕事に協力。"],
+    "relayBody": "共通の目標に向けてタスクを割り当てます。複数のAIアシスタントが作業の経緯を共有し、協力して進めます。",
+    "relayStep1": "リレーを作成",
+    "relayStep2": "タスクを割り当て",
+    "relayStep3": "AI同士で連携",
+    "relayStep4": "作業を完了",
+    "relayCaption": "AIリレーで目標や要件を共有し、協力してタスクを完了します。",
+    "mcpKicker": "AI文書アシスタント",
+    "mcpTitle": ["読みたい文書を、", "AIにひと声。"],
+    "mcpBody": ["MCP対応のAIアシスタントからVostlinxを操作。", "文書を開く、ページを移動する、読み上げる。ひと声で頼めます。"],
+    "mcpCaption": "Codexに頼んでVostlinxで『老人と海』を開き、指定のページから読み上げます。",
+    "mcpNote": "内蔵AIはMac上で動作します。外部のAIアシスタントと接続した場合、共有した情報は接続先のサービスと設定に従って扱われます。",
+    "importKicker": "別の端末から取り込む",
+    "importTitle": ["スマートフォンから、", "ライブラリへ。"],
+    "importBody": ["スマートフォンやWindows PCを同じネットワークに接続。", "QRコードやリンクでファイルを取り込めます。"],
+    "importCaption": "QRコードやリンクでスマートフォンからファイルを取り込みます。",
+    "backupKicker": "暗号化バックアップ",
+    "backupPromise": "暗号化してから保存。",
+    "backupTitle": ["大切なファイルを、", "安全にバックアップ。"],
+    "backupBody": ["選んだフォルダに暗号化バックアップを自動保存。", "ローカルフォルダや、お使いの同期サービスのフォルダを選べます。"],
+    "backupCaption": "暗号化したバックアップを指定のフォルダに保存します。",
+    "recipientCaption": "共有ファイルはブラウザでプレビューやダウンロードができます。",
+    "searchKicker": "自然言語検索",
+    "searchTitle": "覚えていることから探す。",
+    "searchBody": "覚えている内容を普段の言葉で入力すると、ローカルライブラリのテキスト、文書、画像を探せます。",
+    "searchCaption": "覚えていることがファイルを探す手がかりになります。",
+    "productDefinition": "Vostlinxは、ファイル整理とAIによる共同作業をひとつにしたMacアプリです。ファイルを整理し、つないで、グループ化。複数のAIで仕事を進め、自然な言葉で資料を探し、好きな声で文書を聴き、シンプルなMarkdownエディタで書けます。ファイルはローカルに保存され、内蔵AIはMac上で動作します。サブスクリプションやクラウド利用料はありません。",
+    "seoTitle": "Vostlinx | Macでファイル整理・Markdown編集・声を再現した読み上げ",
+    "footerFaq": "よくある質問",
+    "footerCompany": "Dekuan Technology",
+    "aboutCompanyPrefix": "Vostlinxは、",
+    "aboutCompanySuffix": "が開発したローカルAIアプリです。",
+    "footerPrivacy": "プライバシーポリシー",
+    "footerSupport": "サポート・お問い合わせ",
+    "faqLocalQ": "AI機能はファイルをアップロードしますか？",
+    "faqLocalA": "ファイルの解析、意味検索用のインデックス作成、読み上げは端末内で行います。AI機能を使う前に、必要なモデルをご用意ください。",
+    "faqRelayQ": "AIリレーで複数のAIはどう連携しますか？",
+    "faqRelayA": "共通の目標を設定してAIリレーを作成し、タスクを割り当てます。複数のAIが作業の経緯や目標、要件を共有して進めます。担当と進捗はひとつのAIリレー文書に記録されます。",
+    "faqDocumentQ": "AI文書アシスタントとAIリレーはどう違いますか？",
+    "faqDocumentA": "AI文書アシスタントは、MCP対応のAIで文書を検索・表示し、PDFのページ移動や読み上げを操作する機能です。AIリレーは、共通の目標に向けた複数のAIへのタスク割り当てと連携を管理します。",
+    "faqStartQ": "何から始めればよいですか？",
+    "faqStartA": "よく使うファイルをいくつか追加しましょう。資料をキャンバス上でつないだり、テーマ別にまとめたりしてから、文書を開く、内容を検索する、Markdownでメモを取るといった使い方を試せます。",
+    "faqShareQ": "スマートフォンやWindows PCから取り込めますか？",
+    "faqShareA": "同じローカルネットワーク上で、QRコードやリンクを使って取り込めます。共有するファイルにはパスワードと有効期限を設定でき、受け取る側はブラウザで開けます。",
+    "faqBackupQ": "バックアップはどこに保存できますか？",
+    "faqBackupA": "バックアップは暗号化してから指定のフォルダに保存されます。そのフォルダを同期サービスで管理している場合は、暗号化されたデータが同期されます。",
+    "privacyLocalQ": "ファイルもAIも端末内で。",
+    "privacyLocalA": "個人ファイル、意味検索用のインデックス、AIモデルはローカルで管理します。整理、検索、読み上げのためにクラウドへのアップロードは不要です。",
+    "privacyShareQ": "ローカルネットワークの利用は自分で管理",
+    "privacyShareA": "別の端末からの取り込みと共有にはローカルネットワークを使います。必要に応じてパスワードと有効期限を設定し、用が済んだら共有を停止できます。",
+    "supportDownloadQ": "アプリについて",
+    "supportDownloadA": "VostlinxはGitHub Releasesから入手できるmacOSアプリです。",
+    "supportContactQ": "お問い合わせ",
+    "supportContactA": "ご質問や不具合はメールでお知らせください。VostlinxとmacOSのバージョン、再現手順、期待した動作と実際の動作を添えてください。スクリーンショットやログを送る前に、個人情報を取り除いてください。",
+    "footerBlurb": "日々のファイルを見渡し、アイデアを書き留める場所。",
+    "footerProduct": "製品情報",
+    "footerHelp": "ヘルプ",
+    "friendsTitle": "関連リンク",
+    "footerMore": "詳しく見る",
+    "footerAbout": "Vostlinxについて",
+    "backHome": "ホームへ戻る",
+    "backupRoadmap": "今後、複数のクラウドストレージへの暗号化バックアップの同期に順次対応する予定です。",
+    "pageFaqTitle": "よくある質問",
+    "pagePrivacyTitle": "プライバシーポリシー",
+    "pageSupportTitle": "サポート・お問い合わせ",
+    "pageAboutTitle": "Vostlinxについて",
+    "aboutTitle": "ファイルをつなぎ、複数のAIで仕事を進める。",
+    "aboutBody": "Vostlinxは、ファイル整理とAIによる共同作業をひとつにした個人向けMacアプリです。キャンバスでファイルを整理し、つないで、グループ化できます。AIリレーでは目標や作業状況を共有し、AIにタスクを割り当てられます。AI文書アシスタントでは文書を開く、ページを移動する、読み上げるといった操作ができます。",
+    "footerContact": "お問い合わせ",
+    "supportRecommended": "推奨環境はApple M1以降のチップを搭載したMacと、macOS 26以降です。必要な環境は機能によって異なります。",
+    "footerLicense": "使用許諾",
+    "licenseBody": "Mac App Storeから入手した場合は、ストアに記載の使用許諾条件をご確認ください。個別の契約がない場合は、Appleの標準使用許諾契約が適用されます。",
+    "licenseLink": "Apple標準使用許諾契約",
+    "policyUpdated": "最終更新日：2026年11月30日",
+    "policyIntro": "このポリシーはmacOSアプリVostlinxに適用されます。ファイルの管理と内蔵AIの処理は、お使いのMac上で行います。当社はライブラリの内容を受信、保存、解析するサーバーを運営していません。以下ではモデルのダウンロード、ローカルネットワークでの共有、任意の外部AI接続について説明します。",
+    "policyCollectionQ": "1. 当社が収集しない情報",
+    "policyCollectionA": "ファイルの内容や名前、閲覧履歴、メモ、検索内容、録音、モデルへの入力、生成結果を自動で受け取ることはありません。広告、追跡、プロファイリングを目的とした利用記録の送信も行いません。個人情報を販売、貸与したり、外部のAIモデルの学習に利用したりすることはありません。",
+    "policyLocalQ": "2. ローカルファイル・AI・音声処理",
+    "policyLocalA": "ファイル整理、意味検索用のインデックス作成、自然言語検索、画像解析、音声認識、読み上げは端末内で処理します。インデックス、参照音声、音声データ、読書の進捗、アプリデータは端末内に保存され、これらの機能の利用時に当社へアップロードされません。ローカルの診断ファイルやキャッシュも当社へ自動送信されません。",
+    "policyPermissionsQ": "3. アクセス権限の管理",
+    "policyPermissionsA": "ファイル、マイク、音声認識、ローカルネットワークへのアクセス権限は、macOSの「システム設定」→「プライバシーとセキュリティ」で管理できます。権限を無効にすると、その権限を使う機能が利用できなくなる場合があります。ローカルネットワークでの共有を終了するには、Vostlinxで共有を停止してください。",
+    "policyNetworkQ": "4. モデルの準備とネットワーク通信",
+    "policyNetworkA": "モデルや言語リソースを初めて準備する際、指定の配布元やシステムのリソースサービスへ接続する場合があります。ダウンロード要求に、ファイル、録音、モデルへの入力は含まれません。ご自身で開くウェブサイトには、各サイトのポリシーが適用されます。",
+    "policyExternalAI": "お使いのバージョンが外部AI接続に対応している場合、有効にした接続を通じてAIアシスタントがリクエストを送信できます。機能とリクエストに応じて、AIリレーの目標、要件、タスク本文、または文書のタイトル、種類、閲覧状況がAIに渡る場合があります。情報は、提供元のポリシーとお客様の設定に従って扱われます。接続を解除するにはVostlinxの「設定」→「AIアシスタント」を開いてください。共有済みの情報は、提供元の機能で管理または削除してください。",
+    "policySharingQ": "5. ローカルネットワークでの取り込みと共有",
+    "policySharingA": "端末間の取り込みと共有は、ご自身で有効にします。ファイルは当社の中継サーバーを経由せず、ローカルネットワーク上で相手の端末へ転送されます。パスワードと有効期限を設定でき、共有はいつでも停止できます。リンクやQRコードは信頼できる相手にのみ渡してください。共有を停止しても、相手がすでにダウンロードしたコピーは削除されません。",
+    "policyBackupQ": "6. バックアップの暗号化",
+    "policyBackupA": "Vostlinxで作成したバックアップは、暗号化してから指定のフォルダへ保存します。iCloudなどでフォルダを同期する場合は、暗号化済みのデータが同期されます。当社がバックアップを受領したり、鍵や復元に必要な情報を預かったりすることはありません。復元に必要な情報は安全に保管してください。ここでいう暗号化はバックアップに適用され、共有ファイルや元のローカルファイルが自動的に暗号化されるわけではありません。",
+    "policyRetentionQ": "7. データの保管と削除",
+    "policyRetentionA": "ローカルファイル、外部バックアップ、共有したコピーはそれぞれ管理できます。",
+    "policyDeleteLocal": "ローカルファイル。不要になった項目をVostlinxのゴミ箱に移し、ゴミ箱から完全に削除します。取り込み元に元のファイルが残っている場合は、Finderで個別に管理してください。",
+    "policyDeleteBackup": "外部バックアップ。保存先へのバックアップを停止し、Finderで不要なバックアップを削除してください。同期サービスを利用している場合は、そのサービス上のコピーやゴミ箱も必要に応じて管理してください。Vostlinxをアンインストールしても、外部バックアップは自動削除されません。",
+    "policyDeleteShared": "共有したコピー。共有を停止するとリンクは無効になります。受け取った人がダウンロードしたコピーは、その端末に残ります。",
+    "policyContactQ": "8. お問い合わせとポリシーの更新",
+    "policyContactA": "プライバシーに関するご質問や、メールで当社へ送った情報の削除依頼は、下記のメールアドレスへご連絡ください。対応のため、メールアドレス、申告内容、添付ファイルを利用します。無関係な個人情報は送らないでください。データの取り扱いが変わる場合は、このポリシーを更新します。",
+    "privacyNote": ["利用前にローカルモデルをご用意ください。", "ローカルネットワークは有効にしたときにのみ使用します。"],
+    "seoDescription": "プライベートなファイルをMacのキャンバスで整理、連結、グループ化。シンプルなMarkdownエディタでメモを取り、好きな声でPDFやMarkdownを読み上げ、AIリレーで複数のAIと共同作業。ファイルはローカルに保存し、内蔵AIはMac上で動作します。",
+    "faqDescription": "AIリレー、AI文書アシスタント、ローカルAI、モデルの準備、ファイル整理、端末間の転送、暗号化バックアップに関するよくある質問。",
+    "privacyDescription": "Vostlinxのローカルファイル、音声とAIデータ、アクセス権限、モデルの取得、共有、暗号化バックアップ、削除の取り扱い。",
+    "supportDescription": "Vostlinxの入手先、Apple M1・macOS 26の推奨環境、お問い合わせ、不具合の報告、使用許諾について。",
+    "aboutDescription": "Vostlinxは、Macでファイルを整理し、AIリレーやAI文書アシスタントを活用できるアプリ。ローカルAI検索、文書の閲覧、声を再現した読み上げ、Markdown編集に対応。",
+    "page404Title": "ページが見つかりません",
+    "error404Body": "アドレスが正しくないか、ページが移動した可能性があります。ホームからVostlinxの情報をご覧ください。",
+    "faqModelsQ": "先にモデルをダウンロードする必要がありますか？",
+    "faqModelsA": "AI機能を使う前に、必要なモデルや言語リソースをご用意ください。ダウンロードにインターネット接続が必要な場合があります。準備後はファイルの解析、検索、読み上げを端末内で行えます。",
+    "faqSystemQ": "なぜmacOS 26が推奨されているのですか？",
+    "faqSystemA": "長い音声の処理や文字起こしの一部に、macOS 26で追加された機能を使います。より多くの機能を利用するにはApple M1以降とmacOS 26以降を推奨します。必要な環境は機能によって異なります。"
   }
 };
 
 const languageAliases = {
   'zh-cn':'zh-Hans-CN', 'zh-hans':'zh-Hans-CN', 'zh-hans-cn':'zh-Hans-CN',
   'zh-tw':'zh-Hant-TW', 'zh-hant':'zh-Hant-TW', 'zh-hant-tw':'zh-Hant-TW',
-  en:'en-US', 'en-us':'en-US'
+  en:'en-US', 'en-us':'en-US',
+  ja:'ja-JP', 'ja-jp':'ja-JP'
 };
 function languageFromURL() {
   const url = new URL(location.href);
@@ -593,7 +749,7 @@ const languageControl = document.querySelector('.language-control');
 const languageTrigger = document.querySelector('#language');
 const languageMenu = document.querySelector('#language-menu');
 const languageOptions = [...languageMenu.querySelectorAll('[data-language]')];
-const languageNames = {'zh-Hans-CN':'简体中文','zh-Hant-TW':'繁體中文','en-US':'English'};
+const languageNames = {'zh-Hans-CN':'简体中文','zh-Hant-TW':'繁體中文','en-US':'English','ja-JP':'日本語'};
 const intro = document.querySelector('.intro');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let currentLanguage;
@@ -646,7 +802,7 @@ function renderLocalizedText(element, value) {
   (Array.isArray(value) ? value : [value]).forEach((line, index) => {
     if (index) element.append(document.createElement('br'));
     if (element.hasAttribute('data-highlight-title') && index === 1) {
-      const match = line.match(/连接|連結|Link/);
+      const match = line.match(/连接|連結|Link|つなぐ/);
       if (match) {
         element.append(document.createTextNode(line.slice(0, match.index)));
         const highlight = document.createElement('span');
@@ -701,15 +857,18 @@ function applyLanguage(language) {
   const canonical = document.querySelector('link[rel="canonical"]');
   const pageURL = new URL(languagePath(language), canonical.href);
   canonical.href = pageURL.href;
+  const screenshotResources = JSON.parse(document.querySelector('meta[property="og:image"]').dataset.screenshotResources);
+  const screenshotURL = new URL(screenshotResources[language], pageURL).href;
+  const openGraphLocales = {'en-US':'en_US','zh-Hans-CN':'zh_CN','zh-Hant-TW':'zh_TW','ja-JP':'ja_JP'};
   for (const [selector, value] of [
     ['meta[property="og:title"]', document.title],
     ['meta[property="og:description"]', description],
     ['meta[property="og:url"]', pageURL.href],
-    ['meta[property="og:image"]', new URL('/assets/' + language.toLowerCase() + '/link.png', pageURL).href],
-    ['meta[property="og:locale"]', language === 'en-US' ? 'en_US' : language === 'zh-Hant-TW' ? 'zh_TW' : 'zh_CN'],
+    ['meta[property="og:image"]', screenshotURL],
+    ['meta[property="og:locale"]', openGraphLocales[language]],
     ['meta[name="twitter:title"]', document.title],
     ['meta[name="twitter:description"]', description],
-    ['meta[name="twitter:image"]', new URL('/assets/' + language.toLowerCase() + '/link.png', pageURL).href]
+    ['meta[name="twitter:image"]', screenshotURL]
   ]) { document.querySelector(selector).content = value; }
   const schema = document.querySelector('#site-schema');
   const graph = JSON.parse(schema.textContent);
@@ -720,7 +879,7 @@ function applyLanguage(language) {
     if (entity['@type'] === 'SoftwareApplication') {
       entity.description = description;
       entity.featureList = ['relayBody','mcpBody','groupsBody','searchBody','pdfBody','readingBody','filesBody','backupBody'].map(key => Array.isArray(copy[key]) ? copy[key].join(' ') : copy[key]);
-      entity.screenshot = new URL('/assets/' + language.toLowerCase() + '/link.png', pageURL).href;
+      entity.screenshot = screenshotURL;
     }
   }
   schema.textContent = JSON.stringify(graph);

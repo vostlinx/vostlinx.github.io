@@ -51,7 +51,10 @@ Search Console 所有权验证、站点地图提交和在线性能验收尚未�
 assets/zh-hans-cn/
 assets/zh-hant-tw/
 assets/en-us/
+assets/ja-jp/
 ```
+
+`assets/ja-jp/` 存放日语页 `/ja-jp/` 的截图原图。替换这里的同名 PNG 后重新生成官网即可。
 
 | 文件名 | 内容 |
 | --- | --- |

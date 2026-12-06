@@ -11,7 +11,8 @@ const names=['link','groups','pdf','files','reading','search','ai-relay','mcp','
 const manifest={};let created=0;
 for(const language of config.languages){
  manifest[language]={};
- const locale=language.toLowerCase(),dir=path.join(root,'assets','optimized',locale);fs.mkdirSync(dir,{recursive:true});
+ const locale=language.toLowerCase();
+ const dir=path.join(root,'assets','optimized',locale);fs.mkdirSync(dir,{recursive:true});
  for(const name of names){
   const original=path.join(root,'assets',locale,name+'.png'),data=fs.readFileSync(original);
   const version=crypto.createHash('sha256').update(data).digest('hex').slice(0,12),width=data.readUInt32BE(16),height=data.readUInt32BE(20);

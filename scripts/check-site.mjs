@@ -15,6 +15,7 @@ function checkGoogleTag(html){
 }
 vm.runInNewContext(source.split('const languageAliases')[0].replace('const messages =','messages ='),ctx);
 for(const language of config.languages){
+ assert.deepEqual(Object.keys(ctx.messages[language]).sort(),Object.keys(ctx.messages[config.defaultLanguage]).sort());
  const html=documentHTML(path.join(root,language.toLowerCase(),'index.html'));
  assert.ok(html.includes(`<html lang="${language}"`));
  assert.ok(html.includes(ctx.messages[language].productDefinition));
@@ -47,6 +48,8 @@ for(const language of config.languages){
 const routing=source.slice(source.indexOf('const languageAliases'),source.indexOf('const screenshotLabels'));
 for(const [href,expected]of [
  ['https://vostlinx.dekuan.org/en-us/','en-US'],
+ ['https://vostlinx.dekuan.org/ja-jp/','ja-JP'],
+ ['https://vostlinx.dekuan.org/?lang=ja','ja-JP'],
  ['https://vostlinx.dekuan.org/zh-hant-tw/','zh-Hant-TW'],
  ['https://vostlinx.dekuan.org/','zh-Hans-CN'],
  ['https://vostlinx.dekuan.org/?lang=zh-TW','zh-Hant-TW']]){
@@ -55,7 +58,7 @@ for(const [href,expected]of [
  assert.equal(context.languageFromURL(),expected);
  assert.equal(context.languagePath(expected),`/${expected.toLowerCase()}/`);
 }
-console.log('PASS: 3 crawlable static pages, shared assets, metadata, structured data and legacy/new language routing.');
+console.log(`PASS: ${config.languages.length} crawlable static pages, shared assets, metadata, structured data and legacy/new language routing.`);
 
 for(const language of config.languages)for(const page of ['faq','privacy','support','about']){
  const html=documentHTML(path.join(root,language.toLowerCase(),page,'index.html'));
@@ -68,7 +71,7 @@ for(const language of config.languages)for(const page of ['faq','privacy','suppo
   assert.ok(fs.existsSync(path.join(root,relative.endsWith('/')?relative+'index.html':relative)),relative);
  }
 }
-console.log('PASS: 12 information pages, localized footer links, canonical URLs and shared assets.');
+console.log(`PASS: ${4 * config.languages.length} information pages, localized footer links, canonical URLs and shared assets.`);
 
 for(const language of config.languages)for(const page of ['', 'faq','privacy','support','about','404']){
  const file=path.join(root,language.toLowerCase(),page,'index.html'),raw=fs.readFileSync(file,'utf8'),html=documentHTML(file);
@@ -83,7 +86,7 @@ for(const language of config.languages)for(const page of ['', 'faq','privacy','s
 }
 for(const page of ['index.html','404.html'])checkGoogleTag(documentHTML(path.join(root,page)));
 assert.ok(!fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').includes('/404/'));
-console.log('PASS: Google Tag Manager on all 20 pages; inline JS syntax, unique descriptions, responsive images and noindex 404.');
+console.log(`PASS: Google Tag Manager on all ${6 * config.languages.length + 2} pages; inline JS syntax, unique descriptions, responsive images and noindex 404.`);
 
 // Product positioning must reach metadata, structured data and the optional AI guide.
 const escapeHTML=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -111,8 +114,8 @@ console.log('PASS: current positioning in multilingual search/social metadata, s
 // Initial HTML must reserve translated intro heights before delayed JS executes.
 for(const language of config.languages){
  const html=documentHTML(path.join(root,language.toLowerCase(),'index.html'));
- assert.equal((html.match(/class="intro-title intro-measure"/g)||[]).length,3);
- assert.equal((html.match(/ intro-measure"/g)||[]).length,9);
+ assert.equal((html.match(/class="intro-title intro-measure"/g)||[]).length,config.languages.length);
+ assert.equal((html.match(/ intro-measure"/g)||[]).length,3 * config.languages.length);
  assert.ok(html.indexOf('<!-- INTRO-MEASURE:START -->') < html.indexOf('class="hero-shot"'));
 }
 assert.ok(!source.includes('reserveIntroSpace();'));

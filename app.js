@@ -56,8 +56,7 @@ document.querySelectorAll('img[data-screenshot]').forEach(image => {
   screenshotLoadStates.set(image, state);
   picture.append(retry);
   const failed = () => {
-    const lang = document.documentElement.lang;
-    retry.textContent = lang.startsWith('en') ? 'Image unavailable · Retry' : lang === 'zh-Hant-TW' ? '圖片載入失敗 · 重試' : '图片加载失败 · 重试';
+    retry.textContent = messages[document.documentElement.lang].imageRetry;
     picture.dataset.loadError = 'true';
     picture.setAttribute('aria-busy', 'false');
     retry.hidden = false;
@@ -88,7 +87,7 @@ document.querySelectorAll('img[data-screenshot]').forEach(image => {
     image.src = bust(image.src);
   });
   beginScreenshotLoading(image);
-  if (image.complete) image.naturalWidth ? ready() : failed();
+  if (image.complete) queueMicrotask(() => image.naturalWidth ? ready() : failed());
 });
 
 // Use the full-resolution PNG rather than the thumbnail selected by <picture>.
@@ -104,9 +103,9 @@ if (screenshotImages.length) {
   let opener;
 
   const openScreenshot = image => {
-    const english = document.documentElement.lang.startsWith('en');
-    viewer.setAttribute('aria-label', english ? 'Enlarged screenshot' : '截图预览');
-    close.setAttribute('aria-label', english ? 'Close screenshot' : '关闭截图');
+    const copy = messages[document.documentElement.lang];
+    viewer.setAttribute('aria-label', copy.imagePreview);
+    close.setAttribute('aria-label', copy.imageClose);
     enlarged.src = image.src;
     enlarged.alt = image.alt;
     opener = image;

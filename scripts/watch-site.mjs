@@ -8,7 +8,10 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 function files(){
  const list=['index.html','style.css','app.js','i18n.js','site.config.json','scripts/build-site.mjs','scripts/prepare-images.mjs'];
  const config=JSON.parse(fs.readFileSync(path.join(root,'site.config.json'),'utf8'));
- for(const language of config.languages)for(const name of fs.readdirSync(path.join(root,'assets',language.toLowerCase())))if(name.endsWith('.png'))list.push(`assets/${language.toLowerCase()}/${name}`);
+ for(const language of config.languages){
+  const folder=language.toLowerCase();
+  for(const name of fs.readdirSync(path.join(root,'assets',folder)))if(name.endsWith('.png'))list.push(`assets/${folder}/${name}`);
+ }
  return list;
 }
 function snapshot(){return new Map(files().map(file=>[file,crypto.createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex')]));}

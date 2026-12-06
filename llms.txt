@@ -8,6 +8,7 @@ Official website: https://vostlinx.dekuan.org/
 - [简体中文](https://vostlinx.dekuan.org/zh-hans-cn/): 在一张画布上整理、连接与分组私人文件，使用极简 Markdown 编辑器记录想法，用你喜欢的声音朗读 PDF 与 Markdown 文档。支持多 AI 接力协作，文件本地管理，内置 AI 本机运行。
 - [繁體中文](https://vostlinx.dekuan.org/zh-hant-tw/): 在一張畫布上整理、連結與分組私人檔案，使用極簡 Markdown 編輯器記錄想法，用你喜歡的聲音朗讀 PDF 與 Markdown 文件。支援多 AI 接力協作，檔案本地管理，內建 AI 本機執行。
 - [English](https://vostlinx.dekuan.org/en-us/): Organize, link and group private files on one canvas. Capture ideas in a minimal Markdown editor and listen to PDF and Markdown documents in a voice you love. Collaborate through AI Relay, with files managed locally and built-in AI running on your Mac.
+- [日本語](https://vostlinx.dekuan.org/ja-jp/): プライベートなファイルをMacのキャンバスで整理、連結、グループ化。シンプルなMarkdownエディタでメモを取り、好きな声でPDFやMarkdownを読み上げ、AIリレーで複数のAIと共同作業。ファイルはローカルに保存し、内蔵AIはMac上で動作します。
 
 ## 简体中文
 
@@ -77,4 +78,27 @@ AI Document Assistant uses MCP to let compatible AI assistants find and open doc
 - [About Vostlinx](https://vostlinx.dekuan.org/en-us/about/)
 - [Privacy policy](https://vostlinx.dekuan.org/en-us/privacy/)
 - [Support & contact](https://vostlinx.dekuan.org/en-us/support/)
+
+## 日本語
+
+ファイルを一望。自由につなぐ。
+
+Vostlinxは、ファイル整理とAIによる共同作業をひとつにしたMacアプリです。ファイルを整理し、つないで、グループ化。複数のAIで仕事を進め、自然な言葉で資料を探し、好きな声で文書を聴き、シンプルなMarkdownエディタで書けます。ファイルはローカルに保存され、内蔵AIはMac上で動作します。サブスクリプションやクラウド利用料はありません。
+
+### AIリレー
+共通の目標に向けてタスクを割り当てます。複数のAIアシスタントが作業の経緯を共有し、協力して進めます。
+
+共通の目標を設定してAIリレーを作成し、タスクを割り当てます。複数のAIが作業の経緯や目標、要件を共有して進めます。担当と進捗はひとつのAIリレー文書に記録されます。
+
+### AI文書アシスタント
+MCP対応のAIアシスタントからVostlinxを操作。
+文書を開く、ページを移動する、読み上げる。ひと声で頼めます。
+
+AI文書アシスタントは、MCP対応のAIで文書を検索・表示し、PDFのページ移動や読み上げを操作する機能です。AIリレーは、共通の目標に向けた複数のAIへのタスク割り当てと連携を管理します。
+
+### 詳しく見る
+- [よくある質問](https://vostlinx.dekuan.org/ja-jp/faq/)
+- [Vostlinxについて](https://vostlinx.dekuan.org/ja-jp/about/)
+- [プライバシーポリシー](https://vostlinx.dekuan.org/ja-jp/privacy/)
+- [サポート・お問い合わせ](https://vostlinx.dekuan.org/ja-jp/support/)
 

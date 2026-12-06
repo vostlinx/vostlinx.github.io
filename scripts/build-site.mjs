@@ -31,7 +31,9 @@ const escape=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replace
 const url=p=>new URL(p,origin).href;
 const languagePath=(l,page="")=>`/${l.toLowerCase()}/${page ? page+"/" : ""}`;
 const labels={link:'heroImageLabel',groups:'groupsCaption',pdf:'pdfCaption',files:'filesCaption',reading:'readingCaption',search:'searchCaption',mcp:'mcpCaption','ai-relay':'relayCaption',import:'importCaption',sharing:'sharingCaption',recipient:'recipientCaption',backup:'backupCaption'};
-const names={'zh-Hans-CN':'简体中文','zh-Hant-TW':'繁體中文','en-US':'English'};
+const names={'zh-Hans-CN':'简体中文','zh-Hant-TW':'繁體中文','en-US':'English','ja-JP':'日本語'};
+const openGraphLocales={'en-US':'en_US','zh-Hans-CN':'zh_CN','zh-Hant-TW':'zh_TW','ja-JP':'ja_JP'};
+const socialImages=Object.fromEntries(config.languages.map(language=>[language,images[language].link.src]));
 function imageDimensions(name){
  return Object.fromEntries(config.languages.map(language=>{
   const data=fs.readFileSync(path.join(root,'assets',language.toLowerCase(),name+'.png'));
@@ -82,11 +84,12 @@ function render(language,page=''){
   .replace(/<html lang="[^"]+"/,`<html lang="${language}"`)
   .replace(/(<([a-z][a-z0-9]*)\b[^>]*\bdata-i18n="([^"]+)"[^>]*>)[\s\S]*?(<\/\2>)/gi,(_,open,tag,key,close)=>{
     if(copy[key]===undefined)throw Error(`Missing ${language}/${key}`);
-    return open+(Array.isArray(copy[key])?copy[key]:[copy[key]]).map((line,index)=>key==='heroTitle' && index===1 ? escape(line).replace(/连接|連結|Link/,word=>'<span class="hero-link-highlight">'+word+'</span>') : escape(line)).join('<br>')+close;
+    return open+(Array.isArray(copy[key])?copy[key]:[copy[key]]).map((line,index)=>key==='heroTitle' && index===1 ? escape(line).replace(/连接|連結|Link|つなぐ/,word=>'<span class="hero-link-highlight">'+word+'</span>') : escape(line)).join('<br>')+close;
   })
   .replace(/<[^>]+data-i18n-aria="([^"]+)"[^>]*>/g,(tag,key)=>tag.replace(/aria-label="[^"]*"/,`aria-label="${escape(copy[key])}"`))
   .replace(/(<span id="language-current">)[\s\S]*?(<\/span>)/,`$1${names[language]}$2`)
-  .replace(/<a[^>]+data-language="([^"]+)"[^>]*>/g,(tag,l)=>tag.replace(/aria-checked="[^"]+"/,`aria-checked="${l===language}"`).replace(/href="[^"]+"/,`href="${languagePath(l,page)}"`))
+  .replace(/(<div id="language-menu"[^>]*>)[\s\S]*?(<\/div>)/,(_,open,close)=>open+'\n'+config.languages.map(l=>`<a href="${languagePath(l,page)}" role="menuitemradio" aria-checked="${l===language}" data-language="${l}" lang="${l}" tabindex="-1">${names[l]}</a>`).join('')+'\n'+close)
+  .replace(/(<nav class="no-script-languages")[^>]*>[\s\S]*?(<\/nav>)/,(_,open,close)=>open+` aria-label="${escape(copy.languageLabel)}">`+config.languages.map(l=>`<a href="${languagePath(l,page)}" lang="${l}">${names[l]}</a>`).join('')+close)
   .replace(/<a[^>]+data-page-link="([^"]*)"[^>]*>/g,(tag,target)=>tag.replace(/href="[^"]+"/,`href="${languagePath(language,target)}"`))
   .replace(/<a[^>]+data-download-link="[^"]*"[^>]*>/g,tag=>tag.replace(/href="[^"]+"/,`href="${escape(config.downloadUrl)}"`))
   .replace(/<img[^>]+data-screenshot="([^"]+)"[^>]*>/g,(tag,name)=>renderImage(tag,name,language,copy))
@@ -97,7 +100,7 @@ function render(language,page=''){
    ['heroTitle','intro-title'],['heroCopy','intro-copy'],['productDefinition','product-definition']
   ].map(([key,cls])=>{
    const value=messages[l][key],lines=Array.isArray(value)?value:[value];
-   const text=lines.map((line,index)=>key==='heroTitle' && index===1 ? escape(line).replace(/连接|連結|Link/,word=>'<span class="hero-link-highlight">'+word+'</span>') : escape(line)).join('<br>');
+   const text=lines.map((line,index)=>key==='heroTitle' && index===1 ? escape(line).replace(/连接|連結|Link|つなぐ/,word=>'<span class="hero-link-highlight">'+word+'</span>') : escape(line)).join('<br>');
    return `<div class="${cls} intro-measure" lang="${l}" aria-hidden="true" inert>${text}</div>`;
   })).join('');
   html=html.replace(/(<section\b[^>]*class="intro[^" ]*[^"]*"[^>]*>)([\s\S]*?)(<\/section>)/,(_,open,content,close)=>open+content+'<!-- INTRO-MEASURE:START -->'+peers+'<!-- INTRO-MEASURE:END -->'+close);
@@ -110,7 +113,8 @@ function render(language,page=''){
  if(page) schema['@graph'][1]={'@type':'WebPage','@id':canonical+'#page',name:copy[pageKeys[page]],url:canonical,inLanguage:language,description};
  const meta=[`<title>${escape(title)}</title>`,`<meta name="description" content="${escape(description)}">`,`<meta name="robots" content="${page==='404'?'noindex, follow':'index, follow'}">`,`<link rel="canonical" href="${canonical}">`,
  ...config.languages.map(l=>`<link rel="alternate" hreflang="${l}" href="${url(languagePath(l,page))}">`),`<link rel="alternate" hreflang="x-default" href="${page ? url(languagePath(config.defaultLanguage,page)) : url('/')}">`,
- ...Object.entries({'og:type':'website','og:site_name':'Vostlinx','og:title':title,'og:description':description,'og:url':canonical,'og:image':image,'og:locale':language==='en-US'?'en_US':language==='zh-Hant-TW'?'zh_TW':'zh_CN'}).map(([property,content])=>`<meta property="${property}" content="${escape(content)}">`),
+ ...Object.entries({'og:type':'website','og:site_name':'Vostlinx','og:title':title,'og:description':description,'og:url':canonical,'og:locale':openGraphLocales[language]}).map(([property,content])=>`<meta property="${property}" content="${escape(content)}">`),
+ `<meta property="og:image" content="${escape(image)}" data-screenshot-resources="${escape(JSON.stringify(socialImages))}">`,
  ...Object.entries({'twitter:card':'summary_large_image','twitter:title':title,'twitter:description':description,'twitter:image':image}).map(([name,content])=>`<meta name="${name}" content="${escape(content)}">`),
  `<script type="application/ld+json" id="site-schema">${JSON.stringify(schema).replaceAll('<','\\u003c')}</script>`];
  html=html.replace('</head>',`<!-- INLINE-CSS:START -->\n<style id="site-styles">${css}</style>\n<noscript><style>.responsive-shot[data-loading]::before,.responsive-shot[data-loading]::after{display:none}.responsive-shot[data-loading] img{opacity:1}</style></noscript>\n<!-- INLINE-CSS:END -->\n</head>`).replace('</body>',`<!-- INLINE-JS:START -->\n<script id="site-runtime">${javascript}</script>\n<!-- INLINE-JS:END -->\n</body>`);
@@ -124,7 +128,7 @@ writeFile(path.join(root,'404.html'),render(config.defaultLanguage,'404'));
 const sitemap=`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${pages.filter(page=>page!=='404').flatMap(page=>config.languages.map(l=>`  <url>\n    <loc>${url(languagePath(l,page))}</loc>\n${config.languages.map(other=>`    <xhtml:link rel="alternate" hreflang="${other}" href="${url(languagePath(other,page))}"/>`).join('\n')}\n  </url>`)).join('\n')}\n</urlset>\n`;
 fs.writeFileSync(path.join(root,'sitemap.xml'),sitemap);
 fs.writeFileSync(path.join(root,'robots.txt'),`User-agent: *\nAllow: /\n\nSitemap: ${url('/sitemap.xml')}\n`);
-console.log('Generated inline HTML for 18 localized pages + root + 404, sitemap.xml and robots.txt.');
+console.log(`Generated inline HTML for ${pages.length * config.languages.length} localized pages + root + 404, sitemap.xml and robots.txt.`);
 
 const aiGuide=['# Vostlinx','', '> '+messages['en-US'].seoDescription,'',
  'Official website: '+url('/'),'',

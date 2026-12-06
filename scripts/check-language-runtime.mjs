@@ -17,7 +17,7 @@ for(const page of ['','faq','privacy','support','about','404']){
  const html=fs.readFileSync(path.join(root,'zh-hans-cn',page,'index.html'),'utf8').split('<!-- INLINE-JS:START -->')[0];
  const nodes=new Map();
  for(const m of html.matchAll(/<meta[^>]+>/g)){
-  const a=attrs(m[0]),kind=a.name?'name':'property';if(a[kind])nodes.set(`meta[${kind}="${a[kind]}"]`,{content:a.content});
+  const a=attrs(m[0]),kind=a.name?'name':'property';if(a[kind])nodes.set(`meta[${kind}="${a[kind]}"]`,{content:a.content,dataset:{screenshotResources:a['data-screenshot-resources']}});
  }
  nodes.set('link[rel="canonical"]',{href:attrs(html.match(/<link rel="canonical"[^>]+>/)[0]).href});
  nodes.set('#language-current',{textContent:''});
@@ -30,17 +30,20 @@ for(const page of ['','faq','privacy','support','about','404']){
  const historyCalls=[],preloads=[];
  const context={messages:catalog.messages,URL,location:{href:`https://vostlinx.dekuan.org/zh-hans-cn/${page?page+'/':''}`},
   document:{documentElement:{lang:'zh-Hans-CN'},body:{dataset:{page}},querySelectorAll(s){return s==='[data-screenshot]'?images:[]},querySelector(s){return s==='.hero-shot [data-screenshot]'?images[0]||null:nodes.get(s)}},
-  languageOptions:[],languageNames:{'en-US':'English','zh-Hans-CN':'简体中文','zh-Hant-TW':'繁體中文'},intro:null,renderLocalizedText(){},
+  languageOptions:[],languageNames:{'en-US':'English','zh-Hans-CN':'简体中文','zh-Hant-TW':'繁體中文','ja-JP':'日本語'},intro:null,renderLocalizedText(){},
   history:{replaceState(...args){historyCalls.push(args)}},Image:class {decode(){preloads.push(this);return Promise.resolve()}}};
  vm.createContext(context);vm.runInContext(routing+apply+prepare,context);
  for(const language of Object.keys(catalog.messages)){
   context.applyLanguage(language);await context.prepareHeroImage(language);
   const copy=catalog.messages[language],expectedDescription=page==='404'?copy.error404Body:page?copy[page+'Description']:copy.seoDescription;
   assert.equal(nodes.get('meta[name="description"]').content,expectedDescription);
+  const socialImage=new URL(manifest[language].link.src,context.location.href).href;
+  assert.equal(nodes.get('meta[property="og:image"]').content,socialImage);
+  assert.equal(nodes.get('meta[name="twitter:image"]').content,socialImage);
   assert.equal(new URL(nodes.get('link[rel="canonical"]').href).pathname,`/${language.toLowerCase()}/${page?page+'/':''}`);
   for(const image of images){const resource=manifest[language][image.dataset.screenshot];assert.equal(image.src,resource.src);assert.equal(image.width,resource.width);assert.equal(image.height,resource.height);assert.equal(image.closest().querySelector().srcset,resource.srcset);}
  }
- if(!page)assert.equal(preloads.length,3);
+ if(!page)assert.equal(preloads.length,Object.keys(catalog.messages).length);
  if(page==='404')assert.equal(historyCalls.length,0);
 }
-console.log('PASS: 18 language/page switches: metadata, canonical paths, image variants, sizes, preloading and 404 URL preservation.');
+console.log(`PASS: ${6 * Object.keys(catalog.messages).length} language/page switches: metadata, canonical paths, image variants, sizes, preloading and 404 URL preservation.`);
