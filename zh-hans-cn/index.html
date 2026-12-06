@@ -99,6 +99,9 @@ img[data-screenshot]{cursor:zoom-in}img[data-screenshot]:focus-visible{outline:2
 .screenshot-retry{position:absolute;z-index:4;left:50%;top:50%;transform:translate(-50%,-50%);max-width:90%;padding:10px 16px;border:0;border-radius:20px;background:#fff;color:#626a72;font:inherit;font-size:14px;cursor:pointer;box-shadow:0 2px 12px #17212b0a}
 .screenshot-retry[hidden]{display:none}.screenshot-retry:hover{color:var(--accent)}
 @media(prefers-reduced-motion:reduce){.responsive-shot::before{animation:none!important}.responsive-shot img{transition:none}}
+
+.friends-links{padding-top:48px}.friends-links h2{margin:0 0 24px;font-size:16px;line-height:1.6;font-weight:400;color:#626a72}.friends-links>a{display:inline-block;vertical-align:top}.friends-links img{display:block;width:204px;height:50px;max-width:100%}
+@media(max-width:700px){.friends-links{padding-top:36px}.friends-links h2{margin-bottom:20px}}
 </style>
 <noscript><style>.responsive-shot[data-loading]::before,.responsive-shot[data-loading]::after{display:none}.responsive-shot[data-loading] img{opacity:1}</style></noscript>
 <!-- INLINE-CSS:END -->
@@ -173,6 +176,7 @@ img[data-screenshot]{cursor:zoom-in}img[data-screenshot]:focus-visible{outline:2
 <details><summary><span data-i18n="faqShareQ">手机和 Windows 电脑也能传文件吗？</span></summary><div class="faq-answer"><p data-i18n="faqShareA">可以通过同一局域网中的二维码或链接向 Vostlinx 导入文件。分享资料时，可设置密码与有效期，由对方通过浏览器访问。</p></div></details>
 <details><summary><span data-i18n="faqBackupQ">备份可以保存在哪里？</span></summary><div class="faq-answer"><p data-i18n="faqBackupA">备份先加密，再保存到你指定的目录。如果该目录由你使用的同步服务管理，加密备份也可以由该服务同步。</p><p class="roadmap-note" data-i18n="backupRoadmap">后续计划：未来版本将逐步支持将加密备份同步到多个云存储服务。</p></div></details>
 </section>
+<section class="friends-links shell" aria-labelledby="friends-title"><h2 id="friends-title" data-i18n="friendsTitle">友情链接</h2><a href="https://applauncher.dev/apps/vostlinx/" target="_blank" rel="noopener"><img src="https://applauncher.dev/badge/vostlinx.svg?theme=light&amp;size=md" alt="Vostlinx on applauncher.dev" width="204" height="50"></a></section>
   </main>
 <footer class="site-footer"><div class="footer-grid shell">
 <div class="footer-brand"><a href="/zh-hans-cn/" data-page-link="" aria-label="Vostlinx"><img src="/assets/shared/vostlinx-brand-512.png" width="512" height="114" alt="Vostlinx"></a><p data-i18n="footerBlurb">把常用资料留在眼前，让文件与思路都有自己的位置。</p><span data-i18n="localLabel">本地 AI · 无订阅 · 无云端费用</span></div>
@@ -463,6 +467,7 @@ const messages = {
     "footerBlurb": "把常用资料留在眼前，让文件与思路都有自己的位置。",
     "footerProduct": "产品",
     "footerHelp": "帮助",
+    "friendsTitle": "友情链接",
     "footerMore": "了解更多",
     "footerAbout": "关于 Vostlinx",
     "backHome": "返回首页",
@@ -651,6 +656,7 @@ const messages = {
     "footerBlurb": "把常用資料留在眼前，讓檔案與思路都有自己的位置。",
     "footerProduct": "產品",
     "footerHelp": "說明",
+    "friendsTitle": "友情連結",
     "footerMore": "瞭解更多",
     "footerAbout": "關於 Vostlinx",
     "backHome": "返回首頁",
@@ -839,6 +845,7 @@ const messages = {
     "footerBlurb": "Keep everyday files in view and give your ideas room to grow.",
     "footerProduct": "Product",
     "footerHelp": "Help",
+    "friendsTitle": "Friends & links",
     "footerMore": "Learn more",
     "footerAbout": "About Vostlinx",
     "backHome": "Back to home",
