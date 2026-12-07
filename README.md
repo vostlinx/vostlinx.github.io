@@ -52,11 +52,18 @@ assets/zh-hans-cn/
 assets/zh-hant-tw/
 assets/en-us/
 assets/ja-jp/
+assets/es/
+assets/fr/
+assets/de/
 ```
 
 `assets/ja-jp/` 存放日语页 `/ja-jp/` 的截图原图。替换这里的同名 PNG 后重新生成官网即可。
 
 `assets/es/` 存放通用西班牙语页面 `/es/` 的截图原图。可逐张替换同名 PNG，再运行 `node scripts/build-site.mjs` 更新派生图片和页面。
+
+`assets/fr/` 存放通用法语页面 `/fr/` 的截图原图，使用同一构建命令生成 WebP 和页面引用。
+
+`assets/de/` 存放德语页面 `/de/` 的截图原图，使用同一构建命令生成 WebP 和页面引用。
 
 | 文件名 | 内容 |
 | --- | --- |

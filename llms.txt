@@ -6,9 +6,11 @@ Official website: https://vostlinx.dekuan.org/
 
 ## Language pages
 - [English](https://vostlinx.dekuan.org/en-us/): Organize, link and group private files on one canvas. Capture ideas in a minimal Markdown editor and listen to PDF and Markdown documents in a voice you love. Collaborate through AI Relay, with files managed locally and built-in AI running on your Mac.
-- [Español](https://vostlinx.dekuan.org/es/): Organiza, conecta y agrupa tus archivos privados en un lienzo. Escribe en Markdown, escucha documentos PDF y Markdown con una voz que te guste y coordina asistentes con Relevo de IA. Tus archivos y la IA integrada se quedan en tu Mac.
 - [简体中文](https://vostlinx.dekuan.org/zh-hans-cn/): 在一张画布上整理、连接与分组私人文件，使用极简 Markdown 编辑器记录想法，用你喜欢的声音朗读 PDF 与 Markdown 文档。支持多 AI 接力协作，文件本地管理，内置 AI 本机运行。
 - [繁體中文](https://vostlinx.dekuan.org/zh-hant-tw/): 在一張畫布上整理、連結與分組私人檔案，使用極簡 Markdown 編輯器記錄想法，用你喜歡的聲音朗讀 PDF 與 Markdown 文件。支援多 AI 接力協作，檔案本地管理，內建 AI 本機執行。
+- [Français](https://vostlinx.dekuan.org/fr/): Organisez, reliez et regroupez vos fichiers privés sur un tableau. Écrivez en Markdown, écoutez des PDF et des documents Markdown avec une voix que vous aimez et coordonnez des assistants grâce à Relais IA. Vos fichiers et l’IA intégrée restent sur votre Mac.
+- [Deutsch](https://vostlinx.dekuan.org/de/): Organisieren, verknüpfen und gruppieren Sie private Dateien. Schreiben Sie in Markdown, hören Sie PDFs und Markdown mit einer vertrauten Stimme und koordinieren Sie KI-Assistenten. Dateien und integrierte KI bleiben auf Ihrem Mac.
+- [Español](https://vostlinx.dekuan.org/es/): Organiza, conecta y agrupa tus archivos privados en un lienzo. Escribe en Markdown, escucha documentos PDF y Markdown con una voz que te guste y coordina asistentes con Relevo de IA. Tus archivos y la IA integrada se quedan en tu Mac.
 - [日本語](https://vostlinx.dekuan.org/ja-jp/): プライベートなファイルをMacのキャンバスで整理、連結、グループ化。シンプルなMarkdownエディタでメモを取り、好きな声でPDFやMarkdownを読み上げ、AIリレーで複数のAIと共同作業。ファイルはローカルに保存し、内蔵AIはMac上で動作します。
 
 ## English
@@ -33,29 +35,6 @@ AI Document Assistant uses MCP to let compatible AI assistants find and open doc
 - [About Vostlinx](https://vostlinx.dekuan.org/en-us/about/)
 - [Privacy policy](https://vostlinx.dekuan.org/en-us/privacy/)
 - [Support & contact](https://vostlinx.dekuan.org/en-us/support/)
-
-## Español
-
-Tus archivos de un vistazo. Conéctalos a tu manera.
-
-Vostlinx reúne la gestión de archivos y la colaboración entre asistentes de IA. Organiza, conecta y agrupa tus archivos. Combina varias herramientas de IA para completar tareas. Busca en lenguaje natural, lee documentos, escúchalos con una voz clonada y escribe en un editor de Markdown ligero. Los archivos y la IA integrada se quedan en tu Mac. Sin suscripción ni gastos en la nube.
-
-### Relevo de IA
-Asigna tareas para alcanzar una meta común. Los asistentes comparten el contexto actual y avanzan juntos.
-
-Crea un relevo de IA para un objetivo común y asigna tareas. Los asistentes comparten el contexto, coordinan los objetivos y requisitos y avanzan juntos. Las tareas asignadas y los avances quedan en un único documento.
-
-### Asistente de documentos con IA
-Conecta un asistente compatible a Vostlinx mediante MCP.
-Pídele que abra un documento, vaya a una página o empiece a leer en voz alta.
-
-El asistente de documentos usa MCP para que asistentes compatibles puedan buscar y abrir documentos, navegar por páginas de PDF y controlar la lectura en voz alta. Relevo de IA organiza la asignación de tareas y la colaboración entre asistentes que trabajan por un objetivo común.
-
-### Más información
-- [Preguntas frecuentes](https://vostlinx.dekuan.org/es/faq/)
-- [Acerca de Vostlinx](https://vostlinx.dekuan.org/es/about/)
-- [Política de privacidad](https://vostlinx.dekuan.org/es/privacy/)
-- [Soporte y contacto](https://vostlinx.dekuan.org/es/support/)
 
 ## 简体中文
 
@@ -102,6 +81,75 @@ AI 文件助手透過 MCP 讓支援它的 AI 助手尋找與開啟文件、跳�
 - [關於 Vostlinx](https://vostlinx.dekuan.org/zh-hant-tw/about/)
 - [隱私權政策](https://vostlinx.dekuan.org/zh-hant-tw/privacy/)
 - [支援與聯絡](https://vostlinx.dekuan.org/zh-hant-tw/support/)
+
+## Français
+
+Vos fichiers en un coup d’œil. Reliez-les à votre façon.
+
+Vostlinx réunit la gestion de fichiers et la collaboration entre assistants IA. Organisez, reliez et regroupez vos fichiers. Faites travailler plusieurs outils d’IA ensemble. Recherchez en langage naturel, lisez et écoutez vos documents avec la voix de votre choix, et écrivez dans un éditeur Markdown épuré. Vos fichiers et l’IA intégrée restent sur votre Mac. Sans abonnement ni frais de cloud.
+
+### Relais IA
+Attribuez des tâches pour atteindre un objectif commun. Les assistants se transmettent le contexte et font avancer le projet ensemble.
+
+Créez un relais pour un objectif commun et attribuez les tâches. Plusieurs assistants partagent le contexte, se coordonnent et avancent ensemble. Les tâches et la progression sont consignées dans un même document.
+
+### Assistant documentaire IA
+Connectez un assistant compatible à Vostlinx via MCP.
+Demandez-lui d’ouvrir un document, d’aller à une page ou de lancer la lecture à voix haute.
+
+Via MCP, l’assistant documentaire permet aux assistants compatibles de chercher et d’ouvrir des documents, de parcourir des PDF et de contrôler la lecture à voix haute. Relais IA organise les tâches et la collaboration autour d’un objectif commun.
+
+### En savoir plus
+- [Questions fréquentes](https://vostlinx.dekuan.org/fr/faq/)
+- [À propos de Vostlinx](https://vostlinx.dekuan.org/fr/about/)
+- [Politique de confidentialité](https://vostlinx.dekuan.org/fr/privacy/)
+- [Assistance et contact](https://vostlinx.dekuan.org/fr/support/)
+
+## Deutsch
+
+Ihre Dateien im Blick. Verknüpfen Sie sie frei.
+
+Vostlinx verbindet private Dateiverwaltung mit der Zusammenarbeit von KI-Assistenten. Organisieren, verknüpfen und gruppieren Sie Dateien. Lassen Sie mehrere Assistenten zusammenarbeiten. Suchen Sie in natürlicher Sprache, hören Sie Dokumente mit einer Stimme Ihrer Wahl und schreiben Sie im Markdown-Editor. Ihre Dateien und die integrierte KI bleiben auf Ihrem Mac. Ohne Abo und Cloud-Gebühren.
+
+### KI-Übergabe
+Verteilen Sie Aufgaben für ein gemeinsames Ziel. Die Assistenten geben Kontext weiter und arbeiten am selben Projekt.
+
+Erstellen Sie eine Übergabe für ein gemeinsames Ziel und verteilen Sie Aufgaben. Die Assistenten teilen Kontext, stimmen sich ab und dokumentieren Aufgaben und Fortschritt zentral.
+
+### KI-Dokumentassistent
+Verbinden Sie einen kompatiblen Assistenten per MCP mit Vostlinx.
+Bitten Sie ihn, ein Dokument zu öffnen, zu einer Seite zu springen oder vorzulesen.
+
+Über MCP können kompatible Assistenten Dokumente suchen und öffnen, in PDFs navigieren und das Vorlesen steuern. Die KI-Übergabe koordiniert Aufgaben rund um ein gemeinsames Ziel.
+
+### Mehr erfahren
+- [Häufige Fragen](https://vostlinx.dekuan.org/de/faq/)
+- [Über Vostlinx](https://vostlinx.dekuan.org/de/about/)
+- [Datenschutz](https://vostlinx.dekuan.org/de/privacy/)
+- [Hilfe und Kontakt](https://vostlinx.dekuan.org/de/support/)
+
+## Español
+
+Tus archivos de un vistazo. Conéctalos a tu manera.
+
+Vostlinx reúne la gestión de archivos y la colaboración entre asistentes de IA. Organiza, conecta y agrupa tus archivos. Combina varias herramientas de IA para completar tareas. Busca en lenguaje natural, lee documentos, escúchalos con una voz clonada y escribe en un editor de Markdown ligero. Los archivos y la IA integrada se quedan en tu Mac. Sin suscripción ni gastos en la nube.
+
+### Relevo de IA
+Asigna tareas para alcanzar una meta común. Los asistentes comparten el contexto actual y avanzan juntos.
+
+Crea un relevo de IA para un objetivo común y asigna tareas. Los asistentes comparten el contexto, coordinan los objetivos y requisitos y avanzan juntos. Las tareas asignadas y los avances quedan en un único documento.
+
+### Asistente de documentos con IA
+Conecta un asistente compatible a Vostlinx mediante MCP.
+Pídele que abra un documento, vaya a una página o empiece a leer en voz alta.
+
+El asistente de documentos usa MCP para que asistentes compatibles puedan buscar y abrir documentos, navegar por páginas de PDF y controlar la lectura en voz alta. Relevo de IA organiza la asignación de tareas y la colaboración entre asistentes que trabajan por un objetivo común.
+
+### Más información
+- [Preguntas frecuentes](https://vostlinx.dekuan.org/es/faq/)
+- [Acerca de Vostlinx](https://vostlinx.dekuan.org/es/about/)
+- [Política de privacidad](https://vostlinx.dekuan.org/es/privacy/)
+- [Soporte y contacto](https://vostlinx.dekuan.org/es/support/)
 
 ## 日本語
 

@@ -4,9 +4,11 @@
   "defaultLanguage": "zh-Hans-CN",
   "languages": [
     "en-US",
-    "es",
     "zh-Hans-CN",
     "zh-Hant-TW",
+    "fr",
+    "de",
+    "es",
     "ja-JP"
   ]
 }
