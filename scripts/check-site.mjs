@@ -50,6 +50,9 @@ for(const [href,expected]of [
  ['https://vostlinx.dekuan.org/en-us/','en-US'],
  ['https://vostlinx.dekuan.org/ja-jp/','ja-JP'],
  ['https://vostlinx.dekuan.org/?lang=ja','ja-JP'],
+ ['https://vostlinx.dekuan.org/es/','es'],
+ ['https://vostlinx.dekuan.org/?lang=es-ES','es'],
+ ['https://vostlinx.dekuan.org/?lang=es-419','es'],
  ['https://vostlinx.dekuan.org/zh-hant-tw/','zh-Hant-TW'],
  ['https://vostlinx.dekuan.org/','zh-Hans-CN'],
  ['https://vostlinx.dekuan.org/?lang=zh-TW','zh-Hant-TW']]){

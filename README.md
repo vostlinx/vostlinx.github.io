@@ -56,6 +56,8 @@ assets/ja-jp/
 
 `assets/ja-jp/` 存放日语页 `/ja-jp/` 的截图原图。替换这里的同名 PNG 后重新生成官网即可。
 
+`assets/es/` 存放通用西班牙语页面 `/es/` 的截图原图。可逐张替换同名 PNG，再运行 `node scripts/build-site.mjs` 更新派生图片和页面。
+
 | 文件名 | 内容 |
 | --- | --- |
 | `link.png` | 首页文件画布 |

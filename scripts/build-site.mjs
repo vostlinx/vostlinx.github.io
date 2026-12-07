@@ -31,8 +31,8 @@ const escape=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replace
 const url=p=>new URL(p,origin).href;
 const languagePath=(l,page="")=>`/${l.toLowerCase()}/${page ? page+"/" : ""}`;
 const labels={link:'heroImageLabel',groups:'groupsCaption',pdf:'pdfCaption',files:'filesCaption',reading:'readingCaption',search:'searchCaption',mcp:'mcpCaption','ai-relay':'relayCaption',import:'importCaption',sharing:'sharingCaption',recipient:'recipientCaption',backup:'backupCaption'};
-const names={'zh-Hans-CN':'简体中文','zh-Hant-TW':'繁體中文','en-US':'English','ja-JP':'日本語'};
-const openGraphLocales={'en-US':'en_US','zh-Hans-CN':'zh_CN','zh-Hant-TW':'zh_TW','ja-JP':'ja_JP'};
+const names={'zh-Hans-CN':'简体中文','zh-Hant-TW':'繁體中文','en-US':'English','ja-JP':'日本語',es:'Español'};
+const openGraphLocales={'en-US':'en_US','zh-Hans-CN':'zh_CN','zh-Hant-TW':'zh_TW','ja-JP':'ja_JP',es:'es_ES'};
 const socialImages=Object.fromEntries(config.languages.map(language=>[language,images[language].link.src]));
 function imageDimensions(name){
  return Object.fromEntries(config.languages.map(language=>{
@@ -84,7 +84,7 @@ function render(language,page=''){
   .replace(/<html lang="[^"]+"/,`<html lang="${language}"`)
   .replace(/(<([a-z][a-z0-9]*)\b[^>]*\bdata-i18n="([^"]+)"[^>]*>)[\s\S]*?(<\/\2>)/gi,(_,open,tag,key,close)=>{
     if(copy[key]===undefined)throw Error(`Missing ${language}/${key}`);
-    return open+(Array.isArray(copy[key])?copy[key]:[copy[key]]).map((line,index)=>key==='heroTitle' && index===1 ? escape(line).replace(/连接|連結|Link|つなぐ/,word=>'<span class="hero-link-highlight">'+word+'</span>') : escape(line)).join('<br>')+close;
+    return open+(Array.isArray(copy[key])?copy[key]:[copy[key]]).map((line,index)=>key==='heroTitle' && index===1 ? escape(line).replace(/连接|連結|Link|つなぐ|Conéctalos/,word=>'<span class="hero-link-highlight">'+word+'</span>') : escape(line)).join('<br>')+close;
   })
   .replace(/<[^>]+data-i18n-aria="([^"]+)"[^>]*>/g,(tag,key)=>tag.replace(/aria-label="[^"]*"/,`aria-label="${escape(copy[key])}"`))
   .replace(/(<span id="language-current">)[\s\S]*?(<\/span>)/,`$1${names[language]}$2`)
@@ -100,7 +100,7 @@ function render(language,page=''){
    ['heroTitle','intro-title'],['heroCopy','intro-copy'],['productDefinition','product-definition']
   ].map(([key,cls])=>{
    const value=messages[l][key],lines=Array.isArray(value)?value:[value];
-   const text=lines.map((line,index)=>key==='heroTitle' && index===1 ? escape(line).replace(/连接|連結|Link|つなぐ/,word=>'<span class="hero-link-highlight">'+word+'</span>') : escape(line)).join('<br>');
+   const text=lines.map((line,index)=>key==='heroTitle' && index===1 ? escape(line).replace(/连接|連結|Link|つなぐ|Conéctalos/,word=>'<span class="hero-link-highlight">'+word+'</span>') : escape(line)).join('<br>');
    return `<div class="${cls} intro-measure" lang="${l}" aria-hidden="true" inert>${text}</div>`;
   })).join('');
   html=html.replace(/(<section\b[^>]*class="intro[^" ]*[^"]*"[^>]*>)([\s\S]*?)(<\/section>)/,(_,open,content,close)=>open+content+'<!-- INTRO-MEASURE:START -->'+peers+'<!-- INTRO-MEASURE:END -->'+close);

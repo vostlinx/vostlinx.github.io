@@ -5,10 +5,57 @@
 Official website: https://vostlinx.dekuan.org/
 
 ## Language pages
+- [English](https://vostlinx.dekuan.org/en-us/): Organize, link and group private files on one canvas. Capture ideas in a minimal Markdown editor and listen to PDF and Markdown documents in a voice you love. Collaborate through AI Relay, with files managed locally and built-in AI running on your Mac.
+- [Español](https://vostlinx.dekuan.org/es/): Organiza, conecta y agrupa tus archivos privados en un lienzo. Escribe en Markdown, escucha documentos PDF y Markdown con una voz que te guste y coordina asistentes con Relevo de IA. Tus archivos y la IA integrada se quedan en tu Mac.
 - [简体中文](https://vostlinx.dekuan.org/zh-hans-cn/): 在一张画布上整理、连接与分组私人文件，使用极简 Markdown 编辑器记录想法，用你喜欢的声音朗读 PDF 与 Markdown 文档。支持多 AI 接力协作，文件本地管理，内置 AI 本机运行。
 - [繁體中文](https://vostlinx.dekuan.org/zh-hant-tw/): 在一張畫布上整理、連結與分組私人檔案，使用極簡 Markdown 編輯器記錄想法，用你喜歡的聲音朗讀 PDF 與 Markdown 文件。支援多 AI 接力協作，檔案本地管理，內建 AI 本機執行。
-- [English](https://vostlinx.dekuan.org/en-us/): Organize, link and group private files on one canvas. Capture ideas in a minimal Markdown editor and listen to PDF and Markdown documents in a voice you love. Collaborate through AI Relay, with files managed locally and built-in AI running on your Mac.
 - [日本語](https://vostlinx.dekuan.org/ja-jp/): プライベートなファイルをMacのキャンバスで整理、連結、グループ化。シンプルなMarkdownエディタでメモを取り、好きな声でPDFやMarkdownを読み上げ、AIリレーで複数のAIと共同作業。ファイルはローカルに保存し、内蔵AIはMac上で動作します。
+
+## English
+
+All your files at a glance. Link your way.
+
+Vostlinx brings file organization and AI collaboration together. Organize, link and group your files. Bring multiple AI tools together to complete tasks. Search in natural language, read documents, listen with voice cloning, and write in a minimal Markdown editor. Files stay local. Built-in AI runs on your Mac. No subscription. No cloud fees.
+
+### AI Relay
+Assign tasks toward a shared work goal. Let different AI assistants share the current work context and move the work forward together.
+
+Create an AI Relay around a shared work goal and assign tasks. Multiple AI assistants share the current work context, align on goals and requirements, and move the work forward together. Task assignments and current progress are recorded in one AI Relay document.
+
+### AI document assistant
+Use MCP to let a compatible AI assistant work with Vostlinx.
+Ask it to open a document, jump to a page, or start reading aloud.
+
+AI Document Assistant uses MCP to let compatible AI assistants find and open documents, navigate PDF pages and control reading aloud. AI Relay organizes task assignments and collaboration across multiple AI assistants working toward a shared goal.
+
+### Learn more
+- [Common questions](https://vostlinx.dekuan.org/en-us/faq/)
+- [About Vostlinx](https://vostlinx.dekuan.org/en-us/about/)
+- [Privacy policy](https://vostlinx.dekuan.org/en-us/privacy/)
+- [Support & contact](https://vostlinx.dekuan.org/en-us/support/)
+
+## Español
+
+Tus archivos de un vistazo. Conéctalos a tu manera.
+
+Vostlinx reúne la gestión de archivos y la colaboración entre asistentes de IA. Organiza, conecta y agrupa tus archivos. Combina varias herramientas de IA para completar tareas. Busca en lenguaje natural, lee documentos, escúchalos con una voz clonada y escribe en un editor de Markdown ligero. Los archivos y la IA integrada se quedan en tu Mac. Sin suscripción ni gastos en la nube.
+
+### Relevo de IA
+Asigna tareas para alcanzar una meta común. Los asistentes comparten el contexto actual y avanzan juntos.
+
+Crea un relevo de IA para un objetivo común y asigna tareas. Los asistentes comparten el contexto, coordinan los objetivos y requisitos y avanzan juntos. Las tareas asignadas y los avances quedan en un único documento.
+
+### Asistente de documentos con IA
+Conecta un asistente compatible a Vostlinx mediante MCP.
+Pídele que abra un documento, vaya a una página o empiece a leer en voz alta.
+
+El asistente de documentos usa MCP para que asistentes compatibles puedan buscar y abrir documentos, navegar por páginas de PDF y controlar la lectura en voz alta. Relevo de IA organiza la asignación de tareas y la colaboración entre asistentes que trabajan por un objetivo común.
+
+### Más información
+- [Preguntas frecuentes](https://vostlinx.dekuan.org/es/faq/)
+- [Acerca de Vostlinx](https://vostlinx.dekuan.org/es/about/)
+- [Política de privacidad](https://vostlinx.dekuan.org/es/privacy/)
+- [Soporte y contacto](https://vostlinx.dekuan.org/es/support/)
 
 ## 简体中文
 
@@ -55,29 +102,6 @@ AI 文件助手透過 MCP 讓支援它的 AI 助手尋找與開啟文件、跳�
 - [關於 Vostlinx](https://vostlinx.dekuan.org/zh-hant-tw/about/)
 - [隱私權政策](https://vostlinx.dekuan.org/zh-hant-tw/privacy/)
 - [支援與聯絡](https://vostlinx.dekuan.org/zh-hant-tw/support/)
-
-## English
-
-All your files at a glance. Link your way.
-
-Vostlinx brings file organization and AI collaboration together. Organize, link and group your files. Bring multiple AI tools together to complete tasks. Search in natural language, read documents, listen with voice cloning, and write in a minimal Markdown editor. Files stay local. Built-in AI runs on your Mac. No subscription. No cloud fees.
-
-### AI Relay
-Assign tasks toward a shared work goal. Let different AI assistants share the current work context and move the work forward together.
-
-Create an AI Relay around a shared work goal and assign tasks. Multiple AI assistants share the current work context, align on goals and requirements, and move the work forward together. Task assignments and current progress are recorded in one AI Relay document.
-
-### AI document assistant
-Use MCP to let a compatible AI assistant work with Vostlinx.
-Ask it to open a document, jump to a page, or start reading aloud.
-
-AI Document Assistant uses MCP to let compatible AI assistants find and open documents, navigate PDF pages and control reading aloud. AI Relay organizes task assignments and collaboration across multiple AI assistants working toward a shared goal.
-
-### Learn more
-- [Common questions](https://vostlinx.dekuan.org/en-us/faq/)
-- [About Vostlinx](https://vostlinx.dekuan.org/en-us/about/)
-- [Privacy policy](https://vostlinx.dekuan.org/en-us/privacy/)
-- [Support & contact](https://vostlinx.dekuan.org/en-us/support/)
 
 ## 日本語
 

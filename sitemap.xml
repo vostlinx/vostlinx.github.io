@@ -1,143 +1,203 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://vostlinx.dekuan.org/zh-hans-cn/</loc>
+    <loc>https://vostlinx.dekuan.org/en-us/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/es/</loc>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/zh-hans-cn/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/"/>
   </url>
   <url>
     <loc>https://vostlinx.dekuan.org/zh-hant-tw/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/"/>
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/"/>
-  </url>
-  <url>
-    <loc>https://vostlinx.dekuan.org/en-us/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/"/>
   </url>
   <url>
     <loc>https://vostlinx.dekuan.org/ja-jp/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/"/>
   </url>
   <url>
-    <loc>https://vostlinx.dekuan.org/zh-hans-cn/faq/</loc>
+    <loc>https://vostlinx.dekuan.org/en-us/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/faq/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/faq/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/faq/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/es/faq/</loc>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/faq/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/faq/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/zh-hans-cn/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/faq/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/faq/"/>
   </url>
   <url>
     <loc>https://vostlinx.dekuan.org/zh-hant-tw/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/faq/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/faq/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/faq/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/faq/"/>
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/faq/"/>
-  </url>
-  <url>
-    <loc>https://vostlinx.dekuan.org/en-us/faq/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/faq/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/faq/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/faq/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/faq/"/>
   </url>
   <url>
     <loc>https://vostlinx.dekuan.org/ja-jp/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/faq/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/faq/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/faq/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/faq/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/faq/"/>
   </url>
   <url>
-    <loc>https://vostlinx.dekuan.org/zh-hans-cn/privacy/</loc>
+    <loc>https://vostlinx.dekuan.org/en-us/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/privacy/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/privacy/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/privacy/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/es/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/privacy/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/zh-hans-cn/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/privacy/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/privacy/"/>
   </url>
   <url>
     <loc>https://vostlinx.dekuan.org/zh-hant-tw/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/privacy/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/privacy/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/privacy/"/>
-  </url>
-  <url>
-    <loc>https://vostlinx.dekuan.org/en-us/privacy/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/privacy/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/privacy/"/>
   </url>
   <url>
     <loc>https://vostlinx.dekuan.org/ja-jp/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/privacy/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/privacy/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/privacy/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/privacy/"/>
   </url>
   <url>
-    <loc>https://vostlinx.dekuan.org/zh-hans-cn/support/</loc>
+    <loc>https://vostlinx.dekuan.org/en-us/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/support/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/support/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/es/support/</loc>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/support/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/support/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/support/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/zh-hans-cn/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/support/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/support/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/support/"/>
   </url>
   <url>
     <loc>https://vostlinx.dekuan.org/zh-hant-tw/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/support/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/support/"/>
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/support/"/>
-  </url>
-  <url>
-    <loc>https://vostlinx.dekuan.org/en-us/support/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/support/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/support/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/support/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/support/"/>
   </url>
   <url>
     <loc>https://vostlinx.dekuan.org/ja-jp/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/support/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/support/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/support/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/support/"/>
   </url>
   <url>
-    <loc>https://vostlinx.dekuan.org/zh-hans-cn/about/</loc>
+    <loc>https://vostlinx.dekuan.org/en-us/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/about/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/about/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/about/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/es/about/</loc>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/about/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/zh-hans-cn/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/about/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/about/"/>
   </url>
   <url>
     <loc>https://vostlinx.dekuan.org/zh-hant-tw/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/about/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/about/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/about/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/about/"/>
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/about/"/>
-  </url>
-  <url>
-    <loc>https://vostlinx.dekuan.org/en-us/about/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/about/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/about/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/about/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/about/"/>
   </url>
   <url>
     <loc>https://vostlinx.dekuan.org/ja-jp/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/about/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/about/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/about/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/about/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/about/"/>
   </url>
 </urlset>

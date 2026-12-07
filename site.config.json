@@ -3,9 +3,10 @@
   "downloadUrl": "https://github.com/vostlinx/vostlinx.github.io/releases/download/v1.0.0-beta.5/Vostlinx-macOS-arm64.dmg",
   "defaultLanguage": "zh-Hans-CN",
   "languages": [
+    "en-US",
+    "es",
     "zh-Hans-CN",
     "zh-Hant-TW",
-    "en-US",
     "ja-JP"
   ]
 }
