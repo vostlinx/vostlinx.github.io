@@ -10,6 +10,11 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const config=JSON.parse(fs.readFileSync(path.join(root,'site.config.json'),'utf8'));
 const origin=new URL(config.baseUrl);
 if(origin.protocol!=='https:' || origin.pathname!=='/' || origin.search || origin.hash) throw Error('baseUrl must be an HTTPS site origin ending in /.');
+const downloadUrl=new URL(config.downloadUrl);
+if(downloadUrl.protocol!=='https:' || downloadUrl.username || downloadUrl.password) throw Error('downloadUrl must be a public HTTPS URL.');
+if(typeof config.downloadVersion!=='string' || !config.downloadVersion.trim()) throw Error('downloadVersion must be a nonempty string.');
+if(!Number.isSafeInteger(config.downloadSizeBytes) || config.downloadSizeBytes<=0) throw Error('downloadSizeBytes must be a positive integer.');
+const downloadLabel=`${config.downloadVersion.trim()} · ${Math.round(config.downloadSizeBytes/1_000_000)} MB`;
 const context={};
 vm.runInNewContext(fs.readFileSync(path.join(root,'i18n.js'),'utf8').split('const languageAliases')[0].replace('const messages =','messages ='),context);
 const messages=context.messages;
@@ -91,7 +96,8 @@ function render(language,page=''){
   .replace(/(<div id="language-menu"[^>]*>)[\s\S]*?(<\/div>)/,(_,open,close)=>open+'\n'+config.languages.map(l=>`<a href="${languagePath(l,page)}" role="menuitemradio" aria-checked="${l===language}" data-language="${l}" lang="${l}" tabindex="-1">${names[l]}</a>`).join('')+'\n'+close)
   .replace(/(<nav class="no-script-languages")[^>]*>[\s\S]*?(<\/nav>)/,(_,open,close)=>open+` aria-label="${escape(copy.languageLabel)}">`+config.languages.map(l=>`<a href="${languagePath(l,page)}" lang="${l}">${names[l]}</a>`).join('')+close)
   .replace(/<a[^>]+data-page-link="([^"]*)"[^>]*>/g,(tag,target)=>tag.replace(/href="[^"]+"/,`href="${languagePath(language,target)}"`))
-  .replace(/<a[^>]+data-download-link="[^"]*"[^>]*>/g,tag=>tag.replace(/href="[^"]+"/,`href="${escape(config.downloadUrl)}"`))
+  .replace(/<a[^>]+data-download-link="[^"]*"[^>]*>/g,tag=>tag.replace(/href="[^"]*"/,()=>`href="${escape(downloadUrl.href)}"`))
+  .replace(/(<p class="download-version">)[^<]*(<\/p>)/,(_,open,close)=>open+escape(downloadLabel)+close)
   .replace(/<img[^>]+data-screenshot="([^"]+)"[^>]*>/g,(tag,name)=>renderImage(tag,name,language,copy))
   .replace(/(src|href)="(assets\/[^" ]+|(?:app|i18n)\.js|(?:base|canvas|layout|style)\.css)"/g,'$1="/$2"');
  // Reserve the largest translated text rows before the first paint, not at runtime.

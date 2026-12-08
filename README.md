@@ -18,7 +18,7 @@
 - `style.css`：唯一的样式源码。
 - `app.js`：图标、下载弹窗和截图预览交互源码。
 - `i18n.js`：三语言文案、菜单、语言切换和元信息更新源码。
-- `site.config.json`：发布域名、默认语言及语言列表。
+- `site.config.json`：发布域名、下载链接、版本、文件大小、默认语言及语言列表。
 - `scripts/build-site.mjs`：生成完整静态页面、robots.txt 和 sitemap.xml，同时检查并准备图片派生资源。
 - `scripts/prepare-images.mjs`：从原 PNG 生成内容指纹命名的 PNG 回退资源与无损 WebP 响应式资源。
 - `scripts/watch-site.mjs`：本地监听与自动生成。
@@ -91,7 +91,7 @@ assets/pt/
 
 ## 发布内容状态
 
-官网的下载弹窗直链 GitHub Releases 上的 Apple 芯片版 DMG。更换发布版本时，更新 `site.config.json` 中的 `downloadUrl`，同步根目录模板中的版本和文件大小，再重新生成页面。部分模型或语言资源需要先准备；长音频相关语音能力用到了 macOS 26 API，推荐配置不等于所有功能的最低系统版本。多云加密备份同步明确标为后续计划。
+官网的下载弹窗直链 GitHub Releases 上的 Apple 芯片版 DMG。更换发布版本时，只编辑 `site.config.json` 中的 `downloadUrl`、`downloadVersion` 和以字节计的 `downloadSizeBytes`。运行 `node scripts/build-site.mjs` 一次，写入所有语言的静态 HTML，提交时包含生成页面。本地使用 `./start.sh` 预览时，保存配置会触发自动生成。每页直接包含可抓取的链接和版本信息。部分模型或语言资源需要先准备；长音频相关语音能力用到了 macOS 26 API，推荐配置不等于所有功能的最低系统版本。多云加密备份同步明确标为后续计划。
 
 隐私政策以本地处理、模型下载、主动局域网分享、加密备份与用户管理数据为基础，正式发布前需确认真实数据行为及联系信息。用户许可链接指向 Apple 官方标准 EULA。
 
