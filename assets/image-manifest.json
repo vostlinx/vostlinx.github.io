@@ -443,6 +443,80 @@
       "srcset": "/assets/optimized/es/backup-80f2f2ad2058-720.webp 720w, /assets/optimized/es/backup-80f2f2ad2058-1080.webp 1080w, /assets/optimized/es/backup-80f2f2ad2058-1586.webp 1586w"
     }
   },
+  "pt": {
+    "link": {
+      "width": 1586,
+      "height": 992,
+      "src": "/assets/optimized/pt/link-eb00896c41ac.png",
+      "srcset": "/assets/optimized/pt/link-eb00896c41ac-720.webp 720w, /assets/optimized/pt/link-eb00896c41ac-1080.webp 1080w, /assets/optimized/pt/link-eb00896c41ac-1586.webp 1586w"
+    },
+    "groups": {
+      "width": 1586,
+      "height": 992,
+      "src": "/assets/optimized/pt/groups-c2b1a371cbe5.png",
+      "srcset": "/assets/optimized/pt/groups-c2b1a371cbe5-720.webp 720w, /assets/optimized/pt/groups-c2b1a371cbe5-1080.webp 1080w, /assets/optimized/pt/groups-c2b1a371cbe5-1586.webp 1586w"
+    },
+    "pdf": {
+      "width": 1586,
+      "height": 992,
+      "src": "/assets/optimized/pt/pdf-fd84d6e30232.png",
+      "srcset": "/assets/optimized/pt/pdf-fd84d6e30232-720.webp 720w, /assets/optimized/pt/pdf-fd84d6e30232-1080.webp 1080w, /assets/optimized/pt/pdf-fd84d6e30232-1586.webp 1586w"
+    },
+    "files": {
+      "width": 1586,
+      "height": 992,
+      "src": "/assets/optimized/pt/files-2ad01cf29d57.png",
+      "srcset": "/assets/optimized/pt/files-2ad01cf29d57-720.webp 720w, /assets/optimized/pt/files-2ad01cf29d57-1080.webp 1080w, /assets/optimized/pt/files-2ad01cf29d57-1586.webp 1586w"
+    },
+    "reading": {
+      "width": 1586,
+      "height": 992,
+      "src": "/assets/optimized/pt/reading-af46b0e72184.png",
+      "srcset": "/assets/optimized/pt/reading-af46b0e72184-720.webp 720w, /assets/optimized/pt/reading-af46b0e72184-1080.webp 1080w, /assets/optimized/pt/reading-af46b0e72184-1586.webp 1586w"
+    },
+    "search": {
+      "width": 1593,
+      "height": 987,
+      "src": "/assets/optimized/pt/search-36df39f880d7.png",
+      "srcset": "/assets/optimized/pt/search-36df39f880d7-720.webp 720w, /assets/optimized/pt/search-36df39f880d7-1080.webp 1080w, /assets/optimized/pt/search-36df39f880d7-1593.webp 1593w"
+    },
+    "ai-relay": {
+      "width": 1586,
+      "height": 992,
+      "src": "/assets/optimized/pt/ai-relay-251470fcab28.png",
+      "srcset": "/assets/optimized/pt/ai-relay-251470fcab28-720.webp 720w, /assets/optimized/pt/ai-relay-251470fcab28-1080.webp 1080w, /assets/optimized/pt/ai-relay-251470fcab28-1586.webp 1586w"
+    },
+    "mcp": {
+      "width": 1588,
+      "height": 991,
+      "src": "/assets/optimized/pt/mcp-612804eb3498.png",
+      "srcset": "/assets/optimized/pt/mcp-612804eb3498-720.webp 720w, /assets/optimized/pt/mcp-612804eb3498-1080.webp 1080w, /assets/optimized/pt/mcp-612804eb3498-1588.webp 1588w"
+    },
+    "import": {
+      "width": 1586,
+      "height": 992,
+      "src": "/assets/optimized/pt/import-b472dd7cf01c.png",
+      "srcset": "/assets/optimized/pt/import-b472dd7cf01c-720.webp 720w, /assets/optimized/pt/import-b472dd7cf01c-1080.webp 1080w, /assets/optimized/pt/import-b472dd7cf01c-1586.webp 1586w"
+    },
+    "sharing": {
+      "width": 1586,
+      "height": 992,
+      "src": "/assets/optimized/pt/sharing-5017a301cce4.png",
+      "srcset": "/assets/optimized/pt/sharing-5017a301cce4-720.webp 720w, /assets/optimized/pt/sharing-5017a301cce4-1080.webp 1080w, /assets/optimized/pt/sharing-5017a301cce4-1586.webp 1586w"
+    },
+    "recipient": {
+      "width": 1586,
+      "height": 992,
+      "src": "/assets/optimized/pt/recipient-26073395f0cb.png",
+      "srcset": "/assets/optimized/pt/recipient-26073395f0cb-720.webp 720w, /assets/optimized/pt/recipient-26073395f0cb-1080.webp 1080w, /assets/optimized/pt/recipient-26073395f0cb-1586.webp 1586w"
+    },
+    "backup": {
+      "width": 1586,
+      "height": 992,
+      "src": "/assets/optimized/pt/backup-fabebb6abc40.png",
+      "srcset": "/assets/optimized/pt/backup-fabebb6abc40-720.webp 720w, /assets/optimized/pt/backup-fabebb6abc40-1080.webp 1080w, /assets/optimized/pt/backup-fabebb6abc40-1586.webp 1586w"
+    }
+  },
   "ja-JP": {
     "link": {
       "width": 1586,

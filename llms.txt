@@ -11,6 +11,7 @@ Official website: https://vostlinx.dekuan.org/
 - [Français](https://vostlinx.dekuan.org/fr/): Organisez, reliez et regroupez vos fichiers privés sur un tableau. Écrivez en Markdown, écoutez des PDF et des documents Markdown avec une voix que vous aimez et coordonnez des assistants grâce à Relais IA. Vos fichiers et l’IA intégrée restent sur votre Mac.
 - [Deutsch](https://vostlinx.dekuan.org/de/): Organisieren, verknüpfen und gruppieren Sie private Dateien. Schreiben Sie in Markdown, hören Sie PDFs und Markdown mit einer vertrauten Stimme und koordinieren Sie KI-Assistenten. Dateien und integrierte KI bleiben auf Ihrem Mac.
 - [Español](https://vostlinx.dekuan.org/es/): Organiza, conecta y agrupa tus archivos privados en un lienzo. Escribe en Markdown, escucha documentos PDF y Markdown con una voz que te guste y coordina asistentes con Relevo de IA. Tus archivos y la IA integrada se quedan en tu Mac.
+- [Português](https://vostlinx.dekuan.org/pt/): Organize, ligue e agrupe ficheiros privados num painel. Escreva em Markdown, ouça documentos com uma voz familiar e coordene assistentes de IA. Os ficheiros e a IA integrada ficam no seu Mac.
 - [日本語](https://vostlinx.dekuan.org/ja-jp/): プライベートなファイルをMacのキャンバスで整理、連結、グループ化。シンプルなMarkdownエディタでメモを取り、好きな声でPDFやMarkdownを読み上げ、AIリレーで複数のAIと共同作業。ファイルはローカルに保存し、内蔵AIはMac上で動作します。
 
 ## English
@@ -150,6 +151,29 @@ El asistente de documentos usa MCP para que asistentes compatibles puedan buscar
 - [Acerca de Vostlinx](https://vostlinx.dekuan.org/es/about/)
 - [Política de privacidad](https://vostlinx.dekuan.org/es/privacy/)
 - [Soporte y contacto](https://vostlinx.dekuan.org/es/support/)
+
+## Português
+
+Os seus ficheiros à vista. Ligue-os à sua maneira.
+
+O Vostlinx junta gestão pessoal de ficheiros e colaboração entre assistentes de IA. Organize, ligue e agrupe os seus ficheiros. Faça várias ferramentas de IA trabalhar em conjunto. Pesquise em linguagem natural, ouça documentos com a voz que preferir e escreva num editor Markdown. Os ficheiros e a IA integrada ficam no seu Mac. Sem subscrição nem custos de armazenamento na nuvem.
+
+### Colaboração com IA
+Distribua tarefas para atingir um objetivo comum. Os assistentes passam o contexto entre si e avançam no mesmo projeto.
+
+Crie uma colaboração com um objetivo comum e atribua tarefas. Os assistentes partilham contexto, coordenam-se e registam as tarefas e o progresso no mesmo documento.
+
+### Assistente de documentos com IA
+Ligue um assistente compatível ao Vostlinx por MCP.
+Peça-lhe para abrir um documento, ir a uma página ou ler em voz alta.
+
+Por MCP, o assistente de documentos permite pesquisar e abrir documentos, navegar em PDFs e controlar a leitura em voz alta. A colaboração com IA coordena tarefas em torno de um objetivo comum.
+
+### Saber mais
+- [Perguntas frequentes](https://vostlinx.dekuan.org/pt/faq/)
+- [Sobre o Vostlinx](https://vostlinx.dekuan.org/pt/about/)
+- [Política de privacidade](https://vostlinx.dekuan.org/pt/privacy/)
+- [Apoio e contacto](https://vostlinx.dekuan.org/pt/support/)
 
 ## 日本語
 
