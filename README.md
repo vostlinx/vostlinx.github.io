@@ -55,7 +55,9 @@ assets/ja-jp/
 assets/es/
 assets/fr/
 assets/de/
-assets/pt/
+assets/pt-pt/
+assets/pt-br/
+assets/tr/
 ```
 
 `assets/ja-jp/` 存放日语页 `/ja-jp/` 的截图原图。替换这里的同名 PNG 后重新生成官网即可。
@@ -66,7 +68,9 @@ assets/pt/
 
 `assets/de/` 存放德语页面 `/de/` 的截图原图，使用同一构建命令生成 WebP 和页面引用。
 
-`assets/pt/` 存放通用葡萄牙语页面 `/pt/` 的截图原图。巴西、葡萄牙等地区共用这一套资源。
+`assets/pt-pt/` 存放葡萄牙版页面 `/pt-pt/` 的截图原图。旧页面 `/pt/` 跳转至葡萄牙版。`assets/pt-br/` 存放巴西葡萄牙语页面 `/pt-br/` 的截图原图。
+
+`assets/tr/` 存放土耳其语页面 `/tr/` 的截图原图。
 
 | 文件名 | 内容 |
 | --- | --- |

@@ -11,9 +11,11 @@ Official website: https://vostlinx.dekuan.org/
 - [Français](https://vostlinx.dekuan.org/fr/): Organisez, reliez et regroupez vos fichiers privés sur un tableau. Écrivez en Markdown, écoutez des PDF et des documents Markdown avec une voix que vous aimez et coordonnez des assistants grâce à Relais IA. Vos fichiers et l’IA intégrée restent sur votre Mac.
 - [Deutsch](https://vostlinx.dekuan.org/de/): Organisieren, verknüpfen und gruppieren Sie private Dateien. Schreiben Sie in Markdown, hören Sie PDFs und Markdown mit einer vertrauten Stimme und koordinieren Sie KI-Assistenten. Dateien und integrierte KI bleiben auf Ihrem Mac.
 - [Español](https://vostlinx.dekuan.org/es/): Organiza, conecta y agrupa tus archivos privados en un lienzo. Escribe en Markdown, escucha documentos PDF y Markdown con una voz que te guste y coordina asistentes con Relevo de IA. Tus archivos y la IA integrada se quedan en tu Mac.
-- [Português](https://vostlinx.dekuan.org/pt/): Organize, ligue e agrupe ficheiros privados num painel. Escreva em Markdown, ouça documentos com uma voz familiar e coordene assistentes de IA. Os ficheiros e a IA integrada ficam no seu Mac.
+- [Português·PT](https://vostlinx.dekuan.org/pt-pt/): Organize, ligue e agrupe ficheiros privados num painel. Escreva em Markdown, ouça documentos com uma voz familiar e coordene assistentes de IA. Os ficheiros e a IA integrada ficam no seu Mac.
+- [Português·BR](https://vostlinx.dekuan.org/pt-br/): Organize, conecte e agrupe arquivos privados em um só painel. Escreva em Markdown, ouça documentos com uma voz familiar e coordene assistentes de IA. Os arquivos e a IA integrada ficam no seu Mac.
 - [Italiano](https://vostlinx.dekuan.org/it/): Organizza, collega e raggruppa i file privati in un’unica area di lavoro. Scrivi in Markdown, ascolta PDF e note con la voce che preferisci e fai collaborare più assistenti IA. I file e l’IA integrata restano sul tuo Mac.
 - [Русский](https://vostlinx.dekuan.org/ru/): Организуйте личные файлы, связывайте и группируйте их на одной доске. Пишите в Markdown, слушайте документы знакомым голосом и распределяйте задачи между ИИ‑помощниками. Файлы и встроенный ИИ остаются на вашем Mac.
+- [Türkçe](https://vostlinx.dekuan.org/tr/): Dosyalarınızı özel bir panoda düzenleyin, bağlayın ve gruplayın. Markdown’da yazın ve belgeleri tanıdık bir sesle dinleyin. Dosyalar ve yerleşik yapay zekâ Mac’inizde kalırken asistanları birlikte çalıştırın.
 - [한국어](https://vostlinx.dekuan.org/ko/): 개인 파일을 한 화면에서 정리하고 연결하고 그룹으로 묶으세요. Markdown에 기록하고 좋아하는 목소리로 문서를 듣고 여러 AI에 작업을 나누세요. 파일과 내장 AI는 Mac에 남습니다.
 - [日本語](https://vostlinx.dekuan.org/ja-jp/): プライベートなファイルをMacのキャンバスで整理、連結、グループ化。シンプルなMarkdownエディタでメモを取り、好きな声でPDFやMarkdownを読み上げ、AIリレーで複数のAIと共同作業。ファイルはローカルに保存し、内蔵AIはMac上で動作します。
 
@@ -179,7 +181,7 @@ Enlaces, Carpetas, Compartir, Copias de seguridad, Estadísticas, Papelera y Aju
 - [Soporte y contacto](https://vostlinx.dekuan.org/es/support/)
 - [Guía de accesibilidad y VoiceOver](https://vostlinx.dekuan.org/es/accessibility/)
 
-## Português
+## Português·PT
 
 Os seus ficheiros à vista. Ligue-os à sua maneira.
 
@@ -200,11 +202,38 @@ Por MCP, o assistente de documentos permite pesquisar e abrir documentos, navega
 Ligações, Pastas, Partilha, Cópia de segurança, Estatísticas, Lixo e Definições suportam VoiceOver e foram testados em utilização. Navegue pelos controlos, ouça os nomes e estados e execute ações. O feedback do VoiceOver acompanha o idioma da aplicação. Chinês e russo foram testados. A pronúncia e as vozes disponíveis também dependem das definições de voz do VoiceOver no macOS.
 
 ### Saber mais
-- [Perguntas frequentes](https://vostlinx.dekuan.org/pt/faq/)
-- [Sobre o Vostlinx](https://vostlinx.dekuan.org/pt/about/)
-- [Política de privacidade](https://vostlinx.dekuan.org/pt/privacy/)
-- [Apoio e contacto](https://vostlinx.dekuan.org/pt/support/)
-- [Guia de acessibilidade e VoiceOver](https://vostlinx.dekuan.org/pt/accessibility/)
+- [Perguntas frequentes](https://vostlinx.dekuan.org/pt-pt/faq/)
+- [Sobre o Vostlinx](https://vostlinx.dekuan.org/pt-pt/about/)
+- [Política de privacidade](https://vostlinx.dekuan.org/pt-pt/privacy/)
+- [Apoio e contacto](https://vostlinx.dekuan.org/pt-pt/support/)
+- [Guia de acessibilidade e VoiceOver](https://vostlinx.dekuan.org/pt-pt/accessibility/)
+
+## Português·BR
+
+Seus arquivos à vista. Conecte-os do seu jeito.
+
+O Vostlinx combina gerenciamento de arquivos pessoais e colaboração entre assistentes de IA. Organize, conecte e agrupe seus arquivos. Faça várias ferramentas de IA trabalharem juntas. Busque em linguagem natural, ouça documentos na voz que preferir e escreva em um editor Markdown. Os arquivos e a IA integrada ficam no seu Mac. Sem assinatura nem custos de armazenamento na nuvem.
+
+### Colaboração com IA
+Distribua tarefas para atingir um objetivo comum. Os assistentes compartilham o contexto e avançam no mesmo projeto.
+
+Crie uma colaboração com um objetivo comum e atribua tarefas. Os assistentes compartilham o contexto, coordenam o trabalho e registram as tarefas e o progresso no mesmo documento.
+
+### Assistente de documentos com IA
+Conecte um assistente compatível ao Vostlinx via MCP.
+Peça para abrir um documento, ir a uma página ou ler em voz alta.
+
+Por MCP, o assistente de documentos permite pesquisar e abrir documentos, navegar em PDFs e controlar a leitura em voz alta. A colaboração com IA coordena tarefas em torno de um objetivo comum.
+
+### Acessibilidade
+Links, Pastas, Compartilhamento, Backup, Estatísticas, Lixeira e Ajustes oferecem suporte ao VoiceOver. O idioma da interface define o feedback de voz. Chinês e russo foram testados. As vozes e a pronúncia também dependem dos ajustes do macOS.
+
+### Saiba mais
+- [Perguntas frequentes](https://vostlinx.dekuan.org/pt-br/faq/)
+- [Sobre o Vostlinx](https://vostlinx.dekuan.org/pt-br/about/)
+- [Política de privacidade](https://vostlinx.dekuan.org/pt-br/privacy/)
+- [Suporte e contato](https://vostlinx.dekuan.org/pt-br/support/)
+- [Guia de acessibilidade e VoiceOver](https://vostlinx.dekuan.org/pt-br/accessibility/)
 
 ## Italiano
 
@@ -259,6 +288,33 @@ Vostlinx объединяет организацию файлов и совме�
 - [Политика конфиденциальности](https://vostlinx.dekuan.org/ru/privacy/)
 - [Поддержка и контакты](https://vostlinx.dekuan.org/ru/support/)
 - [Универсальный доступ и VoiceOver](https://vostlinx.dekuan.org/ru/accessibility/)
+
+## Türkçe
+
+Tüm dosyalarınız bir bakışta. Dilediğiniz gibi bağlayın.
+
+Vostlinx, kişisel dosya düzenini yapay zekâ iş birliğiyle birleştirir. Dosyalarınızı tek panoda düzenleyin, bağlayın ve gruplayın. Birden çok yapay zekâ aracıyla görevleri birlikte tamamlayın. Doğal dille arayın, belgeleri seçtiğiniz sesle dinleyin ve sade bir Markdown düzenleyicide yazın. Dosyalar ve yerleşik yapay zekâ Mac’inizde kalır. Abonelik veya bulut ücreti yoktur.
+
+### Yapay zekâ iş birliği
+Ortak bir hedef için görevleri dağıtın. Asistanlar çalışma bağlamını paylaşarak projeyi birlikte ilerletsin.
+
+Ortak bir hedefle iş birliği başlatıp görev atayın. Asistanlar aynı belge üzerinden çalışma bağlamını, hedefleri ve gereksinimleri paylaşır. Görevler ve ilerleme bu belgede kaydedilir.
+
+### Yapay zekâ belge asistanı
+Uyumlu bir asistanı MCP üzerinden Vostlinx’e bağlayın.
+Belge açmasını, bir sayfaya gitmesini veya sesli okumaya başlamasını isteyin.
+
+Belge asistanı, uyumlu asistanların MCP üzerinden belge bulup açmasını, PDF’de gezinmesini ve sesli okumayı yönetmesini sağlar. Yapay zekâ iş birliği, ortak hedefe çalışan asistanların görevlerini koordine eder.
+
+### Erişilebilirlik
+Bağlantılar, Klasörler, Paylaşım, Yedekleme, İstatistikler, Çöp Kutusu ve Ayarlar VoiceOver desteğiyle test edildi. Denetimler arasında gezinebilir, adlarını ve durumlarını duyabilir ve işlemleri yapabilirsiniz. VoiceOver arayüz dilini kullanır. Çince ve Rusça test edildi. Telaffuz ve kullanılabilir sesler macOS ayarlarına bağlıdır.
+
+### Daha fazla bilgi
+- [Sık sorulan sorular](https://vostlinx.dekuan.org/tr/faq/)
+- [Vostlinx hakkında](https://vostlinx.dekuan.org/tr/about/)
+- [Gizlilik politikası](https://vostlinx.dekuan.org/tr/privacy/)
+- [Destek ve iletişim](https://vostlinx.dekuan.org/tr/support/)
+- [Erişilebilirlik ve VoiceOver kılavuzu](https://vostlinx.dekuan.org/tr/accessibility/)
 
 ## 한국어
 

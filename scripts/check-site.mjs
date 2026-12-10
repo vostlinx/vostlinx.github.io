@@ -66,15 +66,19 @@ for(const [href,expected]of [
  ['https://vostlinx.dekuan.org/?lang=fr-CA','fr'],
  ['https://vostlinx.dekuan.org/de/','de'],
  ['https://vostlinx.dekuan.org/?lang=de-AT','de'],
- ['https://vostlinx.dekuan.org/pt/','pt'],
+ ['https://vostlinx.dekuan.org/pt/','pt-PT'],
+ ['https://vostlinx.dekuan.org/pt-pt/','pt-PT'],
+ ['https://vostlinx.dekuan.org/pt-br/','pt-BR'],
  ['https://vostlinx.dekuan.org/it/','it'],
  ['https://vostlinx.dekuan.org/ru/','ru'],
  ['https://vostlinx.dekuan.org/?lang=ru-RU','ru'],
+ ['https://vostlinx.dekuan.org/tr/','tr'],
+ ['https://vostlinx.dekuan.org/?lang=tr-TR','tr'],
  ['https://vostlinx.dekuan.org/ko/','ko'],
  ['https://vostlinx.dekuan.org/?lang=ko-KR','ko'],
  ['https://vostlinx.dekuan.org/?lang=it-IT','it'],
- ['https://vostlinx.dekuan.org/?lang=pt-BR','pt'],
- ['https://vostlinx.dekuan.org/?lang=pt-PT','pt'],
+ ['https://vostlinx.dekuan.org/?lang=pt-BR','pt-BR'],
+ ['https://vostlinx.dekuan.org/?lang=pt-PT','pt-PT'],
  ['https://vostlinx.dekuan.org/zh-hant-tw/','zh-Hant-TW'],
  ['https://vostlinx.dekuan.org/','zh-Hans-CN'],
  ['https://vostlinx.dekuan.org/?lang=zh-TW','zh-Hant-TW']]){
@@ -82,6 +86,12 @@ for(const [href,expected]of [
  vm.createContext(context);vm.runInContext(routing,context);
  assert.equal(context.languageFromURL(),expected);
  assert.equal(context.languagePath(expected),`/${expected.toLowerCase()}/`);
+}
+for(const page of ['','faq','privacy','support','about','accessibility','404']){
+ const html=documentHTML(path.join(root,'pt',page,'index.html'));
+ const target=`/pt-pt/${page ? page+'/' : ''}`;
+ assert.ok(html.includes(`rel="canonical" href="${config.baseUrl.slice(0,-1)}${target}"`));
+ assert.ok(html.includes(`location.replace(${JSON.stringify(target)} + location.search + location.hash)`));
 }
 console.log(`PASS: ${config.languages.length} crawlable static pages, shared assets, metadata, structured data and legacy/new language routing.`);
 

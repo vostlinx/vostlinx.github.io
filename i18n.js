@@ -1526,7 +1526,7 @@ const messages = {
     "faqSystemQ": "Warum empfehlen Sie macOS 26?",
     "faqSystemA": "Einige Transkriptionsfunktionen und die Verarbeitung längerer Audiodateien verwenden APIs, die es seit macOS 26 gibt. Mit einem Mac ab Apple M1 und macOS 26 oder neuer stehen Ihnen mehr Funktionen zur Verfügung."
   },
-  "pt": {
+  "pt-PT": {
     "accessibilityLabel": "Acessibilidade",
     "accessibilityHomeTitle": "Explore os seus ficheiros com VoiceOver.",
     "accessibilityHomeBody": "Use o teclado e o feedback de voz em Ligações, Pastas, Partilha e outras páginas principais. O VoiceOver acompanha o idioma da interface.",
@@ -1759,6 +1759,240 @@ const messages = {
     "faqModelsQ": "Preciso de descarregar modelos primeiro?",
     "faqModelsA": "Prepare os modelos ou recursos de idioma antes de usar cada função de IA. Pode ser necessária uma ligação para os obter. A análise, a pesquisa e a leitura funcionam depois localmente.",
     "faqSystemQ": "Porque é recomendado o macOS 26?",
+    "faqSystemA": "Algumas funções de transcrição e processamento de áudio longo usam APIs introduzidas no macOS 26. Um Mac com chip Apple M1 ou posterior e macOS 26 ou posterior permite usar mais funções."
+  },
+  "pt-BR": {
+    "accessibilityLabel": "Acessibilidade",
+    "accessibilityHomeTitle": "Explore seus arquivos com o VoiceOver.",
+    "accessibilityHomeBody": "Use o teclado e o feedback de voz em Links, Pastas, Compartilhamento e nas outras páginas principais. O VoiceOver acompanha o idioma da interface.",
+    "accessibilityLink": "Ler o guia de acessibilidade e VoiceOver",
+    "pageAccessibilityTitle": "Guia de acessibilidade e VoiceOver",
+    "a11yScopeTitle": "Áreas suportadas",
+    "a11yScopeBody": "Links, Pastas, Compartilhamento, Backup, Estatísticas, Lixeira e Ajustes oferecem suporte ao VoiceOver. Navegue pelos controles, ouça os nomes e os estados e execute ações pelo teclado.",
+    "a11yEnableTitle": "Ativar VoiceOver",
+    "a11yEnableBody": "Pressione Command + F5 para ativar ou desativar o VoiceOver. Alguns teclados também exigem Fn. Ou abra Ajustes do Sistema → Acessibilidade → VoiceOver.",
+    "a11yStartTitle": "Primeiros passos",
+    "a11yModifier": "VO é o modificador do VoiceOver: Control + Option ou Caps Lock por padrão.",
+    "a11yStep1": "Ative VoiceOver e abra o Vostlinx. Explore primeiro a barra lateral e a página atual.",
+    "a11yStep2": "Use VO + seta para a esquerda/direita para ouvir os nomes e estados dos controles.",
+    "a11yStep3": "Pressione VO + espaço para ativar o controle atual.",
+    "a11yLanguageTitle": "Feedback multilíngue",
+    "a11yLanguageBody": "O feedback do VoiceOver acompanha o idioma da interface. Chinês e russo foram testados. A pronúncia e as vozes disponíveis também dependem dos ajustes do VoiceOver no macOS.",
+    "a11yReadingTitle": "VoiceOver e leitura de documentos",
+    "a11yReadingBody": "O VoiceOver permite explorar e operar a interface. A leitura com clonagem de voz lê o conteúdo dos documentos. São funcionalidades distintas e podem ser usadas separadamente.",
+    "a11yFeedbackTitle": "Encontrou uma barreira?",
+    "a11yFeedbackBody": "Informe a página, os passos, o feedback de voz e o resultado esperado. Inclua as versões do Vostlinx e do macOS e o idioma da interface. Evite enviar dados privados desnecessários.",
+    "a11yAppleLink": "Guia de introdução ao VoiceOver da Apple",
+    "a11yContents": "Nesta página",
+    "accessibilitySummary": "Links, Pastas, Compartilhamento, Backup, Estatísticas, Lixeira e Ajustes oferecem suporte ao VoiceOver. O idioma da interface define o feedback de voz. Chinês e russo foram testados. As vozes e a pronúncia também dependem dos ajustes do macOS.",
+    "accessibilityDescription": "Explore Links, Pastas, Compartilhamento e as principais telas do Vostlinx com o teclado e o feedback de voz.",
+    "imageRetry": "Imagem indisponível · Tentar novamente",
+    "imagePreview": "Ampliar imagem",
+    "imageClose": "Fechar imagem",
+    "download": "Baixar",
+    "downloadTitle": "Baixar o Vostlinx",
+    "downloadClose": "Fechar",
+    "downloadCompatibility": [
+      "Apenas para Mac com chip Apple (ARM64).",
+      "Requer macOS 14 ou posterior."
+    ],
+    "downloadMac": "Baixar para Mac com chip Apple",
+    "languageLabel": "Escolher idioma",
+    "localLabel": "IA local · Sem assinatura",
+    "heroTitle": [
+      "Seus arquivos à vista.",
+      "Conecte-os do seu jeito."
+    ],
+    "heroCopy": [
+      "Organize seus arquivos em um só painel.",
+      "Faça vários assistentes de IA trabalharem juntos."
+    ],
+    "heroImageLabel": "Painel com arquivos pessoais, documentos de trabalho e leituras",
+    "groupsKicker": "Grupos",
+    "groupsTitle": [
+      "Arquivos relacionados.",
+      "Sempre à mão."
+    ],
+    "groupsBody": [
+      "Agrupe por tema arquivos de pastas diferentes.",
+      "Abra o grupo para recuperar o contexto quando precisar."
+    ],
+    "groupsCaption": "Reúna arquivos relacionados de várias pastas em um único grupo.",
+    "readingKicker": "Clonagem de voz com IA local",
+    "readingTitle": [
+      "Uma voz familiar",
+      "para suas leituras."
+    ],
+    "readingBody": [
+      "Use um trecho de áudio ou grave a voz que preferir.",
+      "Ouça livros e documentos em PDF ou Markdown.",
+      "O destaque acompanha a voz. Retome a leitura de onde parou."
+    ],
+    "readingCaption": "Acompanhe o texto destacado enquanto uma voz familiar lê o documento.",
+    "filesKicker": "Editor Markdown",
+    "filesTitle": [
+      "Registre suas ideias.",
+      "Planeje a semana."
+    ],
+    "filesBody": [
+      "Escreva as tarefas da semana e assinale as que concluir.",
+      "Exporte o documento em PDF para compartilhar ou arquivar."
+    ],
+    "filesCaption": "Planeje a semana e assinale as tarefas concluídas.",
+    "sharingKicker": "Compartilhamento na rede local",
+    "sharingTitle": [
+      "Arquivos de várias pastas.",
+      "Um só compartilhamento."
+    ],
+    "sharingBody": [
+      "Compartilhe um arquivo ou vários, com senha e prazo de validade.",
+      "Os destinatários abrem o link no navegador. Encerre o compartilhamento quando quiser."
+    ],
+    "sharingCaption": "Escolha os arquivos e defina uma senha e um prazo, se necessário.",
+    "privacyTitle": "Um espaço privado para seus arquivos.",
+    "privacyBody": "Os arquivos, índices semânticos e modelos de IA ficam no seu dispositivo. Organize, pesquise e ouça documentos localmente.",
+    "tagline": "Seus arquivos à vista. Conecte-os do seu jeito.",
+    "pdfKicker": "Leitura de PDF",
+    "pdfTitle": [
+      "Suas anotações,",
+      "junto ao texto."
+    ],
+    "pdfBody": [
+      "Destaque, sublinhe, risque e adicione anotações.",
+      "Salve os trechos importantes com seus comentários."
+    ],
+    "pdfCaption": "Realce os trechos importantes e acrescente notas.",
+    "relayKicker": "Colaboração com IA",
+    "relayTitle": [
+      "Cada IA tem seus pontos fortes.",
+      "Juntas, vão mais longe."
+    ],
+    "relayBody": "Distribua tarefas para atingir um objetivo comum. Os assistentes compartilham o contexto e avançam no mesmo projeto.",
+    "relayStep1": "Criar uma colaboração",
+    "relayStep2": "Atribuir tarefas",
+    "relayStep3": "Coordenar assistentes",
+    "relayStep4": "Concluir o trabalho",
+    "relayCaption": "Reúna objetivos, requisitos, progresso e tarefas em uma colaboração com IA.",
+    "mcpKicker": "Assistente de documentos com IA",
+    "mcpTitle": [
+      "Diga ao seu assistente",
+      "o que quer ouvir."
+    ],
+    "mcpBody": [
+      "Conecte um assistente compatível ao Vostlinx via MCP.",
+      "Peça para abrir um documento, ir a uma página ou ler em voz alta."
+    ],
+    "mcpCaption": "Peça ao Codex para abrir O Velho e o Mar no Vostlinx, ir a uma página e ler em voz alta.",
+    "mcpNote": "A IA integrada do Vostlinx roda no seu Mac. Se você conectar um assistente externo, os dados que compartilhar serão tratados de acordo com o serviço e com os ajustes escolhidos.",
+    "importKicker": "Importação de outros dispositivos",
+    "importTitle": [
+      "Do celular",
+      "para a biblioteca."
+    ],
+    "importBody": [
+      "Conecte o celular ou o PC com Windows à mesma rede local.",
+      "Leia o código QR ou abra o link para importar arquivos para o Vostlinx."
+    ],
+    "importCaption": "Leia o código QR ou abra o link para importar arquivos do celular.",
+    "backupKicker": "Backups criptografados",
+    "backupPromise": "Criptografe os dados antes de salvar.",
+    "backupTitle": [
+      "Seus arquivos,",
+      "bem protegidos."
+    ],
+    "backupBody": [
+      "Salve backups automáticos e criptografados na pasta que escolher.",
+      "Use uma pasta local ou uma pasta já sincronizada pelo serviço que você usa."
+    ],
+    "backupCaption": "Proteja os backups com criptografia antes de salvar.",
+    "recipientCaption": "Abra os arquivos compartilhados no navegador para visualizar ou baixar.",
+    "searchKicker": "Busca em linguagem natural",
+    "searchTitle": "Descreva. Encontre.",
+    "searchBody": "Descreva o que você lembra para encontrar textos, documentos ou imagens na sua biblioteca local.",
+    "searchCaption": "Encontre arquivos descrevendo o que você lembra.",
+    "productDefinition": "O Vostlinx combina gerenciamento de arquivos pessoais e colaboração entre assistentes de IA. Organize, conecte e agrupe seus arquivos. Faça várias ferramentas de IA trabalharem juntas. Busque em linguagem natural, ouça documentos na voz que preferir e escreva em um editor Markdown. Os arquivos e a IA integrada ficam no seu Mac. Sem assinatura nem custos de armazenamento na nuvem.",
+    "seoTitle": "Vostlinx · Gerenciamento privado de arquivos, Markdown e leitura em voz alta",
+    "footerFaq": "Perguntas frequentes",
+    "footerCompany": "Dekuan Technology",
+    "aboutCompanyPrefix": "O Vostlinx é um aplicativo de IA local da ",
+    "aboutCompanySuffix": ".",
+    "footerPrivacy": "Privacidade",
+    "footerSupport": "Suporte e contato",
+    "faqLocalQ": "As funções de IA enviam os meus arquivos?",
+    "faqLocalA": "A análise, a indexação semântica e a leitura em voz alta são locais. Prepare os modelos necessários antes de usar cada função.",
+    "faqRelayQ": "Como colaboram vários assistentes de IA?",
+    "faqRelayA": "Crie uma colaboração com um objetivo comum e atribua tarefas. Os assistentes compartilham o contexto, coordenam o trabalho e registram as tarefas e o progresso no mesmo documento.",
+    "faqDocumentQ": "Que diferença há entre o assistente de documentos e a colaboração com IA?",
+    "faqDocumentA": "Por MCP, o assistente de documentos permite pesquisar e abrir documentos, navegar em PDFs e controlar a leitura em voz alta. A colaboração com IA coordena tarefas em torno de um objetivo comum.",
+    "faqStartQ": "Por onde começo?",
+    "faqStartA": "Comece com alguns arquivos que você usa com frequência. Conecte-os no painel ou agrupe-os por tema. Depois, abra documentos, busque pelo conteúdo ou crie uma nota Markdown.",
+    "faqShareQ": "Posso transferir arquivos de um celular ou PC Windows?",
+    "faqShareA": "Sim. Use o código QR ou um link na mesma rede local. Os arquivos compartilhados abrem no navegador. Você pode definir uma senha e um prazo de validade.",
+    "faqBackupQ": "Onde os backups são salvos?",
+    "faqBackupA": "Os backups são criptografados antes de serem salvos na pasta escolhida. Se um serviço sincronizar a pasta, ele também poderá sincronizar o backup criptografado.",
+    "privacyLocalQ": "Arquivos e IA no dispositivo",
+    "privacyLocalA": "Os arquivos, índices semânticos e modelos de IA são geridos no seu dispositivo. Pode organizar, pesquisar e ouvir documentos sem os enviar para a nuvem.",
+    "privacyShareQ": "Controle de acesso à rede local",
+    "privacyShareA": "A importação e o compartilhamento entre dispositivos usam sua rede local. Defina uma senha e um prazo quando precisar. Encerre um compartilhamento quando quiser.",
+    "supportDownloadQ": "Sobre o aplicativo",
+    "supportDownloadA": "O Vostlinx para macOS está disponível no GitHub Releases.",
+    "supportContactQ": "Entre em contato",
+    "supportContactA": "Escreva para pedir suporte ou relatar um problema. Inclua as versões do Vostlinx e do macOS, os passos, o resultado esperado e o que aconteceu. Remova dados privados de imagens ou registros antes do envio.",
+    "footerBlurb": "Mantenha os arquivos à mão e dê espaço às ideias.",
+    "footerProduct": "Produto",
+    "footerHelp": "Suporte",
+    "friendsTitle": "Amigos e links",
+    "footerMore": "Saiba mais",
+    "footerAbout": "Sobre o Vostlinx",
+    "backHome": "Voltar ao início",
+    "backupRoadmap": "Versões futuras levarão a sincronização de backups criptografados a mais serviços de armazenamento.",
+    "pageFaqTitle": "Perguntas frequentes",
+    "pagePrivacyTitle": "Política de privacidade",
+    "pageSupportTitle": "Suporte e contato",
+    "pageAboutTitle": "Sobre o Vostlinx",
+    "aboutTitle": "Conecte arquivos. Colabore com IA.",
+    "aboutBody": "O Vostlinx é um aplicativo pessoal para macOS que combina gerenciamento de arquivos com colaboração entre assistentes de IA. Organize, conecte e agrupe arquivos em um só painel. Coordene objetivos, atribua tarefas e compartilhe contexto. O assistente de documentos abre documentos, muda de página e lê em voz alta.",
+    "footerContact": "Contato",
+    "supportRecommended": "Recomendamos um Mac com chip Apple M1 ou mais recente e macOS 26 ou posterior. Os requisitos mínimos dependem do recurso.",
+    "footerLicense": "Licença",
+    "licenseBody": "Para aplicativos baixados da Mac App Store, consulte a licença indicada na loja. O contrato de licença padrão da Apple se aplica, salvo acordo específico.",
+    "licenseLink": "Contrato de licença padrão da Apple",
+    "policyUpdated": "Última atualização em 30 de novembro de 2026",
+    "policyIntro": "Esta política se aplica ao Vostlinx para macOS. O Vostlinx gerencia os arquivos e executa a IA integrada no seu Mac. Não operamos servidores que recebam, armazenem ou analisem o conteúdo da sua biblioteca. As seções a seguir descrevem os downloads de modelos, o compartilhamento local e as conexões opcionais com assistentes externos.",
+    "policyCollectionQ": "1. Informações que não coletamos",
+    "policyCollectionA": "Não recebemos automaticamente o conteúdo ou os nomes dos arquivos, a atividade de leitura, as notas, as buscas, as gravações, as entradas dos modelos ou os resultados. O Vostlinx não envia dados de uso para publicidade, rastreamento ou criação de perfis. Não vendemos nem alugamos informações privadas nem as usamos no treinamento de modelos de IA remotos.",
+    "policyLocalQ": "2. Arquivos, IA e voz no dispositivo",
+    "policyLocalA": "O gerenciamento de arquivos, a indexação semântica, a busca em linguagem natural, a análise de imagens, o reconhecimento de voz e a leitura em voz alta ocorrem no dispositivo. Os índices, trechos de áudio, dados de voz, progresso da leitura e dados do aplicativo ficam nele. Não recebemos esses dados nem arquivos de diagnóstico ou de cache automaticamente.",
+    "policyPermissionsQ": "3. Controle das permissões",
+    "policyPermissionsA": "Gerencie permissões de arquivos, microfone, reconhecimento de voz e rede local em Ajustes do Sistema → Privacidade e Segurança do macOS. Revogar uma permissão pode desativar a função correspondente. Encerre um compartilhamento ativo no Vostlinx.",
+    "policyNetworkQ": "4. Preparação de modelos e acesso à rede",
+    "policyNetworkA": "Na primeira configuração de um modelo ou recurso de idioma, o aplicativo pode se conectar à fonte selecionada ou a um serviço do sistema. As solicitações de download não incluem arquivos, gravações nem entradas dos modelos. Os sites que você abrir têm políticas próprias.",
+    "policyExternalAI": "Se sua versão aceitar conexões com assistentes externos, eles poderão enviar solicitações pelas conexões que você ativar. Dependendo da função e da solicitação, poderão receber objetivos, requisitos e tarefas de colaboração ou títulos, tipos e estados de leitura de documentos. O fornecedor trata esses dados conforme as políticas e os ajustes dele. Você pode desconectar o assistente em Ajustes → Assistentes de IA. Para gerenciar ou excluir dados já compartilhados, use os controles do fornecedor.",
+    "policySharingQ": "5. Importação e compartilhamento na rede local",
+    "policySharingA": "A importação ou o compartilhamento começa quando você solicita. Os arquivos trafegam pela rede local sem passar por nossos servidores. Você pode definir senha e validade e encerrar o compartilhamento. Envie links ou códigos QR somente a pessoas de confiança. Encerrar o compartilhamento não exclui cópias já baixadas.",
+    "policyBackupQ": "6. Backups criptografadas",
+    "policyBackupA": "O Vostlinx criptografa os backups antes de salvar na pasta escolhida. Se o iCloud ou outro serviço sincronizar a pasta, ele sincronizará os dados criptografados. Não recebemos os backups nem guardamos chaves ou dados de recuperação. Guarde-os em segurança. A criptografia se aplica aos backups. Arquivos originais e compartilhados podem estar sem criptografia.",
+    "policyRetentionQ": "7. Retenção e exclusão",
+    "policyRetentionA": "Você pode gerenciar separadamente arquivos locais, backups externos e cópias compartilhadas.",
+    "policyDeleteLocal": "Arquivos locais. Mova os itens para a Lixeira do Vostlinx e exclua-os definitivamente por lá. Se o original ainda estiver na pasta de origem, gerencie essa cópia separadamente no Finder.",
+    "policyDeleteBackup": "Backups externos. Desative o backup dessa pasta e exclua no Finder os arquivos que quiser. Se houver sincronização, gerencie as cópias e a lixeira no serviço usado. Desinstalar o Vostlinx não exclui backups externos automaticamente.",
+    "policyDeleteShared": "Cópias compartilhadas. Encerrar o compartilhamento desativa o link. As cópias já baixadas ficam nos dispositivos dos destinatários.",
+    "policyContactQ": "8. Contato e atualizações",
+    "policyContactA": "Use o contato abaixo para tirar dúvidas sobre privacidade ou pedir a exclusão de informações enviadas por e-mail. Usamos seu endereço, sua descrição e os anexos escolhidos para atender à solicitação. Evite incluir dados privados desnecessários. Atualizaremos esta política se o tratamento dos dados mudar.",
+    "privacyNote": [
+      "Prepare os modelos locais antes de usá-los.",
+      "O acesso à rede local só começa quando você solicita."
+    ],
+    "seoDescription": "Organize, conecte e agrupe arquivos privados em um só painel. Escreva em Markdown, ouça documentos com uma voz familiar e coordene assistentes de IA. Os arquivos e a IA integrada ficam no seu Mac.",
+    "faqDescription": "Respostas sobre assistentes de IA, modelos, gerenciamento de arquivos, downloads e backups criptografados.",
+    "privacyDescription": "Como o Vostlinx trata arquivos, dados de voz, IA, permissões, downloads, compartilhamentos e backups.",
+    "supportDescription": "Download, requisitos recomendados, contato e licença do Vostlinx.",
+    "aboutDescription": "Conheça o Vostlinx com gerenciamento de arquivos, colaboração com IA, busca local, leitura e edição Markdown.",
+    "page404Title": "Página não encontrada",
+    "error404Body": "O endereço pode estar errado ou a página pode ter mudado. Volte ao início para conhecer o Vostlinx.",
+    "faqModelsQ": "Preciso baixar os modelos primeiro?",
+    "faqModelsA": "Prepare os modelos ou recursos de idioma antes de usar cada função de IA. Pode ser necessário acessar a internet para baixá-los. Depois, a análise, a busca e a leitura funcionam localmente.",
+    "faqSystemQ": "Por que o macOS 26 é recomendado?",
     "faqSystemA": "Algumas funções de transcrição e processamento de áudio longo usam APIs introduzidas no macOS 26. Um Mac com chip Apple M1 ou posterior e macOS 26 ou posterior permite usar mais funções."
   },
   "it": {
@@ -2231,6 +2465,240 @@ const messages = {
     "faqSystemQ": "Почему рекомендуется macOS 26?",
     "faqSystemA": "Некоторые функции расшифровки и обработки длинных записей используют API из macOS 26. Mac с чипом M1 или новее и macOS 26 или новее позволяет пользоваться дополнительными функциями."
   },
+  "tr": {
+    "accessibilityLabel": "Erişilebilirlik",
+    "accessibilityHomeTitle": "VoiceOver ile dosyalarınızı keşfedin.",
+    "accessibilityHomeBody": "Bağlantılar, Klasörler, Paylaşım ve diğer ana sayfalarda klavye ve sesli geri bildirimle gezinin. VoiceOver, arayüz dilini kullanır.",
+    "accessibilityLink": "Erişilebilirlik ve VoiceOver kılavuzunu okuyun",
+    "pageAccessibilityTitle": "Erişilebilirlik ve VoiceOver kılavuzu",
+    "a11yScopeTitle": "Desteklenen alanlar",
+    "a11yScopeBody": "Bağlantılar, Klasörler, Paylaşım, Yedekleme, İstatistikler, Çöp Kutusu ve Ayarlar VoiceOver desteğiyle test edildi. Denetimler arasında gezinebilir, adlarını ve durumlarını dinleyebilir ve işlemleri yapabilirsiniz.",
+    "a11yEnableTitle": "VoiceOver’ı açma",
+    "a11yEnableBody": "VoiceOver’ı açıp kapatmak için Command + F5’e basın. Bazı klavyelerde Fn tuşu da gerekir. Dilerseniz Sistem Ayarları → Erişilebilirlik → VoiceOver yolunu izleyin.",
+    "a11yStartTitle": "Başlangıç",
+    "a11yModifier": "VO, VoiceOver değiştiricisidir. Varsayılan olarak Control + Option veya Caps Lock kullanılır.",
+    "a11yStep1": "VoiceOver’ı açıp Vostlinx’i başlatın. Önce kenar çubuğunu ve açık sayfayı keşfedin.",
+    "a11yStep2": "Denetimlerin adlarını ve durumlarını duymak için VO + Sol/Sağ Ok ile ilerleyin.",
+    "a11yStep3": "Odaktaki denetimi etkinleştirmek için VO + Boşluk tuşlarına basın.",
+    "a11yLanguageTitle": "Çok dilli geri bildirim",
+    "a11yLanguageBody": "VoiceOver, uygulamanın arayüz dilini kullanır. Çince ve Rusça test edildi. Telaffuz ve kullanılabilir sesler, macOS VoiceOver konuşma ayarlarına da bağlıdır.",
+    "a11yReadingTitle": "VoiceOver ve belge okuma",
+    "a11yReadingBody": "VoiceOver arayüzde gezinmenizi ve denetimleri kullanmanızı sağlar. Ses klonlamalı okuma ise belge içeriğini okur. İki özelliği birbirinden bağımsız kullanabilirsiniz.",
+    "a11yFeedbackTitle": "Sorun mu yaşıyorsunuz?",
+    "a11yFeedbackBody": "Sayfayı, adımları, sesli geri bildirimi ve beklediğiniz sonucu e-postayla bize iletin. Vostlinx ve macOS sürümlerini, arayüz dilini de belirtin. Gereksiz kişisel bilgi göndermeyin.",
+    "a11yAppleLink": "Apple VoiceOver başlangıç kılavuzu",
+    "a11yContents": "Bu sayfada",
+    "accessibilitySummary": "Bağlantılar, Klasörler, Paylaşım, Yedekleme, İstatistikler, Çöp Kutusu ve Ayarlar VoiceOver desteğiyle test edildi. Denetimler arasında gezinebilir, adlarını ve durumlarını duyabilir ve işlemleri yapabilirsiniz. VoiceOver arayüz dilini kullanır. Çince ve Rusça test edildi. Telaffuz ve kullanılabilir sesler macOS ayarlarına bağlıdır.",
+    "accessibilityDescription": "Bağlantılar, Klasörler, Paylaşım ve diğer ana sayfalarda klavye ve sesli geri bildirimle gezinin. VoiceOver arayüz dilini kullanır.",
+    "imageRetry": "Görsel yüklenemedi · Tekrar dene",
+    "imagePreview": "Büyütülmüş ekran görüntüsü",
+    "imageClose": "Görseli kapat",
+    "download": "İndir",
+    "downloadTitle": "Vostlinx’i indir",
+    "downloadClose": "Kapat",
+    "downloadCompatibility": [
+      "Yalnızca Apple çipli (ARM64) Mac’ler için.",
+      "macOS 14 veya üzeri gerekir."
+    ],
+    "downloadMac": "Apple çipli Mac için indir",
+    "languageLabel": "Dil seç",
+    "localLabel": "Yerel yapay zekâ · Abonelik yok",
+    "heroTitle": [
+      "Tüm dosyalarınız bir bakışta.",
+      "Dilediğiniz gibi bağlayın."
+    ],
+    "heroCopy": [
+      "Dosyalarınızı tek bir panoda düzenleyin.",
+      "Yapay zekâ asistanları birlikte çalışsın, görevleri devralsın."
+    ],
+    "heroImageLabel": "İş, günlük yaşam ve okuma dosyalarınızı gösteren pano",
+    "groupsKicker": "Gruplar",
+    "groupsTitle": [
+      "İlgili dosyalar.",
+      "Hep elinizin altında."
+    ],
+    "groupsBody": [
+      "Farklı klasörlerdeki dosyaları konuya göre gruplayın.",
+      "Bağlama yeniden ihtiyaç duyduğunuzda grubu açın."
+    ],
+    "groupsCaption": "Farklı klasörlerdeki ilgili dosyaları tek grupta tutun.",
+    "readingKicker": "Yerel yapay zekâyla ses klonlama",
+    "readingTitle": [
+      "Sevdiğiniz bir ses",
+      "size okusun."
+    ],
+    "readingBody": [
+      "Bir ses örneği kullanın veya sevdiğiniz bir sesi kaydedin.",
+      "PDF ve Markdown belgelerini ve kitaplarınızı sesli dinleyin.",
+      "Vurgu sesi takip eder. Bir dahaki sefere kaldığınız yerden devam edin."
+    ],
+    "readingCaption": "Tanıdık bir ses okurken vurgulanan metni takip edin.",
+    "filesKicker": "Markdown düzenleyici",
+    "filesTitle": [
+      "Not alın.",
+      "Haftanızı planlayın."
+    ],
+    "filesBody": [
+      "Fikirlerinizi yazın ve tamamlanan görevleri işaretleyin.",
+      "Paylaşmak veya bir kopya saklamak için PDF’ye aktarın."
+    ],
+    "filesCaption": "Haftanızı planlayın, tamamladığınız görevleri işaretleyin.",
+    "sharingKicker": "Yerel ağda paylaşım",
+    "sharingTitle": [
+      "Farklı klasörlerden dosyalar.",
+      "Tek paylaşımda."
+    ],
+    "sharingBody": [
+      "Bir dosyayı veya bir grubu parola ve süre belirleyerek paylaşın.",
+      "Alıcılar bağlantıyı tarayıcıda açar. Paylaşımı istediğiniz zaman durdurabilirsiniz."
+    ],
+    "sharingCaption": "Dosyaları bir araya getirin ve isterseniz parola ve süre belirleyin.",
+    "privacyTitle": "Kişisel dosyalarınıza özel bir alan.",
+    "privacyBody": "Dosyalar, anlamsal dizinler ve yapay zekâ modelleri cihazınızda kalır. Yükleme yapmadan düzenleyin, arayın ve dinleyin.",
+    "tagline": "Tüm dosyalarınız bir bakışta. Dilediğiniz gibi bağlayın.",
+    "pdfKicker": "PDF okuma",
+    "pdfTitle": [
+      "Notlarınız,",
+      "okuduklarınızın yanında."
+    ],
+    "pdfBody": [
+      "Metni vurgulayın, altını veya üstünü çizin ve not ekleyin.",
+      "Önemli bölümleri düşüncelerinizle birlikte saklayın."
+    ],
+    "pdfCaption": "Önemli bölümleri işaretleyin ve notlarınızı ekleyin.",
+    "relayKicker": "Yapay zekâ iş birliği",
+    "relayTitle": [
+      "Her asistanın güçlü yanı farklı.",
+      "Birlikte sonuca ulaşın."
+    ],
+    "relayBody": "Ortak bir hedef için görevleri dağıtın. Asistanlar çalışma bağlamını paylaşarak projeyi birlikte ilerletsin.",
+    "relayStep1": "İş birliği başlat",
+    "relayStep2": "Görevleri ata",
+    "relayStep3": "Asistanları koordine et",
+    "relayStep4": "İşi tamamla",
+    "relayCaption": "Hedefleri, gereksinimleri, ilerlemeyi ve görevleri tek belgede buluşturun.",
+    "mcpKicker": "Yapay zekâ belge asistanı",
+    "mcpTitle": [
+      "Ne okumak istediğinizi",
+      "asistanınıza söyleyin."
+    ],
+    "mcpBody": [
+      "Uyumlu bir asistanı MCP üzerinden Vostlinx’e bağlayın.",
+      "Belge açmasını, bir sayfaya gitmesini veya sesli okumaya başlamasını isteyin."
+    ],
+    "mcpCaption": "Codex’ten Yaşlı Adam ve Deniz’i Vostlinx’te açmasını, sayfaya gitmesini ve sesli okumasını isteyin.",
+    "mcpNote": "Vostlinx’in yerleşik yapay zekâsı Mac’inizde çalışır. Harici bir asistan bağladığınızda, onunla paylaştığınız bilgiler ilgili hizmete ve ayarlarına göre işlenir.",
+    "importKicker": "Cihazlar arası içe aktarma",
+    "importTitle": [
+      "Telefonunuzdan",
+      "arşivinize."
+    ],
+    "importBody": [
+      "Telefonunuzu veya Windows bilgisayarınızı aynı yerel ağa bağlayın.",
+      "QR kodunu tarayın veya bağlantıyı açıp dosyaları Vostlinx’e aktarın."
+    ],
+    "importCaption": "Telefonunuzdan dosya aktarmak için QR kodunu tarayın veya bağlantıyı açın.",
+    "backupKicker": "Şifreli yedekleme",
+    "backupPromise": "Önce şifreleyin, sonra kaydedin.",
+    "backupTitle": [
+      "Dosyalarınız",
+      "güvende."
+    ],
+    "backupBody": [
+      "Otomatik şifreli yedekleri seçtiğiniz klasöre kaydedin.",
+      "Yerel bir klasör veya zaten kullandığınız bir eşzamanlama hizmetinin klasörünü seçin."
+    ],
+    "backupCaption": "Yedekleriniz seçtiğiniz klasöre kaydedilmeden önce şifrelenir.",
+    "recipientCaption": "Paylaşılan dosyaları tarayıcıda önizleyin veya indirin.",
+    "searchKicker": "Doğal dilde arama",
+    "searchTitle": "Tarif edin. Bulun.",
+    "searchBody": "Yerel arşivinizde metin, belge ve görselleri bulmak için hatırladıklarınızı günlük dille yazın.",
+    "searchCaption": "Aklınızda kalan ayrıntılarla dosyalarınızı bulun.",
+    "productDefinition": "Vostlinx, kişisel dosya düzenini yapay zekâ iş birliğiyle birleştirir. Dosyalarınızı tek panoda düzenleyin, bağlayın ve gruplayın. Birden çok yapay zekâ aracıyla görevleri birlikte tamamlayın. Doğal dille arayın, belgeleri seçtiğiniz sesle dinleyin ve sade bir Markdown düzenleyicide yazın. Dosyalar ve yerleşik yapay zekâ Mac’inizde kalır. Abonelik veya bulut ücreti yoktur.",
+    "seoTitle": "Vostlinx · Özel dosya düzenleme, Markdown ve sesli okuma",
+    "footerFaq": "Sık sorulan sorular",
+    "footerCompany": "Dekuan Technology",
+    "aboutCompanyPrefix": "Vostlinx, şu şirketin yerel yapay zekâ uygulamasıdır: ",
+    "aboutCompanySuffix": ".",
+    "footerPrivacy": "Gizlilik politikası",
+    "footerSupport": "Destek ve iletişim",
+    "faqLocalQ": "Yapay zekâ özellikleri dosyalarımı yükler mi?",
+    "faqLocalA": "Dosya analizi, anlamsal dizinleme ve sesli okuma cihazınızda çalışır. Bu özellikleri kullanmadan önce gerekli modelleri hazırlayın.",
+    "faqRelayQ": "Yapay zekâ asistanları nasıl birlikte çalışır?",
+    "faqRelayA": "Ortak bir hedefle iş birliği başlatıp görev atayın. Asistanlar aynı belge üzerinden çalışma bağlamını, hedefleri ve gereksinimleri paylaşır. Görevler ve ilerleme bu belgede kaydedilir.",
+    "faqDocumentQ": "Belge asistanıyla yapay zekâ iş birliği arasındaki fark nedir?",
+    "faqDocumentA": "Belge asistanı, uyumlu asistanların MCP üzerinden belge bulup açmasını, PDF’de gezinmesini ve sesli okumayı yönetmesini sağlar. Yapay zekâ iş birliği, ortak hedefe çalışan asistanların görevlerini koordine eder.",
+    "faqStartQ": "Nereden başlamalıyım?",
+    "faqStartA": "Sık kullandığınız birkaç dosyayla başlayın. İlgili dosyaları panoda bağlayın veya konuya göre gruplayın. Ardından belgeleri açın, içeriklerinde arayın veya Markdown notu oluşturun.",
+    "faqShareQ": "Telefondan veya Windows bilgisayarından dosya aktarabilir miyim?",
+    "faqShareA": "Evet. Aynı yerel ağda QR koduyla veya bağlantıyla dosya aktarabilirsiniz. Alıcılar paylaşılan dosyaları tarayıcıda açar. İsterseniz parola ve süre belirleyebilirsiniz.",
+    "faqBackupQ": "Yedekleri nereye kaydedebilirim?",
+    "faqBackupA": "Yedekler seçtiğiniz klasöre kaydedilmeden önce şifrelenir. Klasörü bir eşzamanlama hizmetiyle kullanıyorsanız bu hizmet şifreli yedeği de eşzamanlayabilir.",
+    "privacyLocalQ": "Dosyalar ve yapay zekâ cihazınızda",
+    "privacyLocalA": "Kişisel dosyalar, anlamsal dizinler ve yapay zekâ modelleri cihazınızda yönetilir. Dosyalarınızı buluta yüklemeden düzenleyebilir, arayabilir ve dinleyebilirsiniz.",
+    "privacyShareQ": "Yerel ağ erişimini siz yönetirsiniz",
+    "privacyShareA": "Cihazlar arası aktarım ve paylaşım yerel ağınızdan yapılır. İsterseniz parola ve süre belirleyebilir ve paylaşımı istediğiniz zaman sonlandırabilirsiniz.",
+    "supportDownloadQ": "Uygulama hakkında",
+    "supportDownloadA": "macOS için Vostlinx, GitHub Releases sayfasından indirilebilir.",
+    "supportContactQ": "Bize ulaşın",
+    "supportContactA": "Yardım istemek veya sorun bildirmek için bize e-posta gönderin. Vostlinx ve macOS sürümlerini, sorunu tekrarlama adımlarını, beklediğiniz ve gördüğünüz sonucu ekleyin. Ekran görüntülerinden veya günlüklerden kişisel bilgileri çıkarın.",
+    "footerBlurb": "Dosyalarınız göz önünde, fikirlerinize yer var.",
+    "footerProduct": "Ürün",
+    "footerHelp": "Yardım",
+    "friendsTitle": "Dostlar ve bağlantılar",
+    "footerMore": "Daha fazla bilgi",
+    "footerAbout": "Vostlinx hakkında",
+    "backHome": "Ana sayfaya dön",
+    "backupRoadmap": "Gelecek sürümlerde şifreli yedeklerin daha fazla bulut depolama hizmetiyle eşzamanlanması planlanıyor.",
+    "pageFaqTitle": "Sık sorulan sorular",
+    "pagePrivacyTitle": "Gizlilik politikası",
+    "pageSupportTitle": "Destek ve iletişim",
+    "pageAboutTitle": "Vostlinx hakkında",
+    "aboutTitle": "Dosyalarınızı bağlayın. Asistanları bir araya getirin.",
+    "aboutBody": "Vostlinx, dosya düzeni ve yapay zekâ iş birliğini bir araya getiren kişisel bir macOS uygulamasıdır. Dosyaları bir panoda düzenleyin, bağlayın ve gruplayın. Asistanlar arasında hedefleri belirleyin, görevleri atayın ve çalışma bağlamını paylaşın. Belge asistanı belge açabilir, bir sayfaya geçebilir ve sesli okuyabilir.",
+    "footerContact": "Bize ulaşın",
+    "supportRecommended": "Apple M1 veya daha yeni çipli bir Mac ve macOS 26 veya üzeri önerilir. Asgari gereksinimler özelliğe göre değişir.",
+    "footerLicense": "Kullanıcı lisansı",
+    "licenseBody": "Mac App Store’dan indirilen uygulamalar için mağazadaki lisans koşullarına bakın. Özel bir sözleşme yoksa Apple’ın standart son kullanıcı lisans sözleşmesi geçerlidir.",
+    "licenseLink": "Apple standart kullanıcı lisansı",
+    "policyUpdated": "Son güncelleme: 30 Kasım 2026",
+    "policyIntro": "Bu politika macOS için Vostlinx uygulamasını kapsar. Vostlinx dosyalarınızı yönetir ve yerleşik yapay zekâyı Mac’inizde çalıştırır. Arşivinizin içeriğini alan, saklayan veya analiz eden sunucular işletmiyoruz. Aşağıdaki bölümlerde model indirmeleri, yerel ağda paylaşım ve isteğe bağlı harici yapay zekâ bağlantıları açıklanır.",
+    "policyCollectionQ": "1. Toplamadığımız bilgiler",
+    "policyCollectionA": "Dosya içeriklerini veya adlarını, okuma etkinliğini, notları, aramaları, kayıtları, model girdilerini ya da üretilen sonuçları otomatik olarak almıyoruz. Vostlinx reklam, takip veya profilleme amacıyla bize uygulama kullanım kaydı göndermez. Kişisel bilgilerinizi satmıyor, kiralamıyor ve uzaktaki yapay zekâ modellerini eğitmek için kullanmıyoruz.",
+    "policyLocalQ": "2. Yerel dosyalar, yapay zekâ ve ses işleme",
+    "policyLocalA": "Dosya düzenleme, anlamsal dizinleme, doğal dilde arama, görsel analiz, konuşma tanıma ve sesli okuma cihazınızda yapılır. Dizinler, ses örnekleri, ses verileri, okuma ilerlemesi ve uygulama verileri cihazınızda kalır. Bu özellikleri kullandığınızda bu bilgiler bize gönderilmez. Yerel tanılama ve önbellek dosyaları da otomatik olarak gönderilmez.",
+    "policyPermissionsQ": "3. İzinleri siz yönetirsiniz",
+    "policyPermissionsA": "Dosyalara, mikrofona, konuşma tanımaya ve yerel ağa erişimi macOS Sistem Ayarları → Gizlilik ve Güvenlik bölümünde yönetebilirsiniz. Bir izni kapatmak ilgili özelliği devre dışı bırakabilir. Açık bir yerel ağ paylaşımını Vostlinx’ten sonlandırabilirsiniz.",
+    "policyNetworkQ": "4. Model hazırlığı ve ağ işlemleri",
+    "policyNetworkA": "Bir modeli veya dil kaynağını ilk kez hazırladığınızda uygulama seçtiğiniz kaynağa ya da bir sistem hizmetine bağlanabilir. İndirme isteklerinde dosyalarınız, kayıtlarınız veya model girdileriniz bulunmaz. Açtığınız siteler ziyaretleri kendi politikalarına göre işler.",
+    "policyExternalAI": "Sürümünüz üçüncü taraf yapay zekâ bağlantılarını destekliyorsa bir asistan açtığınız bağlantı üzerinden istek gönderebilir. Özelliğe ve isteğe göre iş birliğinin hedeflerini, gereksinimlerini ve görev metinlerini ya da belge başlıkları, türleri ve okuma durumunu alabilir. Bilginin işlenmesini sağlayıcının politikaları ve ayarlarınız belirler. Bağlantıyı Vostlinx’te Ayarlar → Yapay Zekâ Asistanları bölümünden kapatabilirsiniz. Daha önce paylaştığınız bilgileri yönetmek veya silmek için sağlayıcının araçlarını kullanın.",
+    "policySharingQ": "5. Yerel ağda içe aktarma ve paylaşım",
+    "policySharingA": "Cihazlar arası içe aktarmayı ve paylaşımı siz başlatırsınız. Dosyalar yerel ağ üzerinden aktarılır ve işlettiğimiz bir aracı sunucudan geçmez. Parola ve süre belirleyebilir, paylaşımı sonlandırabilirsiniz. Bağlantıları ve QR kodlarını yalnızca güvendiğiniz kişilerle paylaşın. Paylaşımı sonlandırmak daha önce indirilen kopyaları silmez.",
+    "policyBackupQ": "6. Yedeklemeden önce şifreleme",
+    "policyBackupA": "Vostlinx, yedekleri seçtiğiniz klasöre kaydetmeden önce şifreler. Klasörü iCloud veya başka bir hizmet eşzamanlıyorsa şifreli yedek verileri eşzamanlanır. Yedeklerinizi, anahtarlarınızı veya kurtarma bilgilerinizi almıyor ve saklamıyoruz. Kurtarma için gereken bilgileri güvenli bir yerde tutun. Şifreleme yedekleri kapsar. Paylaşılan dosyalar ve özgün yerel dosyalar otomatik olarak şifrelenmeyebilir.",
+    "policyRetentionQ": "7. Saklama ve silme",
+    "policyRetentionA": "Yerel dosyaları, harici yedekleri ve paylaşılan kopyaları ayrı ayrı yönetebilirsiniz.",
+    "policyDeleteLocal": "Yerel dosyalar. Gereksiz öğeleri Vostlinx’te Çöp Kutusu’na taşıyıp oradan kalıcı olarak silin. Özgün dosya aktardığınız klasörde duruyorsa o kopyayı Finder’da ayrıca yönetin.",
+    "policyDeleteBackup": "Harici yedekler. İlgili klasöre yedeklemeyi durdurup gereksiz yedekleri Finder’da silin. Bir eşzamanlama hizmeti kullanıyorsanız kopyaları ve çöp kutusunu o hizmette yönetin. Vostlinx’i kaldırmak harici yedekleri otomatik olarak silmez.",
+    "policyDeleteShared": "Paylaşılan kopyalar. Paylaşımı sonlandırmak erişim bağlantısını kapatır. Alıcıların indirdiği kopyalar cihazlarında kalır.",
+    "policyContactQ": "8. İletişim ve politika güncellemeleri",
+    "policyContactA": "Gizlilikle ilgili sorularınız veya e-postayla gönderdiğiniz bilgilerin silinmesini istemek için aşağıdaki adrese yazın. İsteğinizi değerlendirmek için e-posta adresinizi, sorun açıklamasını ve gönderdiğiniz ekleri kullanırız. Konuyla ilgisiz kişisel bilgileri göndermeyin. Verileri işleme şeklimiz değiştiğinde bu politikayı güncelleriz.",
+    "privacyNote": [
+      "Yerel modelleri kullanmadan önce hazırlayın.",
+      "Yerel ağ erişimi yalnızca siz açtığınızda başlar."
+    ],
+    "seoDescription": "Dosyalarınızı özel bir panoda düzenleyin, bağlayın ve gruplayın. Markdown’da yazın ve belgeleri tanıdık bir sesle dinleyin. Dosyalar ve yerleşik yapay zekâ Mac’inizde kalırken asistanları birlikte çalıştırın.",
+    "faqDescription": "Yapay zekâ iş birliği, belge asistanı, yerel modeller, dosya düzenleme, cihazlar arası aktarım ve şifreli yedekler hakkında yanıtlar.",
+    "privacyDescription": "Vostlinx’in yerel dosyaları, ses ve yapay zekâ verilerini, izinleri, indirmeleri, paylaşımları ve şifreli yedekleri nasıl işlediğini öğrenin.",
+    "supportDescription": "Vostlinx indirme, önerilen Mac ve macOS gereksinimleri, iletişim, geri bildirim ve lisans bilgileri.",
+    "aboutDescription": "Vostlinx’i keşfedin. Yerel dosya düzenleme, yapay zekâ iş birliği, doğal dille arama, sesli okuma ve Markdown tek yerde.",
+    "page404Title": "Sayfa bulunamadı",
+    "error404Body": "Adres yanlış olabilir veya sayfa taşınmış olabilir. Vostlinx’i keşfetmek için ana sayfaya dönün.",
+    "faqModelsQ": "Önce modelleri indirmem gerekiyor mu?",
+    "faqModelsA": "İlgili yapay zekâ özelliklerini kullanmadan önce model veya dil kaynaklarını hazırlayın. İndirme için internet gerekebilir. Ardından analiz, arama ve sesli okuma cihazınızda çalışır.",
+    "faqSystemQ": "Neden macOS 26 öneriliyor?",
+    "faqSystemA": "Bazı uzun ses işleme ve yazıya dökme özellikleri macOS 26 ile gelen API’leri kullanır. Daha kapsamlı kullanım için Apple M1 veya daha yeni çip ve macOS 26 veya üzeri önerilir."
+  },
   "ko": {
     "accessibilityLabel": "손쉬운 사용",
     "accessibilityHomeTitle": "VoiceOver로 파일을 탐색하세요.",
@@ -2473,7 +2941,7 @@ const languageAliases = {
   'zh-tw':'zh-Hant-TW', 'zh-hant':'zh-Hant-TW', 'zh-hant-tw':'zh-Hant-TW',
   en:'en-US', 'en-us':'en-US',
   ja:'ja-JP', 'ja-jp':'ja-JP',
-  es:'es', fr:'fr', de:'de', pt:'pt', it:'it', ru:'ru', ko:'ko'
+  es:'es', fr:'fr', de:'de', pt:'pt-PT', 'pt-pt':'pt-PT', 'pt-br':'pt-BR', it:'it', ru:'ru', tr:'tr', ko:'ko'
 };
 function languageFromURL() {
   const url = new URL(location.href);
@@ -2485,7 +2953,9 @@ function languagePath(language) {
 }
 function normalizeLanguage(value) {
   const locale = String(value).toLowerCase();
-  return languageAliases[locale] || (/^(de|es|fr|pt|it|ru|ko)-/.test(locale) ? locale.slice(0, 2) : 'zh-Hans-CN');
+  if (languageAliases[locale]) return languageAliases[locale];
+  if (locale.startsWith('pt-')) return 'pt-PT';
+  return (/^(de|es|fr|it|ru|tr|ko)-/.test(locale) ? locale.slice(0, 2) : 'zh-Hans-CN');
 }
 const screenshotLabels = {
   link:'heroImageLabel', groups:'groupsCaption', pdf:'pdfCaption',
@@ -2496,7 +2966,7 @@ const languageControl = document.querySelector('.language-control');
 const languageTrigger = document.querySelector('#language');
 const languageMenu = document.querySelector('#language-menu');
 const languageOptions = [...languageMenu.querySelectorAll('[data-language]')];
-const languageNames = {'zh-Hans-CN':'简体中文','zh-Hant-TW':'繁體中文','en-US':'English','ja-JP':'日本語',es:'Español',fr:'Français',de:'Deutsch',pt:'Português',it:'Italiano',ru:'Русский',ko:'한국어'};
+const languageNames = {'zh-Hans-CN':'简体中文','zh-Hant-TW':'繁體中文','en-US':'English','ja-JP':'日本語',es:'Español',fr:'Français',de:'Deutsch','pt-PT':'Português·PT','pt-BR':'Português·BR',it:'Italiano',ru:'Русский',tr:'Türkçe',ko:'한국어'};
 const intro = document.querySelector('.intro');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let currentLanguage;
@@ -2549,7 +3019,7 @@ function renderLocalizedText(element, value) {
   (Array.isArray(value) ? value : [value]).forEach((line, index) => {
     if (index) element.append(document.createElement('br'));
     if (element.hasAttribute('data-highlight-title') && index === 1) {
-      const match = line.match(/连接|連結|Link|つなぐ|Conéctalos|Reliez-les|Verknüpfen|Ligue-os|Collegali|Связывайте|연결하세요/);
+      const match = line.match(/连接|連結|Link|つなぐ|Conéctalos|Reliez-les|Verknüpfen|Ligue-os|Conecte-os|Collegali|Связывайте|bağlayın|연결하세요/);
       if (match) {
         element.append(document.createTextNode(line.slice(0, match.index)));
         const highlight = document.createElement('span');
@@ -2606,7 +3076,7 @@ function applyLanguage(language) {
   canonical.href = pageURL.href;
   const screenshotResources = JSON.parse(document.querySelector('meta[property="og:image"]').dataset.screenshotResources);
   const screenshotURL = new URL(screenshotResources[language], pageURL).href;
-  const openGraphLocales = {'en-US':'en_US','zh-Hans-CN':'zh_CN','zh-Hant-TW':'zh_TW','ja-JP':'ja_JP',es:'es_ES',fr:'fr_FR',de:'de_DE',pt:'pt_PT',it:'it_IT',ru:'ru_RU',ko:'ko_KR'};
+  const openGraphLocales = {'en-US':'en_US','zh-Hans-CN':'zh_CN','zh-Hant-TW':'zh_TW','ja-JP':'ja_JP',es:'es_ES',fr:'fr_FR',de:'de_DE','pt-PT':'pt_PT','pt-BR':'pt_BR',it:'it_IT',ru:'ru_RU',tr:'tr_TR',ko:'ko_KR'};
   for (const [selector, value] of [
     ['meta[property="og:title"]', document.title],
     ['meta[property="og:description"]', description],
