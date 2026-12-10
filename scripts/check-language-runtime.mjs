@@ -13,7 +13,7 @@ const attrs=tag=>Object.fromEntries([...tag.matchAll(/([\w-]+)="([^\"]*)"/g)].ma
 const routing=code.slice(code.indexOf('const languageAliases'),code.indexOf('const languageControl'));
 const apply=code.slice(code.indexOf('function applyLanguage('),code.indexOf('async function fadeLanguageContent('));
 const prepare=code.slice(code.indexOf('async function prepareHeroImage('),code.indexOf('async function changeLanguage('));
-for(const page of ['','faq','privacy','support','about','404']){
+for(const page of ['','faq','privacy','support','about','accessibility','404']){
  const html=fs.readFileSync(path.join(root,'zh-hans-cn',page,'index.html'),'utf8').split('<!-- INLINE-JS:START -->')[0];
  const nodes=new Map();
  for(const m of html.matchAll(/<meta[^>]+>/g)){
@@ -37,6 +37,7 @@ for(const page of ['','faq','privacy','support','about','404']){
   context.applyLanguage(language);await context.prepareHeroImage(language);
   const copy=catalog.messages[language],expectedDescription=page==='404'?copy.error404Body:page?copy[page+'Description']:copy.seoDescription;
   assert.equal(nodes.get('meta[name="description"]').content,expectedDescription);
+  if (!page) assert.equal(JSON.parse(nodes.get('#site-schema').textContent)['@graph'][1].accessibilitySummary, copy.accessibilitySummary);
   const socialImage=new URL(manifest[language].link.src,context.location.href).href;
   assert.equal(nodes.get('meta[property="og:image"]').content,socialImage);
   assert.equal(nodes.get('meta[name="twitter:image"]').content,socialImage);
@@ -46,4 +47,4 @@ for(const page of ['','faq','privacy','support','about','404']){
  if(!page)assert.equal(preloads.length,Object.keys(catalog.messages).length);
  if(page==='404')assert.equal(historyCalls.length,0);
 }
-console.log(`PASS: ${6 * Object.keys(catalog.messages).length} language/page switches: metadata, canonical paths, image variants, sizes, preloading and 404 URL preservation.`);
+console.log(`PASS: ${7 * Object.keys(catalog.messages).length} language/page switches: metadata, canonical paths, image variants, sizes, preloading and 404 URL preservation.`);

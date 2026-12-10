@@ -85,7 +85,7 @@ for(const [href,expected]of [
 }
 console.log(`PASS: ${config.languages.length} crawlable static pages, shared assets, metadata, structured data and legacy/new language routing.`);
 
-for(const language of config.languages)for(const page of ['faq','privacy','support','about']){
+for(const language of config.languages)for(const page of ['faq','privacy','support','about','accessibility']){
  const html=documentHTML(path.join(root,language.toLowerCase(),page,'index.html'));
  assert.ok(html.includes(`data-page="${page}"`));
  assert.ok(html.includes(`href="${config.baseUrl}${language.toLowerCase()}/${page}/"`));
@@ -96,9 +96,9 @@ for(const language of config.languages)for(const page of ['faq','privacy','suppo
   assert.ok(fs.existsSync(path.join(root,relative.endsWith('/')?relative+'index.html':relative)),relative);
  }
 }
-console.log(`PASS: ${4 * config.languages.length} information pages, localized footer links, canonical URLs and shared assets.`);
+console.log(`PASS: ${5 * config.languages.length} information pages, localized footer links, canonical URLs and shared assets.`);
 
-for(const language of config.languages)for(const page of ['', 'faq','privacy','support','about','404']){
+for(const language of config.languages)for(const page of ['', 'faq','privacy','support','about','accessibility','404']){
  const file=path.join(root,language.toLowerCase(),page,'index.html'),raw=fs.readFileSync(file,'utf8'),html=documentHTML(file);
  checkGoogleTag(html);
  checkDownloads(html,file);
@@ -116,7 +116,7 @@ for(const page of ['index.html','404.html']){
  checkDownloads(html,page);
 }
 assert.ok(!fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').includes('/404/'));
-console.log(`PASS: Google Tag Manager on all ${6 * config.languages.length + 2} pages; inline JS syntax, unique descriptions, responsive images and noindex 404.`);
+console.log(`PASS: Google Tag Manager on all ${7 * config.languages.length + 2} pages; inline JS syntax, unique descriptions, responsive images and noindex 404.`);
 
 // Product positioning must reach metadata, structured data and the optional AI guide.
 const aiGuide=fs.readFileSync(path.join(root,'llms.txt'),'utf8');
@@ -149,3 +149,20 @@ for(const language of config.languages){
 }
 assert.ok(!source.includes('reserveIntroSpace();'));
 console.log('PASS: translated intro heights reserved in initial HTML without runtime layout insertion.');
+
+// Accessibility support must be discoverable and consistent in every locale.
+const sitemapText=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
+for(const language of config.languages){
+ const copy=ctx.messages[language],locale=language.toLowerCase();
+ const home=documentHTML(path.join(root,locale,'index.html'));
+ const guide=documentHTML(path.join(root,locale,'accessibility/index.html'));
+ const schema=JSON.parse(home.match(/<script type="application\/ld\+json" id="site-schema">([\s\S]*?)<\/script>/)[1]);
+ assert.equal(schema['@graph'][1].accessibilitySummary,copy.accessibilitySummary);
+ assert.ok(home.includes(`data-page-link="accessibility"`));
+ for(const key of ['pageAccessibilityTitle','a11yScopeBody','a11yEnableBody','a11yLanguageBody','a11yStep1','a11yStep2','a11yStep3'])assert.ok(guide.includes(escapeHTML(copy[key])),`${language}: missing ${key}`);
+ assert.ok(sitemapText.includes(`<loc>${config.baseUrl}${locale}/accessibility/</loc>`));
+ assert.ok(aiGuide.includes(`${config.baseUrl}${locale}/accessibility/`));
+ assert.ok(aiGuide.includes(copy.accessibilitySummary));
+ assert.ok(!guide.includes('undefined'));
+}
+console.log('PASS: localized accessibility guides, homepage/footer links, software summaries, sitemap and llms.txt.');

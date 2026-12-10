@@ -61,8 +61,8 @@ function renderImage(tag,name,language,copy){
   .replace(/>$/,` data-dimensions="${escape(JSON.stringify(dimensions))}" data-resources="${escape(JSON.stringify(resources))}">`);
  return `<picture class="responsive-shot" data-loading="true"><source type="image/webp" srcset="${item.srcset}" sizes="${sizes}">${img}</picture>`;
 }
-const pages=['','faq','privacy','support','about','404'];
-const pageKeys={faq:'pageFaqTitle',privacy:'pagePrivacyTitle',support:'pageSupportTitle',about:'pageAboutTitle','404':'page404Title'};
+const pages=['','faq','privacy','support','about','accessibility','404'];
+const pageKeys={faq:'pageFaqTitle',privacy:'pagePrivacyTitle',support:'pageSupportTitle',about:'pageAboutTitle',accessibility:'pageAccessibilityTitle','404':'page404Title'};
 function information(copy,page){
  const p=key=>`<p data-i18n="${key}">${escape(copy[key])}</p>`;
  const pair=key=>`<h2 data-i18n="${key}Q">${escape(copy[key+'Q'])}</h2>`+p(key+'A');
@@ -73,7 +73,14 @@ function information(copy,page){
   +'<ul class="policy-actions">'+['policyDeleteLocal','policyDeleteBackup','policyDeleteShared']
    .map(key=>`<li data-i18n="${key}">${escape(copy[key])}</li>`).join('')+'</ul>'
   +pair('policyContact')+contact;
+ const accessibility=()=>{
+  const sections=[['scope','a11yScopeTitle','a11yScopeBody'],['enable','a11yEnableTitle','a11yEnableBody'],['start','a11yStartTitle','a11yModifier'],['languages','a11yLanguageTitle','a11yLanguageBody'],['reading','a11yReadingTitle','a11yReadingBody'],['feedback','a11yFeedbackTitle','a11yFeedbackBody']];
+  return p('accessibilityHomeBody')+'<nav class="a11y-toc" aria-label="'+escape(copy.a11yContents)+'" data-i18n-aria="a11yContents"><ul>'+sections.map(([id,key])=>`<li><a href="#${id}" data-i18n="${key}">${escape(copy[key])}</a></li>`).join('')+'</ul></nav>'
+   +sections.map(([id,title,body])=>`<section id="${id}"><h2 data-i18n="${title}">${escape(copy[title])}</h2>`+p(body)+(id==='start'?'<ol>'+['a11yStep1','a11yStep2','a11yStep3'].map(key=>`<li data-i18n="${key}">${escape(copy[key])}</li>`).join('')+'</ol>':'')+(id==='feedback'?contact:'')+'</section>').join('')
+   +'<p><a href="https://support.apple.com/guide/voiceover/vo4be8816d70/mac" target="_blank" rel="noopener" data-i18n="a11yAppleLink">'+escape(copy.a11yAppleLink)+'</a></p>';
+ };
  const body=page==='404' ? p('error404Body') : page==='faq' ? ['faqRelay','faqDocument','faqLocal','faqModels','faqStart','faqSystem','faqShare','faqBackup'].map(pair).join('')+p('backupRoadmap')
+  :page==='accessibility' ? accessibility()
   :page==='privacy' ? privacy()
   :page==='support' ? '<section id="contact">'+pair('supportContact')+contact+'</section>'+pair('supportDownload')+p('supportRecommended')+'<h2 data-i18n="footerLicense">'+escape(copy.footerLicense)+'</h2>'+p('licenseBody')+'<p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-i18n="licenseLink">'+escape(copy.licenseLink)+'</a></p>'
   :'<h2 data-i18n="aboutTitle">'+escape(copy.aboutTitle)+'</h2>'+p('aboutBody')+p('productDefinition')+'<p class="about-company"><span data-i18n="aboutCompanyPrefix">'+escape(copy.aboutCompanyPrefix)+'</span><a href="https://www.dekuan.org/" target="_blank" rel="noopener noreferrer" data-i18n="footerCompany">'+escape(copy.footerCompany)+'</a><span data-i18n="aboutCompanySuffix">'+escape(copy.aboutCompanySuffix)+'</span></p>';
@@ -114,7 +121,7 @@ function render(language,page=''){
  const title=page ? copy[pageKeys[page]]+" | Vostlinx" : copy.seoTitle,description=page==='404'?copy.error404Body:page?copy[page+'Description']:copy.seoDescription,image=url(images[language].link.src);
  const schema={'@context':'https://schema.org','@graph':[
   {'@type':'WebSite','@id':url('/#website'),name:'Vostlinx',url:url(languagePath(language)),inLanguage:language},
-  {'@type':'SoftwareApplication','@id':url('/#software'),name:'Vostlinx',url:canonical,operatingSystem:'macOS',applicationCategory:'UtilitiesApplication',description,inLanguage:language,screenshot:image,featureList:['relayBody','mcpBody','groupsBody','searchBody','pdfBody','readingBody','filesBody','backupBody'].map(key=>Array.isArray(copy[key])?copy[key].join(' '):copy[key])}
+  {'@type':'SoftwareApplication','@id':url('/#software'),name:'Vostlinx',url:canonical,operatingSystem:'macOS',applicationCategory:'UtilitiesApplication',description,inLanguage:language,screenshot:image,accessibilitySummary:copy.accessibilitySummary,featureList:['relayBody','mcpBody','groupsBody','searchBody','pdfBody','readingBody','filesBody','backupBody'].map(key=>Array.isArray(copy[key])?copy[key].join(' '):copy[key])}
  ]};
  if(page) schema['@graph'][1]={'@type':'WebPage','@id':canonical+'#page',name:copy[pageKeys[page]],url:canonical,inLanguage:language,description};
  const meta=[`<title>${escape(title)}</title>`,`<meta name="description" content="${escape(description)}">`,`<meta name="robots" content="${page==='404'?'noindex, follow':'index, follow'}">`,`<link rel="canonical" href="${canonical}">`,
@@ -144,7 +151,7 @@ for(const language of config.languages){
  aiGuide.push(`## ${names[language]}`, '', copy.tagline, '', copy.productDefinition, '',
  `### ${copy.relayKicker}`,copy.relayBody, '', copy.faqRelayA, '',
  `### ${copy.mcpKicker}`,...(Array.isArray(copy.mcpBody)?copy.mcpBody:[copy.mcpBody]),'',copy.faqDocumentA,'',
- `### ${copy.footerMore}`,
- ...['faq','about','privacy','support'].map(page=>`- [${copy[pageKeys[page]]}](${url(languagePath(language,page))})`),'');
+ `### ${copy.accessibilityLabel}`,copy.accessibilitySummary,'',`### ${copy.footerMore}`,
+ ...['faq','about','privacy','support','accessibility'].map(page=>`- [${copy[pageKeys[page]]}](${url(languagePath(language,page))})`),'');
 }
 writeFile(path.join(root,'llms.txt'),aiGuide.join('\n')+'\n');

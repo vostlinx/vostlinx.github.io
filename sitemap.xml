@@ -770,4 +770,158 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://vostlinx.dekuan.org/ko/about/"/>
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/about/"/>
   </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/en-us/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vostlinx.dekuan.org/fr/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vostlinx.dekuan.org/de/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vostlinx.dekuan.org/pt/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://vostlinx.dekuan.org/it/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vostlinx.dekuan.org/ru/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://vostlinx.dekuan.org/ko/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/zh-hans-cn/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vostlinx.dekuan.org/fr/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vostlinx.dekuan.org/de/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vostlinx.dekuan.org/pt/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://vostlinx.dekuan.org/it/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vostlinx.dekuan.org/ru/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://vostlinx.dekuan.org/ko/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/zh-hant-tw/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vostlinx.dekuan.org/fr/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vostlinx.dekuan.org/de/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vostlinx.dekuan.org/pt/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://vostlinx.dekuan.org/it/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vostlinx.dekuan.org/ru/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://vostlinx.dekuan.org/ko/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/fr/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vostlinx.dekuan.org/fr/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vostlinx.dekuan.org/de/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vostlinx.dekuan.org/pt/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://vostlinx.dekuan.org/it/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vostlinx.dekuan.org/ru/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://vostlinx.dekuan.org/ko/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/de/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vostlinx.dekuan.org/fr/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vostlinx.dekuan.org/de/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vostlinx.dekuan.org/pt/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://vostlinx.dekuan.org/it/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vostlinx.dekuan.org/ru/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://vostlinx.dekuan.org/ko/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/es/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vostlinx.dekuan.org/fr/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vostlinx.dekuan.org/de/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vostlinx.dekuan.org/pt/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://vostlinx.dekuan.org/it/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vostlinx.dekuan.org/ru/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://vostlinx.dekuan.org/ko/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/pt/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vostlinx.dekuan.org/fr/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vostlinx.dekuan.org/de/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vostlinx.dekuan.org/pt/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://vostlinx.dekuan.org/it/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vostlinx.dekuan.org/ru/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://vostlinx.dekuan.org/ko/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/it/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vostlinx.dekuan.org/fr/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vostlinx.dekuan.org/de/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vostlinx.dekuan.org/pt/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://vostlinx.dekuan.org/it/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vostlinx.dekuan.org/ru/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://vostlinx.dekuan.org/ko/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/ru/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vostlinx.dekuan.org/fr/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vostlinx.dekuan.org/de/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vostlinx.dekuan.org/pt/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://vostlinx.dekuan.org/it/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vostlinx.dekuan.org/ru/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://vostlinx.dekuan.org/ko/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/ko/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vostlinx.dekuan.org/fr/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vostlinx.dekuan.org/de/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vostlinx.dekuan.org/pt/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://vostlinx.dekuan.org/it/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vostlinx.dekuan.org/ru/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://vostlinx.dekuan.org/ko/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://vostlinx.dekuan.org/ja-jp/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vostlinx.dekuan.org/en-us/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans-CN" href="https://vostlinx.dekuan.org/zh-hans-cn/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://vostlinx.dekuan.org/zh-hant-tw/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vostlinx.dekuan.org/fr/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vostlinx.dekuan.org/de/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vostlinx.dekuan.org/es/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vostlinx.dekuan.org/pt/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://vostlinx.dekuan.org/it/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://vostlinx.dekuan.org/ru/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://vostlinx.dekuan.org/ko/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://vostlinx.dekuan.org/ja-jp/accessibility/"/>
+  </url>
 </urlset>
