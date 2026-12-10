@@ -110,3 +110,9 @@ assets/tr/
 搜索标题、摘要、社交分享与结构化描述来自 `i18n.js` 的同一套多语言文案；首页结构化功能列表也包含 AI 接力与 AI 文档助手。FAQ 与关于页面提供可直接抓取的说明。
 
 `node scripts/build-site.mjs` 同时生成 `llms.txt`，包含三种语言的正式产品说明与页面链接，作为可选的 AI 阅读入口，不保证第三方采用或收录。无需手工维护这份生成文件。`robots.txt` 保持允许抓取并指向站点地图。`node scripts/check-site.mjs` 会检查元信息、结构化功能、FAQ 与 AI 阅读入口是否使用最新文案。
+
+## PAD 软件描述文件
+
+运行 `node scripts/build-site.mjs` 会同时生成根目录的 `pad.xml`，可将发布后的 `/pad.xml` 地址提交给 FDMlib 等支持 PAD 的软件目录。版本、下载 URL、文件大小来自 `site.config.json`，介绍与系统要求来自英文文案。发布日期仅在 `update.json` 下载地址匹配时使用其实际发布时间，也可设置 `pad.releaseDate`；不会使用每次构建时间冒充发布日期。
+
+如已明确当前版本的授权和价格，可在 `site.config.json` 的 `pad` 对象配置 `programType`（PAD 枚举，如 Freeware、Shareware、Commercial）和 `costDollars`。未明确时不生成授权或价格声明；这可能需要在目录审核前补齐，不代表永久免费或开源。此文件使用 PAD 3.11 常用字段结构，不声称通过第三方认证。不要手动修改生成的 XML。

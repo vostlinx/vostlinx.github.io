@@ -2,6 +2,7 @@
 // Generate crawlable language pages from index.html and the shared message catalog.
 // No dependencies; all output is committed and GitHub Pages serves it directly.
 import fs from 'node:fs';
+import {generatePad} from './generate-pad.mjs';
 import path from 'node:path';
 import vm from 'node:vm';
 import {execFileSync} from 'node:child_process';
@@ -170,3 +171,10 @@ for(const language of config.languages){
  ...['faq','about','privacy','support','accessibility'].map(page=>`- [${copy[pageKeys[page]]}](${url(languagePath(language,page))})`),'');
 }
 writeFile(path.join(root,'llms.txt'),aiGuide.join('\n')+'\n');
+
+// Use the actual release timestamp only when the update feed matches this download.
+const releaseFeedPath=path.join(root,'update.json');
+const releaseFeed=fs.existsSync(releaseFeedPath)?JSON.parse(fs.readFileSync(releaseFeedPath,'utf8')):null;
+const releaseDate=config.pad?.releaseDate??(releaseFeed?.url===config.downloadUrl&&Number.isFinite(releaseFeed.timestamp)?new Date(releaseFeed.timestamp*1000).toISOString():'');
+writeFile(path.join(root,'pad.xml'),generatePad(config,messages['en-US'],images['en-US'].link.src,releaseDate));
+console.log('Generated pad.xml from the current download configuration and English product copy.');
