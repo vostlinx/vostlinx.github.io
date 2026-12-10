@@ -12,6 +12,7 @@ Official website: https://vostlinx.dekuan.org/
 - [Deutsch](https://vostlinx.dekuan.org/de/): Organisieren, verknüpfen und gruppieren Sie private Dateien. Schreiben Sie in Markdown, hören Sie PDFs und Markdown mit einer vertrauten Stimme und koordinieren Sie KI-Assistenten. Dateien und integrierte KI bleiben auf Ihrem Mac.
 - [Español](https://vostlinx.dekuan.org/es/): Organiza, conecta y agrupa tus archivos privados en un lienzo. Escribe en Markdown, escucha documentos PDF y Markdown con una voz que te guste y coordina asistentes con Relevo de IA. Tus archivos y la IA integrada se quedan en tu Mac.
 - [Português](https://vostlinx.dekuan.org/pt/): Organize, ligue e agrupe ficheiros privados num painel. Escreva em Markdown, ouça documentos com uma voz familiar e coordene assistentes de IA. Os ficheiros e a IA integrada ficam no seu Mac.
+- [Italiano](https://vostlinx.dekuan.org/it/): Organizza, collega e raggruppa i file privati in un’unica area di lavoro. Scrivi in Markdown, ascolta PDF e note con la voce che preferisci e fai collaborare più assistenti IA. I file e l’IA integrata restano sul tuo Mac.
 - [日本語](https://vostlinx.dekuan.org/ja-jp/): プライベートなファイルをMacのキャンバスで整理、連結、グループ化。シンプルなMarkdownエディタでメモを取り、好きな声でPDFやMarkdownを読み上げ、AIリレーで複数のAIと共同作業。ファイルはローカルに保存し、内蔵AIはMac上で動作します。
 
 ## English
@@ -174,6 +175,29 @@ Por MCP, o assistente de documentos permite pesquisar e abrir documentos, navega
 - [Sobre o Vostlinx](https://vostlinx.dekuan.org/pt/about/)
 - [Política de privacidade](https://vostlinx.dekuan.org/pt/privacy/)
 - [Apoio e contacto](https://vostlinx.dekuan.org/pt/support/)
+
+## Italiano
+
+Tutti i tuoi file a colpo d’occhio. Collegali come vuoi.
+
+Vostlinx riunisce organizzazione dei file e collaborazione tra assistenti IA. Organizza, collega e raggruppa i file, fai collaborare più strumenti IA, cerca in linguaggio naturale, ascolta documenti con una voce clonata e scrivi in un editor Markdown essenziale. I file e l’IA integrata restano sul Mac. Senza abbonamento né costi cloud.
+
+### Collaborazione IA
+Assegna attività per un obiettivo comune. Gli assistenti IA condividono il contesto del lavoro e collaborano.
+
+Crea una collaborazione IA con un obiettivo comune e assegna le attività. Gli assistenti condividono il contesto, si coordinano su obiettivi e requisiti e fanno avanzare il lavoro. Le assegnazioni e lo stato di avanzamento sono registrati nello stesso documento.
+
+### Assistente IA per documenti
+Con MCP, un assistente IA compatibile può interagire con Vostlinx.
+Chiedigli di aprire un documento, andare a una pagina o iniziare a leggere ad alta voce.
+
+L’assistente IA per documenti usa MCP per consentire agli assistenti compatibili di trovare e aprire documenti, sfogliare PDF e controllare la lettura. La collaborazione IA coordina le attività di più assistenti impegnati sullo stesso obiettivo.
+
+### Scopri di più
+- [Domande frequenti](https://vostlinx.dekuan.org/it/faq/)
+- [Informazioni su Vostlinx](https://vostlinx.dekuan.org/it/about/)
+- [Informativa sulla privacy](https://vostlinx.dekuan.org/it/privacy/)
+- [Assistenza e contatti](https://vostlinx.dekuan.org/it/support/)
 
 ## 日本語
 
