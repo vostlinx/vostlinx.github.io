@@ -108,6 +108,11 @@ img[data-screenshot]{cursor:zoom-in}img[data-screenshot]:focus-visible{outline:2
 
 .accessibility-preview{padding-top:36px;padding-bottom:32px;border-bottom:1px solid #e8eaed}.accessibility-preview .eyebrow{font-size:14px;line-height:1.7;color:#6d7e92;margin:0 0 12px}.accessibility-preview h2{font-size:28px;line-height:1.5;font-weight:400;margin:0 0 18px;color:var(--ink)}.accessibility-preview>p:not(.eyebrow){max-width:850px;color:#626a72;font-size:16px;line-height:1.9;margin:0 0 20px}.accessibility-preview>a{font-size:16px;line-height:1.8;text-decoration:none}.accessibility-preview>a:hover{text-decoration:underline;text-underline-offset:4px}.a11y-toc{margin:28px 0 36px;padding:20px 0;border-block:1px solid #e8eaed}.a11y-toc ul{display:flex;flex-wrap:wrap;gap:12px 24px;margin:0;padding:0;list-style:none}.a11y-toc a{font-size:15px;line-height:1.8;text-decoration:none}.a11y-toc a:hover{text-decoration:underline}.information-page article ol{padding-left:1.5em;color:#626a72;font-size:16px;line-height:1.95}.information-page article ol li{margin-bottom:10px}.information-page section[id]{scroll-margin-top:120px}
 @media(max-width:700px){.accessibility-preview h2{font-size:25px}.accessibility-preview{padding-top:28px;padding-bottom:28px}.a11y-toc ul{display:block}.a11y-toc li{margin-bottom:10px}}
+
+/* Brand images remain free of focus outlines; keyboard focus uses a quiet underline. */
+a.brand:focus,a.brand:focus-visible,.footer-brand>a:focus,.footer-brand>a:focus-visible{outline:none;box-shadow:none}
+a.brand img,.footer-brand>a img{border:0;outline:none}
+a.brand:focus-visible,.footer-brand>a:focus-visible{border-radius:0;text-decoration:none;background-image:linear-gradient(#92979d,#92979d);background-size:100% 1px;background-position:left bottom;background-repeat:no-repeat}
 </style>
 <noscript><style>.responsive-shot[data-loading]::before,.responsive-shot[data-loading]::after{display:none}.responsive-shot[data-loading] img{opacity:1}</style></noscript>
 <!-- INLINE-CSS:END -->
@@ -144,7 +149,7 @@ img[data-screenshot]{cursor:zoom-in}img[data-screenshot]:focus-visible{outline:2
 </head>
 <body data-page="faq">
   <div class="site-header">
-  <header class="masthead shell"><div class="brand"><img class="brand-image" src="/assets/shared/vostlinx-brand-512.png" width="512" height="114" alt="Vostlinx"></div>
+  <header class="masthead shell"><a class="brand" href="/ja-jp/" data-page-link="" aria-label="ホームへ戻る" data-i18n-aria="backHome"><img class="brand-image" src="/assets/shared/vostlinx-brand-512.png" width="512" height="114" alt="Vostlinx"></a>
 <div class="header-actions">
 <p class="local-label"><span data-icon="lock"></span><span data-i18n="localLabel">ローカルAI・月額料金なし</span></p>
 <a class="download-button" href="https://github.com/vostlinx/vostlinx.github.io/releases/download/v1.0.0-beta.6/Vostlinx-macOS-arm64.dmg" data-download-link="" data-open-download="" aria-label="ダウンロード" data-i18n-aria="download"><span data-i18n="download">ダウンロード</span></a><div class="language-control">
