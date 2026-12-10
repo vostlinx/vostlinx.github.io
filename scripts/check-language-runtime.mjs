@@ -30,7 +30,7 @@ for(const page of ['','faq','privacy','support','about','404']){
  const historyCalls=[],preloads=[];
  const context={messages:catalog.messages,URL,location:{href:`https://vostlinx.dekuan.org/zh-hans-cn/${page?page+'/':''}`},
   document:{documentElement:{lang:'zh-Hans-CN'},body:{dataset:{page}},querySelectorAll(s){return s==='[data-screenshot]'?images:[]},querySelector(s){return s==='.hero-shot [data-screenshot]'?images[0]||null:nodes.get(s)}},
-  languageOptions:[],languageNames:{'en-US':'English','zh-Hans-CN':'简体中文','zh-Hant-TW':'繁體中文','ja-JP':'日本語',es:'Español',fr:'Français',de:'Deutsch',pt:'Português',it:'Italiano'},intro:null,renderLocalizedText(){},
+  languageOptions:[],languageNames:{'en-US':'English','zh-Hans-CN':'简体中文','zh-Hant-TW':'繁體中文','ja-JP':'日本語',es:'Español',fr:'Français',de:'Deutsch',pt:'Português',it:'Italiano',ru:'Русский',ko:'한국어'},intro:null,renderLocalizedText(){},
   history:{replaceState(...args){historyCalls.push(args)}},Image:class {decode(){preloads.push(this);return Promise.resolve()}}};
  vm.createContext(context);vm.runInContext(routing+apply+prepare,context);
  for(const language of Object.keys(catalog.messages)){
