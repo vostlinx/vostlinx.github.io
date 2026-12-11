@@ -1,8 +1,8 @@
 {
   "baseUrl": "https://vostlinx.dekuan.org/",
-  "downloadUrl": "https://github.com/vostlinx/vostlinx.github.io/releases/download/v1.0.0-beta.7/Vostlinx-macOS-arm64.dmg",
-  "downloadVersion": "1.0.0 Beta 7",
-  "downloadSizeBytes": 333957793,
+  "downloadUrl": "https://github.com/vostlinx/vostlinx.github.io/releases/download/v1.0.0-beta.8/Vostlinx-macOS-arm64.dmg",
+  "downloadVersion": "1.0.0 Beta 8",
+  "downloadSizeBytes": 334460065,
   "defaultLanguage": "zh-Hans-CN",
   "languages": [
     "en-US",
