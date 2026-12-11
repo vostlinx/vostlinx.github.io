@@ -1,5 +1,8 @@
 const messages = {
   "zh-Hans-CN": {
+    "supportEmailLabel": "电子邮箱",
+    "footerX": "关注我们 · X",
+    "supportXLabel": "产品动态与交流",
     "accessibilityLabel": "无障碍支持",
     "accessibilityHomeTitle": "用 VoiceOver，探索你的文件。",
     "accessibilityHomeBody": "通过键盘与语音反馈，使用连接、文件夹、分享等主要页面。VoiceOver 反馈随界面语言切换。",
@@ -217,6 +220,9 @@ const messages = {
     "faqSystemA": "部分长音频处理与语音转写功能使用 macOS 26 提供的系统 API。推荐 Apple M1 或更新芯片及 macOS 26 或更新版本，以获得更完整的体验；这不是所有功能的统一最低要求。"
   },
   "zh-Hant-TW": {
+    "supportEmailLabel": "電子郵箱",
+    "footerX": "關注我們 · X",
+    "supportXLabel": "產品動態與交流",
     "accessibilityLabel": "無障礙支援",
     "accessibilityHomeTitle": "用 VoiceOver，探索你的檔案。",
     "accessibilityHomeBody": "透過鍵盤與語音回饋，使用連結、資料夾、分享等主要頁面。VoiceOver 回饋隨介面語言切換。",
@@ -434,6 +440,9 @@ const messages = {
     "faqSystemA": "部分長音訊處理與語音轉寫功能使用 macOS 26 提供的系統 API。建議 Apple M1 或更新晶片及 macOS 26 或更新版本，以獲得更完整的體驗；這不是所有功能的統一最低需求。"
   },
   "en-US": {
+    "supportEmailLabel": "Email",
+    "footerX": "Follow us · X",
+    "supportXLabel": "Product updates & conversation",
     "accessibilityLabel": "Accessibility",
     "accessibilityHomeTitle": "Explore your files with VoiceOver.",
     "accessibilityHomeBody": "Use the keyboard and spoken feedback to navigate Links, Folders, Sharing and other main pages. VoiceOver feedback follows the interface language.",
@@ -651,6 +660,9 @@ const messages = {
     "faqSystemA": "Some long-audio processing and transcription features use APIs introduced in macOS 26. Apple M1 or newer and macOS 26 or later are recommended for a fuller experience, rather than being universal minimum requirements."
   },
   "ja-JP": {
+    "supportEmailLabel": "メールアドレス",
+    "footerX": "Xでフォロー",
+    "supportXLabel": "製品の最新情報・交流",
     "accessibilityLabel": "アクセシビリティ",
     "accessibilityHomeTitle": "VoiceOverでファイルを探索。",
     "accessibilityHomeBody": "キーボードと音声フィードバックで、リンク、フォルダ、共有などの主要ページを操作できます。VoiceOverのフィードバックはインターフェイスの言語に従います。",
@@ -822,6 +834,9 @@ const messages = {
     "faqSystemA": "長い音声の処理や文字起こしの一部に、macOS 26で追加された機能を使います。より多くの機能を利用するにはApple M1以降とmacOS 26以降を推奨します。必要な環境は機能によって異なります。"
   },
   "es": {
+    "supportEmailLabel": "Correo electrónico",
+    "footerX": "Síguenos · X",
+    "supportXLabel": "Novedades del producto y conversación",
     "accessibilityLabel": "Accesibilidad",
     "accessibilityHomeTitle": "Explora tus archivos con VoiceOver.",
     "accessibilityHomeBody": "Usa el teclado y la respuesta de voz en Enlaces, Carpetas, Compartir y otras páginas principales. VoiceOver sigue el idioma de la interfaz.",
@@ -1057,6 +1072,9 @@ const messages = {
     "faqSystemA": "Algunas funciones de transcripción y procesamiento de audios largos usan API que se incorporaron en macOS 26. Para aprovechar más funciones, recomendamos un chip Apple M1 o posterior y macOS 26 o posterior."
   },
   "fr": {
+    "supportEmailLabel": "Adresse e-mail",
+    "footerX": "Suivez-nous · X",
+    "supportXLabel": "Actualités du produit et échanges",
     "accessibilityLabel": "Accessibilité",
     "accessibilityHomeTitle": "Explorez vos fichiers avec VoiceOver.",
     "accessibilityHomeBody": "Utilisez le clavier et le retour vocal pour parcourir Liens, Dossiers, Partage et les autres pages principales. Le retour VoiceOver suit la langue de l’interface.",
@@ -1292,6 +1310,9 @@ const messages = {
     "faqSystemA": "Certaines fonctions de transcription et de traitement d’audios longs utilisent des API apparues dans macOS 26. Un Mac avec puce Apple M1 ou plus récente et macOS 26 ou version ultérieure vous permet de profiter de davantage de fonctions."
   },
   "de": {
+    "supportEmailLabel": "E-Mail",
+    "footerX": "Folgen Sie uns · X",
+    "supportXLabel": "Produktneuigkeiten und Austausch",
     "accessibilityLabel": "Bedienungshilfen",
     "accessibilityHomeTitle": "Dateien mit VoiceOver erkunden.",
     "accessibilityHomeBody": "Nutze Tastatur und Sprachausgabe für Verknüpfungen, Ordner, Freigaben und andere Hauptseiten. Die VoiceOver-Ausgabe folgt der Sprache der Oberfläche.",
@@ -1527,6 +1548,9 @@ const messages = {
     "faqSystemA": "Einige Transkriptionsfunktionen und die Verarbeitung längerer Audiodateien verwenden APIs, die es seit macOS 26 gibt. Mit einem Mac ab Apple M1 und macOS 26 oder neuer stehen Ihnen mehr Funktionen zur Verfügung."
   },
   "pt-PT": {
+    "supportEmailLabel": "E-mail",
+    "footerX": "Siga-nos · X",
+    "supportXLabel": "Novidades do produto e conversa",
     "accessibilityLabel": "Acessibilidade",
     "accessibilityHomeTitle": "Explore os seus ficheiros com VoiceOver.",
     "accessibilityHomeBody": "Use o teclado e o feedback de voz em Ligações, Pastas, Partilha e outras páginas principais. O VoiceOver acompanha o idioma da interface.",
@@ -1762,6 +1786,9 @@ const messages = {
     "faqSystemA": "Algumas funções de transcrição e processamento de áudio longo usam APIs introduzidas no macOS 26. Um Mac com chip Apple M1 ou posterior e macOS 26 ou posterior permite usar mais funções."
   },
   "pt-BR": {
+    "supportEmailLabel": "E-mail",
+    "footerX": "Siga-nos · X",
+    "supportXLabel": "Novidades do produto e conversa",
     "accessibilityLabel": "Acessibilidade",
     "accessibilityHomeTitle": "Explore seus arquivos com o VoiceOver.",
     "accessibilityHomeBody": "Use o teclado e o feedback de voz em Links, Pastas, Compartilhamento e nas outras páginas principais. O VoiceOver acompanha o idioma da interface.",
@@ -1996,6 +2023,9 @@ const messages = {
     "faqSystemA": "Algumas funções de transcrição e processamento de áudio longo usam APIs introduzidas no macOS 26. Um Mac com chip Apple M1 ou posterior e macOS 26 ou posterior permite usar mais funções."
   },
   "it": {
+    "supportEmailLabel": "E-mail",
+    "footerX": "Seguici · X",
+    "supportXLabel": "Novità sul prodotto e conversazioni",
     "accessibilityLabel": "Accessibilità",
     "accessibilityHomeTitle": "Esplora i tuoi file con VoiceOver.",
     "accessibilityHomeBody": "Usa la tastiera e il feedback vocale in Collegamenti, Cartelle, Condivisione e nelle altre pagine principali. VoiceOver segue la lingua dell’interfaccia.",
@@ -2231,6 +2261,9 @@ const messages = {
     "faqSystemA": "Alcune funzioni di trascrizione ed elaborazione di audio lungo usano API introdotte in macOS 26. Un Mac con chip Apple M1 o successivo e macOS 26 o successivo consente di usare più funzioni."
   },
   "ru": {
+    "supportEmailLabel": "Электронная почта",
+    "footerX": "Мы в X",
+    "supportXLabel": "Новости продукта и общение",
     "accessibilityLabel": "Универсальный доступ",
     "accessibilityHomeTitle": "Исследуйте файлы с VoiceOver.",
     "accessibilityHomeBody": "Используйте клавиатуру и голосовую обратную связь на страницах связей, папок, общего доступа и других основных разделах. VoiceOver следует языку интерфейса.",
@@ -2466,6 +2499,9 @@ const messages = {
     "faqSystemA": "Некоторые функции расшифровки и обработки длинных записей используют API из macOS 26. Mac с чипом M1 или новее и macOS 26 или новее позволяет пользоваться дополнительными функциями."
   },
   "tr": {
+    "supportEmailLabel": "E-posta",
+    "footerX": "Bizi takip edin · X",
+    "supportXLabel": "Ürün haberleri ve sohbet",
     "accessibilityLabel": "Erişilebilirlik",
     "accessibilityHomeTitle": "VoiceOver ile dosyalarınızı keşfedin.",
     "accessibilityHomeBody": "Bağlantılar, Klasörler, Paylaşım ve diğer ana sayfalarda klavye ve sesli geri bildirimle gezinin. VoiceOver, arayüz dilini kullanır.",
@@ -2700,6 +2736,9 @@ const messages = {
     "faqSystemA": "Bazı uzun ses işleme ve yazıya dökme özellikleri macOS 26 ile gelen API’leri kullanır. Daha kapsamlı kullanım için Apple M1 veya daha yeni çip ve macOS 26 veya üzeri önerilir."
   },
   "ko": {
+    "supportEmailLabel": "이메일",
+    "footerX": "X에서 팔로우",
+    "supportXLabel": "제품 소식 및 소통",
     "accessibilityLabel": "손쉬운 사용",
     "accessibilityHomeTitle": "VoiceOver로 파일을 탐색하세요.",
     "accessibilityHomeBody": "키보드와 음성 피드백으로 링크, 폴더, 공유 등 주요 페이지를 이용하세요. VoiceOver 피드백은 인터페이스 언어를 따릅니다.",
